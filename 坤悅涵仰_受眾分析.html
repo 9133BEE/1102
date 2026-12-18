@@ -233,7 +233,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
 
 <!-- ── Tab切換 ── -->
 <div class="tab-bar">
-  <button class="tab-btn active" onclick="switchTab('main')">主粉專（32組 · $16,784）</button>
+  <button class="tab-btn active" onclick="switchTab('main')">主粉專（33組 · $16,784）</button>
   <button class="tab-btn" onclick="switchTab('1510')">1510（24組 · $12,685）</button>
 </div>
 
@@ -534,6 +534,13 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
     <div class="sec-title">新推受眾（1組）· 2000萬預算置產族（第3版：在地老闆有錢訊號） · 更新 2026-12-18</div>
     <div class="note-bar">用戶指定抓「有預算買2000萬上下」的受眾。合併本案兩條已驗證DNA：1510金融保險＋精品（全案最低CPL NT$570）與換屋自營商傳產（全案最多訊息），用財富管理、稅務、精品、豪華車篩出負擔能力，不用職稱頭銜。591目前仍標示預售、2027下半年完工、價格待定。</div>
     <div id="main-aud-grid-5" class="aud-grid-2"></div>
+  </div>
+
+  <!-- 新推受眾 第六批 2026-12-18 -->
+  <div class="section">
+    <div class="sec-title">新推受眾（1組）· 五金工具自營商 · 更新 2026-12-18</div>
+    <div class="note-bar">用戶指定抓五金工具自營商、要有創意。不打泛用五金行字眼（資料庫多組評差），改用牧田、得偉等專業工具品牌當身分辨識，搭配至善人本五金自營商（評優）的B2B零部件標籤，生活面放皮卡改裝、海釣、泡茶。</div>
+    <div id="main-aud-grid-6" class="aud-grid-2"></div>
   </div>
 
 </div><!-- end tab-main -->
@@ -1518,6 +1525,12 @@ const NEW_MAIN5_G=[{"n": "35-60 / 太平大里東區 / 在地老闆有錢訊號�
 (function(){
   const mg7=document.getElementById('main-aud-grid-5');
   if(mg7)mg7.innerHTML=NEW_MAIN5_G.map((g,i)=>buildAudCard(g,i,'m5_',false)).join('');
+})();
+
+const NEW_MAIN6_G=[{"n": "35-60 / 太平大里 / 工具品牌控的五金老闆（牧田得偉×皮卡改裝×海釣泡茶）", "sub": "不打泛用五金行字眼·改用專業工具品牌當身分辨識·延伸至善人本五金自營商(優)的B2B零部件DNA", "logic": "資料庫顯示只放五金行、手動工具、工具箱這類通用字幾乎都評差（勝興豐川五金相關、華偉知見五金日用品、佳瓚大讚機械五金），因為一般會逛五金行的人太多。真正的五金工具老闆會追專業工具品牌：牧田、得偉、美沃奇、博世、史丹利、實耐寶，這些是Meta可搜尋的品牌興趣，一般上班族很少按讚，等於用品牌當身分辨識。生意面延伸至善人本「伸港和美/五金自營商」評優的標籤：批發、B2B、零部件市場、不鏽鋼、金屬加工、建材，加上LUCE VIVA有效組用過的貿易展。生活面用老闆的真實週末：開皮卡和改裝車（至善人本加改裝車後仍評優）、海釣、泡茶，再用Lexus、賓士篩預算。避開本案07-27已推的「建材五金×水電行老闆換屋族」與已失敗的五金傳產＋親子＋室內設計疊加。工具品牌與皮卡車款為新方向，尚未實測。", "lm": ["坤悅涵仰基地 中興東路×中平路口（+5 公里）", "大里樹孝路商圈（+3 公里）"], "tags": [["Makita", "牧田"], ["DeWalt", "得偉"], ["Milwaukee Tool", "美沃奇"], ["Bosch", "博世"], ["Stanley Black & Decker", "史丹利百得"], ["Snap-on", "實耐寶"], ["Power tool", "電動工具"], ["Hardware store", "五金行"], ["Wholesale", "批發"], ["Business-to-business", "企業對企業"], ["Automotive aftermarket", "零部件市場"], ["Stainless steel", "不鏽鋼"], ["Metalworking", "金屬加工"], ["Building material", "建材"], ["Trade show", "設計貿易展和專業組織"], ["Procurement", "採購"], ["Pickup truck", "皮卡車"], ["Toyota Hilux", "Toyota Hilux"], ["Ford Ranger", "Ford Ranger"], ["Modified car", "改裝車"], ["Lexus", "Lexus 汽車"], ["Mercedes-Benz", "賓士"], ["Saltwater fishing", "海釣"], ["Recreational fishing", "休閒釣魚"], ["Tea", "茶葉品牌"], ["Self-employment", "自僱"], ["Sole proprietorship", "獨資企業"], ["Wealth", "財富"]]}];
+(function(){
+  const mg8=document.getElementById('main-aud-grid-6');
+  if(mg8)mg8.innerHTML=NEW_MAIN6_G.map((g,i)=>buildAudCard(g,i,'m6_',false)).join('');
 })();
 
 function switchTab(name){
