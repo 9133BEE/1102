@@ -233,7 +233,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
 
 <!-- ── Tab切換 ── -->
 <div class="tab-bar">
-  <button class="tab-btn active" onclick="switchTab('main')">主粉專（31組 · $16,784）</button>
+  <button class="tab-btn active" onclick="switchTab('main')">主粉專（32組 · $16,784）</button>
   <button class="tab-btn" onclick="switchTab('1510')">1510（24組 · $12,685）</button>
 </div>
 
@@ -527,6 +527,13 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
     <div class="sec-title">新推受眾（10組）· 興趣嗜好導向全新方向 · 2026-08-07</div>
     <div class="note-bar">過去68組受眾幾乎覆蓋所有職業/產業別定向（公務員、醫生、銀行、軍官、車商、銀樓、水電五金等）與大部分興趣嗜好，但實測CPL持續偏高、轉換不穩定。這10組刻意跳出「職業頭銜」框架，改用真實存在於Meta興趣分類中的生活嗜好（高爾夫、品飲、正念、路跑、居家咖啡等）做定向，鎖定30-65歲、有穩定消費力但不靠職稱定義自己的族群，且逐一排除過去68組已用過的主題。</div>
     <div id="main-aud-grid-4" class="aud-grid-2"></div>
+  </div>
+
+  <!-- 新推受眾 第五批 2026-12-18 -->
+  <div class="section">
+    <div class="sec-title">新推受眾（1組）· 2000萬預算置產族 · 更新 2026-12-18</div>
+    <div class="note-bar">用戶指定抓「有預算買2000萬上下」的受眾。合併本案兩條已驗證DNA：1510金融保險＋精品（全案最低CPL NT$570）與換屋自營商傳產（全案最多訊息），用財富管理、稅務、精品、豪華車篩出負擔能力，不用職稱頭銜。591目前仍標示預售、2027下半年完工、價格待定。</div>
+    <div id="main-aud-grid-5" class="aud-grid-2"></div>
   </div>
 
 </div><!-- end tab-main -->
@@ -1505,6 +1512,12 @@ const NEW_1510_3_G=[{n:'30-58 / 東區太平大里 / 攝影空拍機生活紀錄
 (function(){
   const g3=document.getElementById('1510-aud-grid-3');
   if(g3)g3.innerHTML=NEW_1510_3_G.map((g,i)=>buildAudCard(g,i,'l3',true)).join('');
+})();
+
+const NEW_MAIN5_G=[{"n": "30-60 / 東區太平大里 / 2000萬預算置產族（金融保險×精品×自營商）", "sub": "1510金融保險精品組(全案最低CPL)＋換屋自營商傳產(全案最強)兩條有效DNA合併·對應2000萬上下總價", "logic": "用戶指定抓「有預算買2000萬上下房子」的人。本案已驗證兩條有效DNA：①1510「30-64/東區太平太原/金融保險+精品」CPL NT$570 為全案最低，因素材老化停投而非受眾失效；②「35-55/太平東嗣南屯/換屋/自營商/傳產」5則訊息為全案最強。兩者共同點是有自己的資金來源、懂理財、願意為品質花錢，正好是2000萬總價的負擔能力。這組把兩條DNA合在一起，用財富管理、稅務會計、精品、豪華車來篩預算，不用職稱頭銜。刻意避開已證實零轉換的醫生、高管、銀行精算師、高階公務員/軍官/司法官，以及08-07已用過的高爾夫、品酒。基礎房產標籤（房地產、換屋、房貸、已婚、家庭）由用戶自行加。注意：591目前仍標示預售、2027下半年完工、價格待定，若業主說的是成屋或新成屋，請先確認。", "lm": ["坤悅涵仰基地 中興東路×中平路口（+5 公里）", "太原車站（+3 公里）"], "tags": [["Insurance", "保險"], ["Life insurance", "人壽保險"], ["Financial services", "金融服務"], ["Finance", "財經"], ["Tax", "稅務"], ["Accounting", "會計學"], ["Financial adviser", "財務顧問"], ["Wealth management", "財富管理"], ["Asset management", "資產管理"], ["Investment", "投資"], ["Stock market", "股票市場"], ["Exchange-traded fund", "指數股票型基金"], ["Passive income", "被動收入"], ["Personal finance", "個人理財"], ["Credit card", "信用卡"], ["Luxury goods", "精品"], ["Louis Vuitton", "路易威登"], ["Rolex", "勞力士"], ["Fashion accessories", "時尚配件"], ["Department store", "百貨公司"], ["Mercedes-Benz", "賓士"], ["Lexus", "Lexus 汽車"], ["Luxury vehicle", "豪華轎車"], ["Self-employment", "自僱"], ["Small business", "小型企業"], ["Small and medium-sized enterprises", "中小型企業"], ["Wholesale", "批發"], ["Quality of life", "生活品質"]]}];
+(function(){
+  const mg7=document.getElementById('main-aud-grid-5');
+  if(mg7)mg7.innerHTML=NEW_MAIN5_G.map((g,i)=>buildAudCard(g,i,'m5_',false)).join('');
 })();
 
 function switchTab(name){
