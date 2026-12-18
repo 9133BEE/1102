@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="zh-TW">
 <head>
 <meta charset="UTF-8">
@@ -277,19 +277,86 @@ main{padding:28px 40px;max-width:1400px;margin:0 auto}
 .cat-bar{height:100%;background:var(--a);border-radius:2px;transition:width .3s}
 .cat-bar.bad{background:#8a9ac8}
 .cat-badge{font-size:9px;font-weight:700;padding:2px 7px;border-radius:4px;background:var(--goodl);color:var(--good);border:1px solid var(--goodb);white-space:nowrap;flex-shrink:0}
+
+/* ===================== 2026-12 灰白＋酒紅（與受眾資料庫一致） ===================== */
+:root{
+  --bg:#f4f3f2;--s:#fcfcfb;--s2:#f0efed;--s3:#e7e5e2;
+  --bd:#e2e0dd;--bd2:#cdc9c5;--tx:#33302f;--sub:#86817e;--sub2:#a19c98;
+  --a:#7b3a44;--al:#f4ebec;--ab:#dcc3c7;--a-dark:#5e2a33;
+  --good:#5e2a33;--goodl:#f4ebec;--goodb:#dcc3c7;
+  --warn:#86817e;--warnl:#f0efed;--warnb:#cdc9c5;
+  --radius:12px;--radius-pill:8px;
+  --shadow-xs:none;--shadow-sm:0 2px 10px rgba(80,70,50,.05);--shadow-card:none;
+  --mono:'JetBrains Mono',ui-monospace,Consolas,monospace;
+}
+body{font-family:'Noto Sans TC',-apple-system,'PingFang TC','Microsoft JhengHei',sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:.02em}
+header.mast{display:block;height:auto;position:static;box-shadow:none;max-width:1360px;margin:24px auto 0;padding:34px 36px 30px;background:var(--s3);border:1px solid var(--bd);border-radius:18px;color:var(--tx)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:10.5px;letter-spacing:.18em;color:var(--sub);background:var(--s);border:1px solid var(--bd);padding:5px 12px;border-radius:999px;text-transform:uppercase}
+.eyebrow::before{content:'';width:6px;height:6px;border-radius:2px;background:var(--a)}
+.mast-row{display:flex;align-items:flex-end;gap:28px;flex-wrap:wrap;margin-top:16px}
+.mast h1{font-size:34px;font-weight:500;letter-spacing:.12em;line-height:1.2}
+.mast p.lede{font-size:14px;color:var(--sub);margin-top:10px;max-width:760px;line-height:1.75}
+.mast-tools{margin-left:auto;display:flex;gap:8px}
+.mbtn{font-size:12.5px;font-weight:500;color:var(--tx);background:var(--s);border:1px solid var(--bd2);padding:8px 14px;border-radius:10px;text-decoration:none;white-space:nowrap}
+.mbtn:hover{background:var(--s2)}
+.mbtn.on{background:var(--a);border-color:var(--a);color:#fcfcfb}
+.toolbar{max-width:1360px;margin:18px auto 0;background:var(--s);border:1px solid var(--bd);border-radius:14px;padding:10px 16px;box-shadow:none}
+.search-wrap input{border-radius:10px;border:1px solid var(--bd);background:var(--s2);font-weight:400}
+.search-wrap input:focus{border-color:var(--ab);background:var(--s);box-shadow:none}
+.filter-label{font-family:var(--mono);font-weight:600;letter-spacing:.12em;color:var(--sub2)}
+.filter-btn{border:1px solid var(--bd);border-radius:8px;font-weight:400}
+.filter-btn:hover{border-color:var(--ab);color:var(--a);background:var(--al)}
+.filter-btn.on{background:var(--a);border-color:var(--a);color:#fcfcfb;font-weight:500;box-shadow:none}
+.count-badge,.sort-select{border-radius:8px;border:1px solid var(--bd);font-weight:400}
+.sort-select:focus{border-color:var(--ab);box-shadow:none}
+main{max-width:1360px;padding:22px 0 40px}
+.stat-card{border-radius:12px;box-shadow:none;padding:18px 20px 16px}
+.stat-card::after{display:none}
+.stat-card:hover{transform:none;box-shadow:none;border-color:var(--bd2)}
+.stat-card .sc-icon{display:none}
+.stat-card .sn{font-size:30px;font-weight:500;letter-spacing:.02em}
+.stat-card:nth-child(2) .sn,.stat-card:nth-child(3) .sn{color:var(--tx)}
+.stat-card:nth-child(1) .sn{color:var(--a)}
+.stat-card .sl{font-size:11.5px;font-weight:400;letter-spacing:.06em;color:var(--sub);text-transform:none}
+.section-label{font-size:14px;font-weight:500;color:var(--tx);letter-spacing:.08em;text-transform:none}
+.section-label::before{width:14px;height:3px;border-radius:2px}
+.grid{grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px}
+.project-card{border-left:1px solid var(--bd);border-radius:12px;box-shadow:none;padding:18px}
+.project-card:hover{border-color:var(--ab);box-shadow:var(--shadow-sm);transform:translateY(-2px)}
+.card-icon{border-radius:10px;box-shadow:none;font-weight:500;font-size:15px}
+.card-name{font-weight:500;letter-spacing:.04em}
+.card-loc{line-height:1.5}
+.status-pill{border-radius:6px;font-weight:500;letter-spacing:.06em}
+.status-active{background:var(--al);color:var(--a-dark);border-color:var(--ab)}
+.card-stats{border-radius:10px}
+.card-stat .csn{font-weight:500;font-size:19px;letter-spacing:0}
+.card-stat .csn.cpl-good{color:var(--a)}
+.card-stat .csn.cpl-warn{color:var(--sub)}
+.card-stat .csl{font-weight:400;letter-spacing:.06em;font-size:10px;text-transform:none}
+.card-tag{border-radius:6px;font-weight:400;background:var(--s2);color:var(--sub);border:1px solid var(--bd)}
+.card-tag.region{background:var(--al);color:var(--a-dark);border-color:var(--ab)}
+.card-arrow{border-radius:8px}
+.project-card:hover .card-arrow{background:var(--a);border-color:var(--a)}
+.foot{max-width:1360px;margin:0 auto 32px;font-size:12px;color:var(--sub2);letter-spacing:.06em}
+@media(max-width:1420px){header.mast,.toolbar{margin-left:16px;margin-right:16px}main{padding:22px 16px 40px}.foot{margin:0 16px 32px}}
+@media(max-width:900px){.stats-row{grid-template-columns:repeat(2,1fr)}.mast h1{font-size:28px}.mast-tools{margin-left:0}}
 </style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 </head>
 <body>
 
-<header>
-  <div class="hlogo">M</div>
-  <span class="htitle">META 受眾分析</span>
-  <span class="hsubt">· 9133BEE</span>
-  <div class="hdivider"></div>
-  <nav class="hnav">
-    <a href="hub.html" class="on">案件總覽</a>
-    <a href="index.html">興趣標籤庫</a>
-  </nav>
+<header class="mast">
+  <span class="eyebrow">Report Archive・報告集</span>
+  <div class="mast-row">
+    <div>
+      <h1>受眾分析報告集</h1>
+      <p class="lede">每個建案一份受眾分析報告：投放成效、受眾組數與更新日期，點卡片進入完整分析。</p>
+    </div>
+    <div class="mast-tools">
+      <a class="mbtn on" href="hub.html">報告集</a>
+      <a class="mbtn" href="index.html">回受眾資料庫</a>
+    </div>
+  </div>
 </header>
 
 <div class="toolbar">
@@ -354,6 +421,7 @@ main{padding:28px 40px;max-width:1400px;margin:0 auto}
     <div class="empty-sub">請嘗試其他搜尋條件</div>
   </div>
 </main>
+<div class="foot">受眾分析報告集・9133BEE</div>
 
 <script>
 // ── 案件資料庫（往後每新增一案在此加一筆）──
@@ -1015,10 +1083,10 @@ function renderGrid(list) {
     return `
     <a class="project-card" href="${p.file}">
       <div class="card-head">
-        <div class="card-icon" style="background:linear-gradient(135deg,${p.color},${p.color2||darken(p.color)})">${p.icon}</div>
+        <div class="card-icon" style="background:${acctBg(p)}">${p.icon}</div>
         <div class="card-meta">
           <div class="card-name">${p.name}</div>
-          <div class="card-loc">📍 ${p.location}</div>
+          <div class="card-loc">${p.location}</div>
         </div>
         <div class="card-status">
           <span class="status-pill ${p.status === 'active' ? 'status-active' : 'status-done'}">
@@ -1051,6 +1119,13 @@ function updateStats(list) {
   const weightedCpl = totalLeads > 0 ? Math.round(totalSpend / totalLeads) : 0;
   document.getElementById('avgCpl').textContent = weightedCpl > 0 ? 'NT$' + weightedCpl : '—';
   document.getElementById('activeCount').textContent = list.filter(p => p.status === 'active').length;
+}
+
+// 帳號配色對應到灰白酒紅：主粉專=酒紅、1510=灰藍、雙帳號=酒紅→灰藍
+function acctBg(p) {
+  const m = {'#7a5a8a':'#7b3a44','#607d96':'#6b7781'};
+  const c1 = m[p.color] || p.color, c2 = p.color2 ? (m[p.color2] || p.color2) : null;
+  return c2 ? `linear-gradient(135deg,${c1} 50%,${c2} 50%)` : c1;
 }
 
 function darken(hex) {
