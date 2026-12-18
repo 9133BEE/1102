@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html><html lang="zh-TW"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>META 受眾工具</title>
+<!DOCTYPE html><html lang="zh-TW"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>受眾資料庫｜Audience Workbench</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 :root{
@@ -124,134 +124,6 @@ select:focus{border-color:var(--a);box-shadow:0 0 0 3px rgba(96,125,150,.12)}
 mark{background:#fef3c7;color:#92400e;border-radius:3px;padding:0 2px;font-weight:inherit}
 ::-webkit-scrollbar{width:5px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:var(--bd2);border-radius:3px}
 
-/* ── AI Generation form ── */
-.gr-wrap{max-width:840px;margin:0 auto;padding:20px 0}
-.gr-card{background:#fff;border:1px solid var(--bd);border-radius:var(--radius-card);padding:0;margin-bottom:16px;overflow:hidden;box-shadow:var(--shadow-xs)}
-.gr-card-head{padding:14px 18px;border-bottom:1px solid var(--bd);background:linear-gradient(to right,var(--al),var(--s));display:flex;align-items:center;gap:8px}
-.gr-title{font-size:13px;font-weight:700;color:var(--a);letter-spacing:-.1px;flex:1}
-.gr-card-body{padding:16px 18px}
-.gr-row{display:flex;align-items:center;gap:8px;margin-bottom:8px}
-.gr-cat{padding:8px 10px;background:var(--s2);border:1.5px solid var(--bd);border-radius:8px;font-size:12px;color:var(--tx);outline:none;flex:1;transition:var(--transition)}
-.gr-cat:focus{border-color:var(--a);box-shadow:0 0 0 3px rgba(96,125,150,.10)}
-.gr-pct{width:64px;padding:8px 8px;background:var(--s2);border:1.5px solid var(--bd);border-radius:8px;font-size:12px;color:var(--tx);outline:none;text-align:right;transition:var(--transition)}
-.gr-pct:focus{border-color:var(--a);box-shadow:0 0 0 3px rgba(96,125,150,.10)}
-.gr-del{width:28px;height:28px;background:none;border:1.5px solid var(--bd2);border-radius:50%;color:var(--sub);cursor:pointer;font-size:15px;display:flex;align-items:center;justify-content:center;flex-shrink:0;line-height:1;transition:var(--transition)}
-.gr-del:hover{background:#fee2e2;border-color:#fca5a5;color:#dc2626}
-.gr-add{padding:7px 16px;background:var(--al);border:1.5px solid var(--ab);border-radius:var(--radius-pill);color:var(--a);font-size:12px;cursor:pointer;font-weight:600;margin-top:4px;transition:var(--transition)}
-.gr-add:hover{background:var(--a);color:#fff;border-color:var(--a)}
-.gr-kw{flex:1;padding:7px 10px;background:var(--s2);border:1.5px solid var(--bd);border-radius:8px;font-size:12px;color:var(--tx);outline:none;transition:var(--transition)}
-.gr-kw:focus{border-color:var(--a);box-shadow:0 0 0 3px rgba(96,125,150,.10)}
-.gr-kw-cnt{font-size:11px;color:var(--sub);white-space:nowrap;flex-shrink:0;min-width:64px}
-.gr-total{font-size:12px;color:var(--sub);margin-top:10px;padding:6px 12px;background:var(--s2);border-radius:8px;border:1px solid var(--bd);display:inline-block}
-.gr-total.ok{color:var(--good);font-weight:700;background:var(--goodl);border-color:var(--goodb)}
-.gr-total.over{color:#dc2626;font-weight:700;background:#fee2e2;border-color:#fca5a5}
-.dist-wrap{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
-.dist-cb{display:none}
-.dist-lbl{padding:5px 12px;border:1.5px solid var(--bd);border-radius:var(--radius-pill);font-size:12px;color:var(--sub);cursor:pointer;transition:var(--transition)}
-.dist-cb:checked+.dist-lbl{background:var(--al);border-color:var(--a);color:var(--a);font-weight:700}
-.gr-poi{margin-top:10px;font-size:12px;color:var(--a);background:var(--al);border:1px solid var(--ab);border-radius:8px;padding:9px 13px;display:none;line-height:1.7}
-.gr-btn{width:100%;padding:14px;background:linear-gradient(135deg,var(--a),var(--a-dark));color:#fff;border:none;border-radius:var(--radius-card);font-size:14px;font-weight:700;cursor:pointer;transition:var(--transition);letter-spacing:.2px;box-shadow:0 2px 8px rgba(96,125,150,.30);margin-top:4px}
-.gr-btn:hover{background:linear-gradient(135deg,var(--a-dark),#3a5470);box-shadow:0 4px 14px rgba(96,125,150,.42);transform:translateY(-1px)}
-.gr-btn:active{transform:scale(.99)}
-.gr-pkg-title{display:flex;align-items:center;gap:8px;margin-bottom:10px}
-.cp-all{padding:5px 14px;background:var(--s2);border:1.5px solid var(--bd2);border-radius:var(--radius-pill);font-size:11px;color:var(--sub);cursor:pointer;font-weight:600;margin-left:auto;transition:var(--transition)}
-.cp-all:hover{background:var(--al);border-color:var(--ab);color:var(--a)}
-
-/* ── Leju price panel ── */
-.leju-header{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:8px}
-.leju-title{font-size:11px;font-weight:600;color:var(--tx);letter-spacing:.02em}
-.leju-unit{font-size:10px;color:var(--sub)}
-.leju-rows{display:flex;flex-direction:column;gap:4px}
-.leju-row{display:grid;grid-template-columns:46px 1fr 30px;align-items:center;gap:6px}
-.leju-label{font-size:11px;color:var(--sub);text-align:right;white-space:nowrap}
-.leju-label.is-current{color:var(--tx);font-weight:600}
-.leju-bar-track{height:6px;background:var(--bd);border-radius:3px;overflow:hidden}
-.leju-bar-fill{height:100%;border-radius:3px;background:var(--ab);transition:width .35s ease}
-.leju-bar-fill.is-current{background:var(--a-dark)}
-.leju-value{font-size:10px;color:var(--sub);text-align:right;white-space:nowrap}
-.leju-value.is-current{color:var(--tx);font-weight:600}
-.leju-source{margin-top:7px;font-size:9.5px;color:var(--bd2);text-align:right}
-/* ── leju building price panel ── */
-#leju-bldg-panel{margin-top:10px}
-.lbp-card{background:var(--s);border:1px solid var(--bd);border-radius:var(--radius-card);box-shadow:var(--shadow-xs);padding:14px 16px 12px}
-.lbp-header{display:flex;align-items:baseline;gap:10px;margin-bottom:10px}
-.lbp-title{font-size:13px;font-weight:600;color:var(--tx);letter-spacing:.02em}
-.lbp-subtitle{font-size:11px;color:var(--sub)}
-.lbp-refline-label{font-size:11px;color:var(--a-dark);white-space:nowrap}
-.lbp-chart{position:relative;padding-top:18px}
-.lbp-refline{position:absolute;top:0;bottom:0;width:1px;background:var(--a);opacity:.85;pointer-events:none;z-index:2}
-.lbp-refline-tick{position:absolute;top:0;transform:translateX(-50%);font-size:10px;color:var(--a-dark);font-weight:600;white-space:nowrap;background:var(--s);padding:0 3px;border-radius:3px;border:1px solid var(--ab);line-height:16px}
-.lbp-row{display:grid;grid-template-columns:90px 1fr 52px;align-items:center;gap:0 7px;height:22px;margin-bottom:2px}
-.lbp-row:last-child{margin-bottom:0}
-.lbp-name{font-size:11px;color:var(--tx);text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:22px}
-.lbp-track{position:relative;height:10px;background:var(--s3);border-radius:3px;overflow:visible}
-.lbp-bar{height:100%;border-radius:3px;background:var(--ab);transition:width .35s ease}
-.lbp-row--nearest .lbp-bar{background:var(--a)}
-.lbp-row--nearest .lbp-name{color:var(--a-dark);font-weight:600}
-.lbp-price{font-size:11px;color:var(--sub);text-align:right;white-space:nowrap;line-height:22px}
-.lbp-row--nearest .lbp-price{color:var(--a-dark);font-weight:600}
-.lbp-source{margin-top:8px;font-size:10px;color:var(--sub);text-align:right}
-.lbp-mode-btn{margin-left:auto;padding:2px 8px;font-size:10px;background:var(--s2);border:1px solid var(--bd);border-radius:4px;cursor:pointer;color:var(--sub);font-family:inherit;line-height:1.4;flex-shrink:0}
-.lbp-mode-btn:hover{color:var(--a);border-color:var(--a)}
-/* ── building name autocomplete ── */
-.bldg-search-block{display:flex;flex-direction:column;gap:6px;margin-bottom:8px}
-.bldg-input-row{display:flex;gap:6px;align-items:stretch}
-.ac-wrap{position:relative;flex:1;min-width:0}
-.bldg-input{width:100%;box-sizing:border-box;padding:8px 12px;font-size:12px;color:var(--tx);background:var(--s2);border:1.5px solid var(--bd);border-radius:8px;outline:none;font-family:inherit;transition:var(--transition)}
-.bldg-input:focus{border-color:var(--a)}
-.bldg-input::placeholder{color:var(--sub);opacity:.7}
-.ac-dropdown{position:fixed;z-index:9999;margin:0;padding:4px 0;list-style:none;background:var(--s);border:1px solid var(--bd);border-radius:8px;box-shadow:0 4px 16px rgba(0,0,0,.14);max-height:218px;overflow-y:auto}
-.ac-dropdown[hidden]{display:none}
-.ac-item{display:flex;flex-direction:column;gap:2px;padding:9px 13px;cursor:pointer;border-left:3px solid transparent;transition:background .1s,border-color .1s}
-.ac-item:hover,.ac-item[aria-selected=true]{background:var(--s2);border-left-color:var(--a)}
-.ac-item__name{font-size:12px;font-weight:500;color:var(--tx)}
-.ac-item:hover .ac-item__name{color:var(--a)}
-.ac-item__meta{font-size:11px;color:var(--sub)}
-.ac-item--loading,.ac-item--empty{flex-direction:row;align-items:center;gap:8px;cursor:default;font-size:11px;color:var(--sub)}
-.ac-item--loading:hover,.ac-item--empty:hover{background:transparent;border-left-color:transparent}
-.ac-spinner{display:inline-block;width:12px;height:12px;border:2px solid var(--ab);border-top-color:var(--a);border-radius:50%;flex-shrink:0;animation:ac-spin .7s linear infinite}
-@keyframes ac-spin{to{transform:rotate(360deg)}}
-.sec-divider{display:flex;align-items:center;gap:8px;margin:10px 0 8px;color:var(--sub);font-size:11px;user-select:none}
-.sec-divider::before,.sec-divider::after{content:'';flex:1;height:1px;background:var(--bd)}
-/* ── extra tags (off-database) grid redesign ── */
-.xtag-section{margin-top:18px;padding-top:14px;border-top:1px solid var(--bd)}
-.xtag-hd{display:flex;align-items:center;gap:8px;margin-bottom:12px}
-.xtag-hd-title{font-size:11px;font-weight:700;color:var(--sub);letter-spacing:.6px;flex:1}
-.xtag-shuffle-all{background:none;border:1.5px solid var(--bd);border-radius:20px;padding:3px 10px;font-size:11px;cursor:pointer;color:var(--sub);display:flex;align-items:center;gap:4px;transition:border-color .15s,color .15s;font-family:inherit}
-.xtag-shuffle-all:hover{border-color:var(--a);color:var(--a)}
-.xtag-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
-.xtag-card{background:var(--s2);border:1px solid var(--bd);border-radius:10px;padding:10px 12px}
-.xtag-card-hd{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:8px}
-.xtag-card-cat{font-size:12px;font-weight:700;color:var(--tx);line-height:1.3}
-.xtag-card-en{font-size:10px;color:var(--sub);margin-top:1px}
-.xtag-card-shuf{background:none;border:none;cursor:pointer;font-size:15px;color:var(--sub);padding:2px;line-height:1;transition:color .15s,transform .3s;flex-shrink:0}
-.xtag-card-shuf:hover{color:var(--a)}
-.xtag-chips{display:flex;flex-wrap:wrap;gap:5px}
-.xtag-chip{padding:4px 9px;font-size:10px;background:var(--s);border:1px solid var(--bd);border-radius:14px;cursor:pointer;color:var(--tx);transition:background .1s,border-color .1s;white-space:nowrap;display:inline-flex;align-items:center;gap:4px}
-.xtag-chip:hover{background:var(--al);border-color:var(--a)}
-.xtag-chip.copied{background:var(--a);color:#fff;border-color:var(--a)}
-.xtag-chip-en{font-weight:500;color:var(--tx)}
-.xtag-chip-zh{color:var(--sub)}
-.xtag-chip:hover .xtag-chip-en,.xtag-chip:hover .xtag-chip-zh{color:var(--a-dark)}
-.xtag-chip.copied .xtag-chip-en,.xtag-chip.copied .xtag-chip-zh{color:#fff}
-/* ── AI reasoning box ── */
-.ai-reason-box{margin-bottom:14px;padding:12px 16px;background:var(--s2);border:1px solid var(--bd2);border-radius:var(--radius-card);font-size:11px;color:var(--tx);line-height:1.7}
-.ai-r-hd{font-size:11px;font-weight:700;color:var(--a-dark);margin-bottom:8px;padding-bottom:6px;border-bottom:1px solid var(--bd);letter-spacing:.3px}
-.ai-r-row{display:flex;gap:8px;padding:2px 0;align-items:baseline}
-.ai-r-n{flex-shrink:0;width:16px;height:16px;background:var(--a);color:#fff;border-radius:50%;font-size:9px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;margin-top:1px}
-.ai-r-rules{color:var(--sub)}
-/* ── Generated package output cards ── */
-.ai-insight{margin-bottom:16px;padding:14px 18px;background:linear-gradient(135deg,var(--al),#f8fbff);border:1.5px solid var(--ab);border-radius:var(--radius-card);font-size:12px;color:var(--a-dark);box-shadow:var(--shadow-xs);position:relative}
-.ai-insight::before{content:"AI";position:absolute;top:-1px;left:16px;background:var(--a);color:#fff;font-size:9px;font-weight:800;padding:1px 7px;border-radius:0 0 5px 5px;letter-spacing:.5px}
-.ai-insight b{color:var(--tx)}
-.ai-insight .ai-sub{color:var(--sub);margin-top:4px;display:block;line-height:1.5}
-.pkg-out{background:var(--s);border:1px solid var(--bd);border-radius:var(--radius-card);overflow:hidden;box-shadow:var(--shadow-xs);margin-bottom:14px;transition:var(--transition)}
-.pkg-out:hover{border-color:var(--ab);box-shadow:var(--shadow-sm);transform:translateY(-1px)}
-.pkg-out-head{background:linear-gradient(135deg,var(--s3) 0%,var(--s) 100%);border-bottom:1px solid var(--bd);padding:12px 16px;display:flex;align-items:center;gap:8px}
-.pkg-out-body{padding:12px 16px}
-.pkg-loc-row{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:10px;padding-bottom:10px;border-bottom:1px solid var(--bd)}
-.pkg-desc{font-size:11px;color:var(--sub);margin-bottom:10px;padding:8px 12px;background:var(--s2);border-radius:8px;border-left:3px solid var(--ab);line-height:1.6}
-
 /* ── Multi-select dropdown ── */
 .msel{position:relative}
 .msel-btn{padding:7px 12px;background:var(--s2);border:1.5px solid var(--bd);border-radius:var(--radius-pill);font-size:12px;color:var(--tx);cursor:pointer;font-weight:500;white-space:nowrap;transition:var(--transition)}
@@ -292,23 +164,205 @@ mark{background:#fef3c7;color:#92400e;border-radius:3px;padding:0 2px;font-weigh
 .rtag:hover{border-color:var(--ab);background:var(--al);color:var(--a);transform:translateY(-1px);box-shadow:var(--shadow-sm)}
 .rtag:active{transform:scale(.97)}
 .rtz{font-size:9.5px;color:var(--sub);margin-top:1px;font-weight:500;line-height:1.2}
-</style><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script></head><body>
-<header>
-  <div class="logo">M</div>
-  <div class="htxt"><h1>META 受眾標籤工具</h1><p>點擊標籤複製搜尋詞 → 貼入 META Ads Manager</p></div>
-  <div class="hstats">
-    <div class="hstat"><div class="hn" id="statTags"></div><div class="hl">標籤數</div></div>
-    <div class="hstat"><div class="hn">15</div><div class="hl">大分類</div></div>
-    <div class="hstat"><div class="hn">343</div><div class="hl">優等受眾包</div></div>
-    <a href="hub.html" style="margin-left:16px;font-size:12px;color:var(--a);text-decoration:none;padding:5px 13px;border:1.5px solid var(--ab);border-radius:20px;background:var(--al);font-weight:600;white-space:nowrap;transition:all .15s" onmouseover="this.style.background='var(--a)';this.style.color='#fff'" onmouseout="this.style.background='var(--al)';this.style.color='var(--a)'">📁 報告集</a>
+
+/* ===================== 2026-12 視覺改版：暖紙編輯風 ===================== */
+:root{
+  --bg:#f4efe6;--s:#fffdf8;--s2:#f1e9dc;--s3:#ece2d2;
+  --bd:#ddd2c0;--bd2:#c9bca6;
+  --tx:#1f1d1a;--sub:#6f685d;
+  --a:#1f6b57;--al:#e3eee8;--ab:#9cc2b4;--a-dark:#174f40;
+  --tan:#c4ad85;--gold:#f0c75e;--goldl:#fbefc9;--ng:#9b4237;--ngl:#f5e2dd;
+  --radius-card:2px;--radius-chip:2px;--radius-pill:3px;
+  --shadow-xs:none;--shadow-sm:0 2px 10px rgba(60,45,20,.06);--shadow-md:0 6px 20px rgba(60,45,20,.12);--shadow-bar:none;
+  --serif:'Noto Serif TC','Songti TC','PMingLiU',serif;
+  --mono:'IBM Plex Mono',ui-monospace,Consolas,monospace;
+}
+body{font-family:'Noto Sans TC',-apple-system,'PingFang TC','Microsoft JhengHei',sans-serif;background:var(--bg);color:var(--tx);font-weight:400;-webkit-font-smoothing:antialiased}
+
+/* masthead */
+header.mast{display:block;background:transparent;border:none;box-shadow:none;width:auto;max-width:1360px;margin:0 auto;padding:30px 32px 0}
+.eyebrow{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--a);border-bottom:1px solid var(--tan);padding-bottom:4px;text-transform:uppercase}
+.mast-row{display:flex;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-top:14px}
+.mast h1{font-family:var(--serif);font-size:40px;font-weight:900;letter-spacing:.02em;line-height:1.15;color:var(--tx)}
+.mast p.lede{font-size:15px;color:var(--sub);margin-top:10px;max-width:720px;line-height:1.7}
+.mast-stats{margin-left:auto;display:flex;gap:26px;align-items:flex-end}
+.mstat{text-align:right}
+.mstat b{display:block;font-family:var(--serif);font-size:26px;font-weight:700;line-height:1;color:var(--tx)}
+.mstat span{display:block;font-size:11px;color:var(--sub);margin-top:5px;letter-spacing:.06em}
+.mast-tools{display:flex;gap:8px;margin-left:8px}
+.mbtn{font-size:12.5px;font-weight:500;color:var(--tx);background:transparent;border:1px solid var(--bd2);padding:7px 14px;border-radius:2px;cursor:pointer;text-decoration:none;font-family:inherit;white-space:nowrap}
+.mbtn:hover{border-color:var(--a);color:var(--a)}
+.mbtn.on{background:var(--a);border-color:var(--a);color:#fff}
+.mast-rule{height:2px;background:var(--tx);margin-top:22px}
+body.demo .hub-link{display:none}
+
+/* tabs */
+.tabs{background:transparent;border-bottom:1px solid var(--bd);padding:0;gap:30px;max-width:1360px;margin:0 auto;padding:0 32px;display:flex}
+.tab{padding:14px 2px 12px;font-size:15px;font-weight:500;color:var(--sub);border-bottom:2px solid transparent;margin-bottom:-1px;background:none!important;border-radius:0!important}
+.tab:hover{color:var(--tx)}
+.tab.on{color:var(--tx);border-bottom-color:var(--a);font-weight:700;background:none}
+
+/* notices */
+.note{background:var(--s3);border-left:3px solid #c9822e;padding:13px 18px;font-size:13.5px;color:#4a4339;line-height:1.7;margin-bottom:18px}
+.note b{font-weight:700;color:var(--tx);margin-right:10px}
+.demo-note{display:none;max-width:1360px;margin:18px auto 0;padding:0 32px}
+body.demo .demo-note{display:block}
+.demo-note .note{margin:0}
+
+/* sticky toolbars */
+.bar{background:rgba(244,239,230,.96);border-bottom:1px solid var(--bd);padding:12px 32px;backdrop-filter:blur(6px)}
+.sw input,select,.msel-btn{background:var(--s);border:1px solid var(--bd2);border-radius:2px}
+.sw input:focus{box-shadow:none;border-color:var(--a)}
+.cnt{background:transparent;border:none;font-family:var(--mono);font-size:11.5px}
+.ttu{border-radius:2px;border:1px solid var(--bd2)}
+.msel-btn.has{background:var(--al);border-color:var(--a)}
+.msel-panel{border-radius:2px}
+
+/* interest library */
+#pi.on{max-width:1360px;margin:0 auto;padding:0 32px}
+.i-side{background:transparent;border-right:1px solid var(--bd);padding:22px 18px 22px 0;width:220px;top:0}
+.i-main{padding:22px 0 40px 28px}
+.i-search{background:transparent;border:none;border-bottom:1px solid var(--bd2);border-radius:0;padding:8px 2px;font-size:14px}
+.i-search:focus{border-color:var(--a)}
+.i-side-lbl{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;color:var(--sub);border-top:none}
+.i-cat-item{border-radius:0;padding:6px 8px;font-size:13.5px}
+.i-cat-item:hover{background:var(--s3)}
+.i-cat-item.active{background:transparent;color:var(--a);font-weight:700;box-shadow:inset 2px 0 0 var(--a)}
+.i-cat-n{font-family:var(--mono)}
+.i-quick-btn{border-radius:2px!important;background:var(--s)!important;border:1px solid var(--bd2)!important;color:var(--tx)!important}
+.i-quick-btn.active{border-color:var(--a)!important;color:var(--a)!important}
+.i-rand-btn{border-radius:2px;background:var(--tx)}
+.i-rand-btn:hover{background:var(--a)}
+.io-head{display:flex;align-items:baseline;gap:14px;border-bottom:2px solid var(--tx);padding-bottom:10px;margin-bottom:18px}
+.io-head h2{font-family:var(--serif);font-size:24px;font-weight:700}
+.io-head span{font-size:13px;color:var(--sub);font-family:var(--mono)}
+.io-head .io-hint{margin-left:auto;font-family:inherit}
+.tagboxes{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px;grid-auto-flow:dense;align-items:start}
+.catbox{background:var(--s);border:1px solid var(--bd);padding:14px 16px 16px}
+.catbox.big{grid-column:1/-1}
+.catbox-hd{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--bd);padding-bottom:9px;margin-bottom:12px}
+.catbox-hd span{font-family:var(--serif);font-size:16px;font-weight:700}
+.catbox-hd em{font-style:normal;font-family:var(--mono);font-size:11.5px;color:var(--sub)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.card.chip{display:inline-flex;flex-direction:row;align-items:baseline;gap:6px;padding:4px 9px;border:1px solid #cfc3ae;border-radius:2px;background:#fff;box-shadow:none;transform:none!important;line-height:1.35}
+.card.chip:hover{border-color:var(--a);background:var(--al)}
+.card.chip:active{background:var(--ab)}
+.card.chip .te{font-size:13px;font-weight:500;padding:0;line-height:1.35}
+.card.chip .tz{font-size:11.5px;color:var(--sub)}
+.dot{width:6px;height:6px;border-radius:50%;display:inline-block;align-self:center;flex-shrink:0}
+.dot-rich{background:#b8862a}.dot-young{background:#2d7e8e}.dot-hidden{background:#9b4237}.dot-re{background:#4a7a3a}.dot-tech{background:#4a4a8a}.dot-civil{background:#4f6fa0}.dot-travel{background:#1a7e8e}.dot-biz{background:#a0620a}
+.more-wrap{text-align:center;padding:24px}
+.more-btn{padding:9px 28px;background:var(--tx);color:#fff;border:none;border-radius:2px;font-size:13px;cursor:pointer;font-family:inherit}
+.card{border-radius:2px}
+.rcol-hd{border-radius:2px;background:var(--s3);color:var(--tx);border-color:var(--bd2)}
+.rtag{border-radius:2px}
+
+/* packages */
+#py{max-width:1360px;margin:0 auto;padding:24px 32px 48px}
+.pkg{border-radius:0;border:1px solid var(--bd);border-top:3px solid var(--tan);background:var(--s)}
+.pkg:hover{transform:none;border-color:var(--bd2);border-top-color:var(--a)}
+.pkg>.phd{background:transparent!important}
+.pbadge{background:var(--gold);color:var(--tx);border:none;border-radius:2px}
+.ptitle{font-family:var(--serif);font-size:16px}
+.ptag{border-radius:2px;background:#fff;border-color:#cfc3ae}
+.ptag:hover{transform:none;background:var(--al)}
+
+/* region page */
+#pr{max-width:1360px;margin:0 auto;padding:24px 32px 64px}
+.kpis{display:flex;flex-wrap:wrap;border-top:2px solid var(--tx);border-bottom:1px solid var(--bd);margin-bottom:30px}
+.kpis>div{padding:16px 26px 14px 0;margin-right:26px;border-right:1px solid var(--bd)}
+.kpis>div:last-child{border-right:none}
+.kpis b{display:block;font-family:var(--serif);font-size:30px;font-weight:700;line-height:1}
+.kpis span{display:block;font-size:12px;color:var(--sub);margin-top:6px}
+.kpis .kpi-date{margin-left:auto;text-align:right;margin-right:0;padding-right:0}
+.kpis .kpi-date span{margin:0 0 6px}
+.kpis .kpi-date b{font-family:var(--mono);font-size:15px;font-weight:500}
+.blk-t{font-family:var(--serif);font-size:20px;font-weight:700;margin:34px 0 14px;display:flex;align-items:center;gap:14px}
+.blk-t::after{content:'';flex:1;height:1px;background:var(--bd)}
+.ovw{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.ovw-box{background:var(--s);border:1px solid var(--bd);border-top:3px solid var(--tan);padding:14px 16px 16px;text-decoration:none;color:inherit;transition:border-color .15s}
+.ovw-box:hover{border-top-color:var(--a)}
+.ovw-hd{display:flex;justify-content:space-between;align-items:baseline}
+.ovw-hd span{font-family:var(--serif);font-size:19px;font-weight:700}
+.ovw-hd em{font-style:normal;font-family:var(--mono);font-size:11.5px;color:var(--sub)}
+.ovw-pos{font-size:12px;color:var(--sub);margin:4px 0 12px;padding-bottom:10px;border-bottom:1px solid var(--bd)}
+.ovw-chips{display:flex;flex-wrap:wrap;gap:6px}
+.ovw-chips span{background:var(--s3);border:1px solid var(--bd2);font-size:12.5px;padding:4px 9px}
+.rules{display:grid;grid-template-columns:repeat(auto-fill,minmax(400px,1fr));gap:0;border-top:1px solid var(--bd)}
+.rule{display:flex;gap:16px;padding:16px 18px 16px 0;border-bottom:1px solid var(--bd)}
+.rule-n{font-family:var(--mono);font-size:13px;color:var(--a);padding-top:3px;min-width:22px}
+.rule-t{font-family:var(--serif);font-size:16.5px;font-weight:700;margin-bottom:4px}
+.rule-d{font-size:13.5px;color:#4a4339;line-height:1.7}
+.rule-k{font-size:11.5px;color:var(--sub);margin-top:6px;font-family:var(--mono)}
+.rg-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(560px,1fr));gap:18px;align-items:start}
+.rg-card{background:var(--s);border:1px solid var(--bd);border-top:3px solid var(--tan);scroll-margin-top:16px}
+.rg-hd{padding:20px 22px 16px;border-bottom:1px solid var(--bd)}
+.rg-ttl{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.rg-ttl h3{font-family:var(--serif);font-size:23px;font-weight:700}
+.rg-ttl h3 small{font-size:16px;font-weight:600}
+.rg-city{font-size:12px;color:var(--sub);white-space:nowrap}
+.rg-hd p{font-size:13.5px;color:#4a4339;line-height:1.75;margin-top:8px}
+.rg-sec{padding:14px 22px 16px;border-bottom:1px solid var(--bd)}
+.rg-sec.last{border-bottom:none}
+.rg-lbl{font-size:12px;color:var(--sub);margin-bottom:9px;letter-spacing:.04em}
+.judge{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.jbox{background:var(--s3);border-left:3px solid var(--a);padding:10px 12px}
+.jk{font-size:11.5px;color:var(--sub)}
+.jv{font-size:14px;font-weight:600;margin-top:4px;line-height:1.45}
+.verdict{font-size:13.5px;margin-top:10px;line-height:1.7}
+.pj{display:flex;flex-direction:column;gap:7px}
+.pj-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.pj-chip{background:var(--gold);font-weight:700;font-size:13.5px;padding:3px 10px;white-space:nowrap}
+.pj-d{font-size:13px;color:#4a4339}
+.toptbl{width:100%;border-collapse:collapse}
+.toptbl td{padding:8px 0;border-top:1px dashed var(--bd);vertical-align:top}
+.toptbl tr:first-child td{border-top:none}
+.toptbl .rk{width:28px;font-family:var(--mono);font-size:12px;color:var(--sub);padding-top:10px}
+.toptbl .an{font-size:13.5px;font-weight:500;line-height:1.45}
+.toptbl .ap{font-size:11.5px;color:var(--sub);margin-top:2px}
+.toptbl .num{text-align:right;white-space:nowrap;padding-left:12px}
+.res{display:block;font-size:12px;color:var(--sub)}
+.res b{font-family:var(--serif);font-size:18px;color:var(--tx);margin-right:3px}
+.res-tag{display:inline-block;font-size:11px;color:var(--a);border:1px solid var(--ab);background:var(--al);padding:1px 7px}
+.cost{display:block;font-family:var(--mono);font-size:11.5px;color:var(--sub);margin-top:2px}
+.dna{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.dna ul{list-style:none;display:flex;flex-direction:column;gap:6px}
+.dna li{font-size:13px;line-height:1.55;padding-left:16px;position:relative}
+.dna li::before{position:absolute;left:0;top:0;font-weight:700}
+.ok li::before{content:'＋';color:var(--a);font-size:11px;top:2px}
+.ng li::before{content:'－';color:var(--ng);font-size:11px;top:2px}
+.lms{display:flex;flex-wrap:wrap;gap:6px}
+.lms span{font-size:12.5px;border:1px solid var(--bd2);padding:3px 9px;background:#fff}
+.foot{max-width:1360px;margin:0 auto;padding:22px 32px 40px;font-size:12px;color:var(--sub);border-top:1px solid var(--bd);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.toast{border-radius:2px;background:var(--tx)}
+.btt{border-radius:2px;background:var(--tx)}
+@media(max-width:900px){
+  header.mast,.tabs,#pr,#py,.foot,.demo-note{padding-left:16px;padding-right:16px}
+  .mast h1{font-size:30px}.mast-stats{margin-left:0}
+  #pi.on{padding:0 16px;flex-direction:column}.i-side{width:100%;position:static;max-height:none;border-right:none;border-bottom:1px solid var(--bd)}.i-main{padding:18px 0}
+  .rg-grid{grid-template-columns:1fr}.rules{grid-template-columns:1fr}.judge{grid-template-columns:1fr}.dna{grid-template-columns:1fr}
+}
+
+</style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"></head><body>
+<header class="mast">
+  <div class="eyebrow">Audience Workbench・受眾工作台</div>
+  <div class="mast-row">
+    <div><h1>受眾資料庫</h1><p class="lede">Meta 興趣標籤、實測過的優等受眾包，以及各區域「誰會買、要鎖哪裡」的客群判斷，整理在同一頁。</p></div>
+    <div class="mast-stats">
+      <div class="mstat"><b id="statTags"></b><span>興趣標籤</span></div>
+      <div class="mstat"><b id="statPkgs"></b><span>優等受眾包</span></div>
+      <div class="mstat"><b id="statRegions"></b><span>區域分析</span></div>
+      <div class="mast-tools"><a class="mbtn hub-link" href="hub.html">報告集</a><button class="mbtn" id="demoBtn" onclick="toggleDemo()">展示模式：關</button></div>
+    </div>
   </div>
+  <div class="mast-rule"></div>
 </header>
 <div class="tabs">
   <div class="tab on" onclick="sw('i',this)">興趣標籤庫</div>
   <div class="tab" onclick="sw('y',this)">優等受眾包</div>
-  <div class="tab" onclick="sw('t',this)">類型分析</div>
-  <div class="tab" onclick="sw('g',this)">AI智能生成</div>
+  <div class="tab" onclick="sw('r',this)">區域分析</div>
 </div>
+<div class="demo-note"><div class="note"><b>展示版</b>建案一律以「建案A／B／C」代號呈現，已隱藏成本數字、受眾包內的花費註記與各案報告連結；成效筆數為實際投放累計。</div></div>
 <div class="bar" id="bi" style="display:none">
   <div class="sw"><input id="q_old" placeholder="搜尋標籤（英文或中文）..." oninput="ri()"></div>
   <select id="cat" onchange="ri()">
@@ -352,103 +406,12 @@ mark{background:#fef3c7;color:#92400e;border-radius:3px;padding:0 2px;font-weigh
   <div class="cnt" id="cy">共 343 組</div>
   <button class="ttu" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="回到最上面">↑</button>
 </div>
-<div class="bar" id="bt" style="display:none">
-  <div class="sw"><input id="qt" placeholder="搜尋建案名稱或興趣..." oninput="rt()"></div>
-  <select id="lxf" onchange="rt()"><option value="">全部類型</option>
-<option value="名單">名單 (172)</option>
-<option value="訊息">訊息 (156)</option>
-<option value="1510">1510 (13)</option>
-  </select>
-  <div class="cnt" id="ct2">共 343 組</div>
-  <button class="ttu" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="回到最上面">↑</button>
-</div>
-<div class="bar" id="bg" style="display:none">
-  <span style="font-size:13px;font-weight:600;color:var(--tx)">智能生成受眾包</span>
-  <button class="ttu" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="回到最上面">↑</button>
-</div>
 <div class="main">
   <div class="pg on" id="pi"><div class="i-side"><div class="i-side-lbl">搜尋</div><input class="i-search" id="q" placeholder="關鍵字..." oninput="ri()"><div class="i-count" id="ci"></div><div class="i-quick-btns"><button class="i-quick-btn" id="btnRecentUsed" onclick="selectCat(this,'__recent_used')">最近常用</button><button class="i-quick-btn" id="btnRecentSaved" onclick="selectCat(this,'__recent_saved')">最近儲存</button></div><button class="i-rand-btn" onclick="randomTags()">隨機生成</button><div class="i-rand-info" id="randInfo"></div><div class="i-side-lbl">分類</div><div id="iCats"></div></div><div class="i-main" id="io"></div></div>
   <div class="pg" id="py"><div id="yo" class="pgrid"></div></div>
-  <div class="pg" id="pt"><div id="to" class="pgrid"></div></div>
-  <div class="pg" id="pg">
-    <div class="gr-wrap">
-      <div class="gr-card">
-        <div class="gr-card-head"><div class="gr-title">案件條件（AI依此分析買家輪廓）</div></div>
-        <div class="gr-card-body">
-        <div style="display:flex;gap:16px;margin-bottom:12px;font-size:12px">
-          <label style="display:flex;align-items:center;gap:5px;cursor:pointer"><input type="radio" name="ptype" value="total" checked onchange="togglePtype()"> 總價範圍</label>
-          <label style="display:flex;align-items:center;gap:5px;cursor:pointer"><input type="radio" name="ptype" value="unit" onchange="togglePtype()"> 每坪單價</label>
-        </div>
-        <div id="price-total" style="display:flex;align-items:center;gap:6px;margin-bottom:10px;flex-wrap:wrap">
-          <input id="pt1" type="number" class="gr-pct" style="width:90px" placeholder="1000" oninput="updateCriteria()"> <span style="font-size:12px;color:var(--sub)">萬</span>
-          <span style="color:var(--sub)">－</span>
-          <input id="pt2" type="number" class="gr-pct" style="width:90px" placeholder="1500" oninput="updateCriteria()"> <span style="font-size:12px;color:var(--sub)">萬</span>
-        </div>
-        <div id="price-unit" style="display:none;align-items:center;gap:6px;margin-bottom:10px">
-          <input id="pu1" type="number" class="gr-pct" style="width:90px" placeholder="50" oninput="updateCriteria()"> <span style="font-size:12px;color:var(--sub)">萬／坪</span>
-        </div>
-        <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
-          <span style="font-size:12px;color:var(--sub)">坪數：</span>
-          <input id="sz1" type="number" class="gr-pct" style="width:80px" placeholder="30" oninput="updateCriteria()"> <span style="font-size:12px;color:var(--sub)">坪</span>
-          <span style="color:var(--sub)">－</span>
-          <input id="sz2" type="number" class="gr-pct" style="width:80px" placeholder="45" oninput="updateCriteria()"> <span style="font-size:12px;color:var(--sub)">坪</span>
-        </div>
-        <div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--bd)">
-          <div style="font-size:12px;font-weight:600;color:var(--tx);margin-bottom:8px">廣告類型</div>
-          <div style="display:flex;gap:20px;font-size:12px">
-            <label style="display:flex;align-items:center;gap:5px;cursor:pointer"><input type="radio" name="adtype" value="名單" checked onchange="updateCriteria()"> 名單</label>
-            <label style="display:flex;align-items:center;gap:5px;cursor:pointer"><input type="radio" name="adtype" value="訊息" onchange="updateCriteria()"> 訊息</label>
-            <label style="display:flex;align-items:center;gap:5px;cursor:pointer"><input type="radio" name="adtype" value="1510" onchange="updateCriteria()"> 1510</label>
-          </div>
-        </div>
-        <div id="criteria-box" style="display:none;margin-top:12px;padding:12px 14px;background:var(--s2);border:1px solid var(--bd);border-radius:8px;font-size:11px;line-height:1.9;color:var(--sub)"></div>
-        </div>
-      </div>
-      <div class="gr-card">
-        <div class="gr-card-head"><div class="gr-title">地點設定（選填）</div></div>
-        <div class="gr-card-body">
-        <div style="font-size:11px;color:var(--sub);margin-bottom:10px;line-height:1.6">輸入地址定位 → AI 自動識別地區類型並影響標籤推薦權重</div>
-        <div id="addr-search-block" style="display:flex;gap:6px;margin-bottom:10px">
-          <input id="map-addr" type="text" placeholder="輸入地址或地標，例：台北市信義區松高路" style="flex:1;padding:8px 12px;background:var(--s2);border:1.5px solid var(--bd);border-radius:8px;font-size:12px;color:var(--tx);outline:none;transition:var(--transition)" onkeydown="if(event.key===\'Enter\')searchAddr()">
-          <button onclick="clearBldg();searchAddr();" style="padding:8px 16px;background:var(--a);color:#fff;border:none;border-radius:8px;font-size:12px;cursor:pointer;font-weight:600;white-space:nowrap;flex-shrink:0;box-shadow:var(--shadow-xs);transition:var(--transition)">定位</button>
-        </div>
-        <div id="gr-map" style="height:240px;border-radius:8px;overflow:hidden;border:1px solid var(--bd);margin-bottom:10px"></div>
-        <div id="map-info" style="font-size:11px;color:var(--sub);margin-bottom:10px;padding:8px 12px;background:var(--al);border:1px solid var(--ab);border-radius:8px;display:none;line-height:1.5"></div>
-        <select id="gr-city" onchange="updCity()" style="padding:8px 12px;background:var(--s2);border:1.5px solid var(--bd);border-radius:8px;font-size:12px;color:var(--tx);outline:none;width:100%;margin-bottom:12px;transition:var(--transition)">
-          <option value="">選擇縣市</option>
-          <option>台北市</option><option>新北市</option><option>桃園市</option>
-          <option>台中市</option><option>台南市</option><option>高雄市</option>
-          <option>基隆市</option><option>新竹市</option><option>新竹縣</option>
-          <option>苗栗縣</option><option>彰化縣</option><option>南投縣</option>
-          <option>雲林縣</option><option>嘉義市</option><option>嘉義縣</option>
-          <option>屏東縣</option><option>宜蘭縣</option><option>花蓮縣</option><option>台東縣</option>
-        </select>
-        <div style="font-size:11px;color:var(--sub);margin-bottom:8px;font-weight:600">選擇行政區（可複選，AI依此推薦附近地標）</div>
-        <div id="dist-wrap" class="dist-wrap"><span style="font-size:12px;color:var(--sub)">請先選擇縣市</span></div>
-        <div id="gr-poi" class="gr-poi"></div>
-        <div style="margin-top:16px;padding-top:14px;border-top:1px solid var(--bd)">
-          <div style="font-size:12px;font-weight:700;color:var(--tx);margin-bottom:4px">可接受投放地點 <span style="font-size:11px;font-weight:400;color:var(--sub)">（不限縣市，逗號或頓號分隔）</span></div>
-          <div style="font-size:11px;color:var(--sub);margin-bottom:8px;line-height:1.5">建案在林口但想投南港、內湖？在這裡輸入額外地點，每組受眾包會納入</div>
-          <input id="extra-locs" type="text" placeholder="例：南港、內湖、板橋、竹北" style="width:100%;padding:8px 12px;background:var(--s2);border:1.5px solid var(--bd);border-radius:8px;font-size:12px;color:var(--tx);outline:none;transition:var(--transition)" oninput="previewExtraLocs()">
-          <div id="extra-poi-preview" style="display:none;margin-top:8px;font-size:11px;color:var(--a);background:var(--al);border:1px solid var(--ab);border-radius:8px;padding:8px 12px;line-height:1.8"></div>
-        </div>
-        </div>
-      </div>
-      <div class="gr-card">
-        <div class="gr-card-head"><div class="gr-title">興趣分類 ＆ 占比設定</div></div>
-        <div class="gr-card-body">
-        <div id="gr-rows"></div>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:4px">
-          <button class="gr-add" onclick="addGrRow()">＋ 新增分類</button>
-        </div>
-        <div class="gr-total" id="gr-total">合計：0%</div>
-        </div>
-      </div>
-      <button class="gr-btn" onclick="genPkg()">AI 智能分析並生成 3 組受眾包</button>
-      <div id="gr-out" style="margin-top:16px"></div>
-    </div>
-  </div>
+  <div class="pg" id="pr"><div id="ro"></div></div>
 </div>
+<footer class="foot"><span>受眾資料庫・Meta 廣告受眾工作台</span><span>區域分析整理日期 2026-12-18</span></footer>
 <div class="toast" id="toast"></div>
 <button class="btt" id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="回到最上面">↑</button>
 <script>
@@ -458,9 +421,9 @@ const YOU=[{ta:"30-60 / 公務員 教職",proj:"晴山白里",tags:"廚房::家�
   el.classList.add('on');
   document.querySelectorAll('.pg').forEach(p=>p.classList.remove('on'));
   document.getElementById('p'+n).classList.add('on');
-  ['bi','by','bt','bg','b6'].forEach(id=>{const e=document.getElementById(id);if(e)e.style.display='none'});
+  ['bi','by'].forEach(id=>{const e=document.getElementById(id);if(e)e.style.display='none'});
   if(n!=='i'){const bar=document.getElementById('b'+n);if(bar)bar.style.display='flex';}
-  if(n==='g')setTimeout(initMap,80);
+  window.scrollTo(0,0);
 }
 function hl(s,q){
   if(!q||!s)return s||'';
@@ -578,25 +541,15 @@ function ri(){
   const ciEl=document.getElementById('ci');if(ciEl)ciEl.textContent='共 '+fUniq.length+' 筆';
   if(!fUniq.length){out.innerHTML='<div class="empty">沒有符合的標籤</div>';return;}
   _riAll=fUniq;_riLimit=500;
-  const show=fUniq.slice(0,_riLimit),g={};
-  show.forEach(d=>{if(!g[d.c])g[d.c]=[];g[d.c].push(d);});
-  const more=fUniq.length>_riLimit?'<div style="text-align:center;padding:20px"><button onclick="loadMoreRi()" style="padding:9px 28px;background:var(--a);color:#fff;border:none;border-radius:8px;font-size:13px;font-weight:600;cursor:pointer">顯示更多（還有 '+(f.length-_riLimit)+' 筆）</button></div>':'';
-  out.innerHTML=Object.entries(g).sort((a,b)=>b[1].length-a[1].length).map(([c,items])=>
-    '<div class="sec"><div class="sh"><div class="st">'+c+'</div><div class="sc">'+items.length+' 個</div><div class="ln"></div></div><div class="grid">'+
-    items.map(d=>{
-      const spBadge=d.sp==='rich'?'<div class="tc tc-rich">有錢興趣</div>':d.sp==='young'?'<div class="tc tc-young">年輕興趣</div>':d.sp==='hidden'?'<div class="tc tc-hidden">隱藏興趣</div>':d.sp==='re'?'<div class="tc tc-re">房地產興趣</div>':d.sp==='tech'?'<div class="tc tc-tech">科技業興趣</div>':d.sp==='civil'?'<div class="tc tc-civil">公務員興趣</div>':d.sp==='travel'?'<div class="tc tc-travel">旅遊興趣</div>':d.sp==='biz'?'<div class="tc tc-biz">自營商</div>':'';
-      const savedBadge='';
-      const zhCat=d.c&&d.c!=='其他'?(d.z?d.z+' / '+d.c:d.c):(d.z||'');
-      return '<div class="card" data-cp="'+d.cp.replace(/"/g,'&quot;')+'"><span class="cb">複製</span><div class="te">'+hl(d.cp,q)+'</div>'+(zhCat?'<div class="tz">'+hl(zhCat,q)+'</div>':'')+spBadge+'</div>';
-    }).join('')+'</div></div>'
-  ).join('')+more;
+  const more=fUniq.length>_riLimit?'<div class="more-wrap"><button class="more-btn" onclick="loadMoreRi()">顯示更多（還有 '+(fUniq.length-_riLimit)+' 筆）</button></div>':'';
+  out.innerHTML=tagBoxes(fUniq.slice(0,_riLimit),q,fUniq.length)+more;
 }
 function pkgHtml(d,q){
   const tags=d.tags?d.tags.split('||').map(e=>{const p=e.indexOf('::');return p>-1?{t:e.substring(0,p),c:e.substring(p+2)}:{t:e,c:''};}).filter(x=>x.t.length>1):[];
   const thtml=tags.map(x=>'<div class="ptag" onclick="ct(\''+x.t.replace(/\\/g,'\\\\').replace(/'/g,"\\'")+'\')">'+hl(x.t,q)+(x.c&&x.c!=='其他'?'<span class="ptag-c">'+x.c+'</span>':'')+' </div>').join('');
   const locHtml=d.loc?'<div class="ploc">'+d.loc+'</div>':'';
   const lxHtml=d.lx?'<span style="font-size:10px;color:var(--a);background:var(--al);border:1px solid var(--ab);padding:2px 6px;border-radius:5px;margin-left:6px;font-weight:600">'+d.lx+'</span>':'';
-  return '<div class="pkg"><div class="phd"><div class="pbadge">優</div><div style="flex:1"><div class="ptitle">'+hl(d.proj||'未命名',q)+lxHtml+'</div><div class="psub">'+hl(d.ta,q)+'</div>'+locHtml+'</div></div><div class="ptags">'+thtml+'</div></div>';
+  return '<div class="pkg"><div class="phd"><div class="pbadge">優</div><div style="flex:1"><div class="ptitle">'+hl(pn(d.proj)||'未命名',q)+lxHtml+'</div><div class="psub">'+hl(DEMO?d.ta.replace(/\s*\/?\s*\$[\d,.]+.*$/,''):d.ta,q)+'</div>'+locHtml+'</div></div><div class="ptags">'+thtml+'</div></div>';
 }
 let selProj=new Set();
 function buildProjList(){
@@ -607,7 +560,7 @@ function buildProjList(){
   if(!list)return;
   let h='';
   if(aiCnt>0)h='<label class="msel-item" style="color:var(--sub);border-bottom:1px solid var(--bd);margin-bottom:4px;padding-bottom:6px"><input type="checkbox" class="proj-cb" value="__ai" onchange="onProjCb(this)"> AI識別 (共'+aiCnt+'筆)</label>';
-  h+=named.map(p=>'<label class="msel-item"><input type="checkbox" class="proj-cb" value="'+p.replace(/"/g,'&quot;')+'" onchange="onProjCb(this)"> '+p+'</label>').join('');
+  h+=named.map(p=>'<label class="msel-item"><input type="checkbox" class="proj-cb" value="'+p.replace(/"/g,'&quot;')+'" onchange="onProjCb(this)"> '+esc(pn(p))+'</label>').join('');
   list.innerHTML=h;
 }
 function toggleProj(e){if(e)e.stopPropagation();const p=document.getElementById('proj-panel');p.style.display=p.style.display==='none'?'block':'none';}
@@ -616,14 +569,14 @@ function onProjCb(el){
   const btn=document.getElementById('proj-btn');
   btn.textContent=selProj.size?'已選 '+selProj.size+' 個建案 ▾':'選擇建案 ▾';
   btn.className='msel-btn'+(selProj.size?' has':'');
-  ry();rt();
+  ry();
 }
 function clearProj(){
   selProj.clear();
   document.querySelectorAll('.proj-cb').forEach(c=>c.checked=false);
   document.getElementById('proj-btn').textContent='選擇建案 ▾';
   document.getElementById('proj-btn').className='msel-btn';
-  ry();rt();
+  ry();
 }
 function filterProjOpts(q){document.querySelectorAll('#proj-list .msel-item').forEach(el=>{el.style.display=el.textContent.toLowerCase().includes(q.toLowerCase())?'':'none';});}
 document.addEventListener('click',function(e){const w=document.getElementById('proj-wrap');if(w&&!w.contains(e.target)){const p=document.getElementById('proj-panel');if(p)p.style.display='none';}});
@@ -637,21 +590,6 @@ function ry(){
   // Pass q to pkgHtml so hl() can highlight matched text in results
   out.innerHTML=f.map(d=>pkgHtml(d,q)).join('');
 }
-function rt(){
-  const q=document.getElementById('qt').value.trim().toLowerCase();
-  const lx=document.getElementById('lxf').value;
-  const f=YOU.filter(d=>{if(selProj.size){const ok=selProj.has(d.proj)||(selProj.has('__ai')&&d.proj&&d.proj.startsWith('AI識別：'));if(!ok)return false;}return(!lx||d.lx===lx)&&(!q||d.ta.toLowerCase().includes(q)||d.proj.toLowerCase().includes(q)||d.tags.toLowerCase().includes(q));});
-  document.getElementById('ct2').textContent='共 '+f.length+' 組';
-  const out=document.getElementById('to');
-  if(!f.length){out.innerHTML='<div class="empty">沒有符合的受眾包</div>';return}
-  if(lx){out.innerHTML=f.map(d=>pkgHtml(d,q)).join('');return}
-  const g={};
-  f.forEach(d=>{const k=d.lx||'未分類';if(!g[k])g[k]=[];g[k].push(d)});
-  out.innerHTML=Object.entries(g).sort((a,b)=>b[1].length-a[1].length).map(([lxk,items])=>
-    '<div class="sec"><div class="sh"><div class="st">'+lxk+'</div><div class="sc">'+items.length+' 組</div><div class="ln"></div></div><div class="pgrid">'+
-    items.map(d=>pkgHtml(d,q)).join('')+'</div></div>'
-  ).join('');
-}
 window.addEventListener('scroll',()=>{const b=document.getElementById('btt');b.classList.toggle('on',window.scrollY>200)});
 function cp(el){ct(el.querySelector('[data-cp]').getAttribute('data-cp'))}
 function ct(text){
@@ -660,1031 +598,193 @@ function ct(text){
   if(navigator.clipboard){navigator.clipboard.writeText(text).then(done).catch(()=>fb(text,done))}else{fb(text,done)}
 }
 function fb(text,cb){const a=document.createElement('textarea');a.value=text;a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.focus();a.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(a);cb()}
-const TW={
-'台北市':['中正','大同','中山','松山','大安','萬華','信義','士林','北投','內湖','南港','文山','內湖科技園區','南港軟體園區'],
-'新北市':['板橋','三重','中和','永和','新莊','新店','土城','蘆洲','樹林','淡水','汐止','三峽','鶯歌','林口工業區','新北產業園區','安坑工業區'],
-'桃園市':['桃園','中壢','大溪','楊梅','蘆竹','大園','龜山','八德','龍潭','平鎮','桃園航空城','中壢工業區','桃園工業區','龍潭科技園區','楊梅工業區'],
-'台中市':['中區','東區','南區','西區','北區','北屯','西屯','南屯','太平','大里','霧峰','烏日','豐原','潭子','大雅','神岡','沙鹿','龍井','梧棲','清水','大甲','中科園區','豐洲科技工業園區','后里科技工業園區','梧棲工業區','台中工業區'],
-'台南市':['中西','東','南','北','安平','安南','永康','歸仁','新化','仁德','新營','麻豆','佳里','善化','南科園區','台南科技工業區','安平工業區','永康工業區'],
-'高雄市':['新興','前金','苓雅','鹽埕','鼓山','旗津','前鎮','三民','楠梓','小港','左營','仁武','岡山','鳳山','大寮','林園','旗山','美濃','路竹科技工業區','仁武工業區','大發工業區','臨海工業區','岡山工業區'],
-'基隆市':['仁愛','信義','中山','中正','七堵','暖暖','安樂','基隆工業區'],
-'新竹市':['東','北','香山','竹科（新竹科學工業園區）'],
-'新竹縣':['竹北','竹東','新埔','關西','湖口','新豐','湖口工業區','台元科技園區'],
-'苗栗縣':['苗栗','頭份','竹南','通霄','苑裡','竹南科技工業區','頭份工業區'],
-'彰化縣':['彰化','員林','和美','鹿港','溪湖','彰化工業區','全興工業區','彰濱工業區'],
-'南投縣':['南投','草屯','埔里','集集','竹山','南投工業區'],
-'雲林縣':['斗六','斗南','虎尾','西螺','雲林科技工業區','六輕麥寮工業區'],
-'嘉義市':['東','西'],
-'嘉義縣':['太保','朴子','大林','民雄','嘉義科學工業園區','嘉義工業區'],
-'屏東縣':['屏東','潮州','東港','恆春','屏東科技工業區','農業生技園區'],
-'宜蘭縣':['宜蘭','羅東','蘇澳','頭城','礁溪','利澤工業區'],
-'花蓮縣':['花蓮','鳳林','玉里','吉安','花蓮工業區'],
-'台東縣':['台東','成功','關山','台東工業區']};
-const POI={'信義':['台北101','新光三越信義A8/A11','微風廣場'],'大安':['忠孝SOGO','東區商圈','頂好超市'],'中山':['晶華酒店商圈','新光三越中山'],'士林':['故宮博物院','士林夜市'],'北投':['北投溫泉區','新北投捷運站'],'內湖':['IKEA內湖','大潤發內湖'],'南港':['南港展覽館','南港車站'],'文山':['貓空纜車','政大商圈'],'內湖科技園區':['內湖科技園區管理中心','台灣大哥大總部','緯創資通'],'南港軟體園區':['南港軟體工業園區','中研院','南港展覽館2館'],'板橋':['板橋大遠百','環球購物中心'],'新店':['裕隆城購物中心','碧潭'],'淡水':['淡水老街','漁人碼頭'],'三重':['好市多三重','三重商圈'],'林口工業區':['林口工業區','林口三井outlet'],'安坑工業區':['安坑工業區','新店大豐路商圈'],'桃園航空城':['桃園國際機場','諾富特機場酒店'],'中壢工業區':['中壢工業區','中壢SOGO'],'桃園工業區':['桃園工業區','桃園高鐵站'],'龍潭科技園區':['龍潭科技園區','龍潭大池'],'南屯':['好市多南屯','廣三SOGO','文心森林公園'],'西屯':['逢甲夜市','台中歌劇院','大遠百台中'],'北屯':['新天地購物中心','北屯路商圈'],'太平':['長億商圈','太平大買家'],'烏日':['台中高鐵站','好市多烏日'],'豐原':['廟東夜市','豐原火車站'],'大里':['大里大買家','大里藝術館'],'霧峰':['亞洲大學現代美術館','霧峰農會酒莊'],'中科園區':['中科管理局','聯詠科技台中廠','台積電中科廠'],'豐洲科技工業園區':['豐洲科技工業園區','全球第三大TFT-LCD聚落'],'后里科技工業園區':['后里科技工業園區','后里馬場'],'梧棲工業區':['梧棲工業區','台中港'],'台中工業區':['台中工業區','大里都心商圈'],'南科園區':['台積電南科廠','南科管理局','奇美博物館'],'台南科技工業區':['台南科技工業區','台南高鐵站'],'中西':['赤崁樓','台南孔廟商圈','花園夜市'],'永康':['台南高鐵站','家樂福永康'],'安平':['安平老街','夕遊出張所'],'路竹科技工業區':['路竹科技工業區','橋頭糖廠'],'仁武工業區':['仁武工業區','澄清湖'],'大發工業區':['大發工業區','大寮棒球場'],'臨海工業區':['臨海工業區','高雄港'],'岡山工業區':['岡山工業區','岡山眷村博物館'],'苓雅':['夢時代購物中心','瑞豐夜市'],'前鎮':['高雄展覽館','好市多前鎮'],'左營':['漢神巨蛋','高雄高鐵站','蓮池潭'],'鳳山':['衛武營藝術文化中心','大東文化藝術中心'],'楠梓':['好市多楠梓','統一夢時代楠梓'],'竹科（新竹科學工業園區）':['台積電竹科總部','聯發科技','工研院'],'台元科技園區':['台元科技園區','竹北高鐵站'],'湖口工業區':['湖口工業區','湖口老街'],'竹南科技工業區':['竹南科技工業區','頭份交流道'],'彰濱工業區':['彰濱工業區','鹿港老街'],'彰化工業區':['彰化工業區','彰化火車站'],'雲林科技工業區':['雲林科技工業區','雲林斗六夜市'],'六輕麥寮工業區':['台塑麥寮六輕','麥寮港'],'嘉義科學工業園區':['嘉義科學工業園區','嘉義高鐵站'],'屏東科技工業區':['屏東科技工業區','屏東夜市'],'利澤工業區':['利澤工業區','羅東夜市'],'竹北':['竹北高鐵站','家樂福竹北'],'中壢':['中壢SOGO','老街溪河廊'],'桃園':['桃園高鐵站','桃園展演中心']};
-function updCity(){
-  const city=document.getElementById('gr-city').value;
-  const dw=document.getElementById('dist-wrap');
-  if(!city||!TW[city]){dw.innerHTML='<span style="font-size:12px;color:var(--sub)">請先選擇縣市</span>';updPOI();return;}
-  dw.innerHTML=TW[city].map(d=>'<input type="checkbox" class="dist-cb" id="dc-'+d+'" value="'+d+'" onchange="updPOI()"><label class="dist-lbl" for="dc-'+d+'">'+d+'</label>').join('');
-  updPOI();
-}
-function updPOI(){
-  const dists=[...document.querySelectorAll('.dist-cb:checked')].map(c=>c.value);
-  let pois=[];dists.forEach(d=>{if(POI[d])pois=pois.concat(POI[d])});
-  const el=document.getElementById('gr-poi');
-  if(pois.length){el.style.display='block';el.innerHTML='<b>AI推薦地標：</b>'+pois.join('、')+'<span style="font-size:10px;color:var(--sub);margin-left:6px">（可加入受眾包地點欄位）</span>';}
-  else el.style.display='none';
-}
-function addGrRow(){
-  const cats=[
-    {v:'__auto',l:'不指定（AI智能分配）'},
-    {v:'',l:'─────────',d:true},
-    {v:'__hidden',l:'隱藏興趣（全部）'},{v:'__hidden_family',l:'隱藏 - 親子/家庭'},{v:'__hidden_outdoor',l:'隱藏 - 戶外/休閒'},
-    {v:'__hidden_food',l:'隱藏 - 美食/生活'},{v:'__hidden_biz',l:'隱藏 - 職場/商務'},{v:'__hidden_fashion',l:'隱藏 - 時尚/美妝'},{v:'__hidden_travel',l:'隱藏 - 旅遊/風格'},
-    {v:'__rich',l:'有錢興趣'},{v:'__young',l:'年輕興趣'},
-    {v:'__re',l:'房地產興趣'},{v:'__tech',l:'科技業興趣'},{v:'__civil',l:'公務員興趣'},
-    {v:'',l:'─────────',d:true},
-    {v:'科技',l:'科技'},{v:'金融',l:'金融'},{v:'商業',l:'商業'},{v:'美食',l:'美食'},
-    {v:'家居',l:'家居'},{v:'時尚美妝',l:'時尚美妝'},{v:'健康運動',l:'健康運動'},
-    {v:'娛樂',l:'娛樂'},{v:'旅遊生活',l:'旅遊生活'},{v:'教育',l:'教育'},
-    {v:'農業自然',l:'農業自然'},{v:'社會',l:'社會'},{v:'交通',l:'交通'},{v:'其他',l:'其他'},
-    {v:'',l:'── 延伸興趣（未收錄）──',d:true},
-    {v:'__xfin',l:'延伸・財務投資'},{v:'__xprop',l:'延伸・房產直接'},
-    {v:'__xfam',l:'延伸・親子家庭'},{v:'__xhlt',l:'延伸・健康運動'},
-    {v:'__xtech',l:'延伸・科技職場'},{v:'__xcar',l:'延伸・汽車交通'},
-    {v:'__xtrip',l:'延伸・旅遊度假'},{v:'__xfood',l:'延伸・美食生活'},
-    {v:'__xlux',l:'延伸・精品奢華'},{v:'__xbiz',l:'延伸・職場創業'}
-  ];
-  const id='r'+Date.now();
-  const div=document.createElement('div');
-  div.className='gr-row';div.id=id;
-  div.innerHTML='<select class="gr-cat"><option value="">選擇分類</option>'+cats.map(c=>c.d?'<option disabled>'+c.l+'</option>':'<option value="'+c.v+'">'+c.l+'</option>').join('')+'</select><input class="gr-pct" type="number" min="1" max="100" placeholder="0" oninput="updTotal()"><span style="font-size:12px;color:var(--sub);flex-shrink:0">%</span><button class="gr-del" onclick="this.closest(\'.gr-row\').remove();updTotal()">×</button>';
-  document.getElementById('gr-rows').appendChild(div);
-  updTotal();
-}
-function previewKw(input){
-  const kw=input.value.trim().toLowerCase();
-  const cnt=input.closest('.gr-row').querySelector('.gr-kw-cnt');
-  if(!cnt)return;
-  if(!kw){cnt.textContent='';return;}
-  const n=D.filter(d=>(!d.r||savedTags.has(d.cp))&&(d.cp.toLowerCase().includes(kw)||(d.z&&d.z.includes(kw))||d.c.toLowerCase().includes(kw))).length;
-  cnt.textContent=n?'找到 '+n+' 個標籤':'無符合標籤';
-  cnt.style.color=n?'var(--good)':'#dc2626';
-}
-function updTotal(){
-  const rows=[...document.querySelectorAll('#gr-rows .gr-pct')];
-  const total=rows.reduce((s,i)=>s+(parseInt(i.value)||0),0);
-  const hasAuto=[...document.querySelectorAll('#gr-rows .gr-cat')].some(s=>s.value==='__auto');
-  const el=document.getElementById('gr-total');
-  if(total>100){
-    const over=total-100;
-    el.textContent='超出 '+over+'%（請減少各項百分比，合計不得超過 100%）';
-    el.className='gr-total over';
-  } else if(total===100){
-    el.textContent='已設定 100% ✓（所有標籤由您指定分類）';
-    el.className='gr-total ok';
-  } else if(hasAuto){
-    const remain=100-total;
-    el.textContent='已設定 '+total+'% ｜ 剩餘 '+remain+'%（AI智能補充）';
-    el.className='gr-total ok';
-  } else {
-    el.textContent='合計：'+total+'%'+(total===0?'（請輸入百分比）':'');
-    el.className='gr-total';
-  }
-}
-function cpAll(btn){
-  const tags=btn.closest('.pkg').dataset.tags.split('||').join(', ');
-  ct(tags);
-}
-const hiddenSub={
-  family:['Household','LifeStyle Home','Motherhood','Parenting','Family travel','Kids activities','Cultural','Kitchen appliances','Design studios','House work','HVAC','Cabinetry','Garden furniture','Gazebo','Tiny House Movement','KitchenAid','Home and garden'],
-  outdoor:['Recreational fishing','Extreme sports','Team sports','Fitness professional','Trails','Birdwatching','Outdoor living','Hiking equipment','Top Gear','Family car','Enterprise Rent-A-Car','Rural','Longlining','Semi-truck','Forklift'],
-  food:['Foodie','Healthy cooking','Local events','KIND Healthy Snacks','Food trucks','Tea leaf','Control system','Foodservice','LifeStyle Food','Healthy','Nutritional supplements','BACK','Nutrition','Protein','Healthy recipes','FineDiningLovers'],
-  biz:['Payment service provider','Employee engagement','Medical Sales Representative','Freight transport','Customer support','Trade shows','Lending','Foreign company'],
-  fashion:['Weekend','Fragrance oil','HydraFacial','Fashion Tech','Jewelry','Collectible','Digital media','Boutique'],
-  travel:['Lifestyle brand','Lifestyle Travel','Lifestyle content','Weekend Trips','Christmas Holiday','Self-guided tour','Brunch','Happy hour','Skyscanner','Cheapflights','Video game culture']
-};
-var _xCatIdx={__xfin:0,__xprop:1,__xfam:2,__xhlt:3,__xtech:4,__xcar:5,__xtrip:6,__xfood:7,__xlux:8,__xbiz:9};
-function spPool(cat,used){
-  const spMap={__rich:'rich',__young:'young',__hidden:'hidden',__re:'re',__tech:'tech',__civil:'civil',__travel:'travel',__biz:'biz'};
-  if(spMap[cat])return D.filter(d=>d.sp===spMap[cat]&&!d.r&&!used.has(d.cp));
-  if(cat.startsWith('__kw:')){
-    const kw=cat.slice(5).toLowerCase();
-    return D.filter(d=>!used.has(d.cp)&&(!d.r||savedTags.has(d.cp))&&(d.cp.toLowerCase().includes(kw)||(d.z&&d.z.includes(kw))||d.c.toLowerCase().includes(kw)));
-  }
-  if(cat.startsWith('__hidden_')){
-    const sub=cat.replace('__hidden_','');
-    const list=hiddenSub[sub]||[];
-    return D.filter(d=>d.sp==='hidden'&&list.includes(d.cp)&&!used.has(d.cp));
-  }
-  if(cat in _xCatIdx){
-    var g=EXTRA_TAGS[_xCatIdx[cat]];
-    if(!g)return[];
-    return g.tags.filter(function(t){return!used.has(t.en);}).map(function(t){return{cp:t.en,sc:5,sp:'',c:cat};});
-  }
-  // For plain category pools: sort tags that have any sp value before plain tags
-  // (sp-tagged items are hand-curated "special" entries within a category and rank higher)
-  return D.filter(d=>d.c===cat&&!used.has(d.cp)).sort((a,b)=>(b.sp?1:0)-(a.sp?1:0)||a.cp.localeCompare(b.cp));
-}
-let _map=null,_marker=null;
-// geoDist: Haversine geodesic distance in km between two lat/lng points
-function geoDist(a,b,c,d){const R=6371,dLat=(c-a)*Math.PI/180,dLon=(d-b)*Math.PI/180,x=Math.sin(dLat/2)**2+Math.cos(a*Math.PI/180)*Math.cos(c*Math.PI/180)*Math.sin(dLon/2)**2;return R*2*Math.atan2(Math.sqrt(x),Math.sqrt(1-x));}
-function detectAreaType(lat,lng){
-  const tech=[
-    {lat:24.79,lng:121.0,r:4,name:'新竹科學園區'},{lat:24.12,lng:120.67,r:5,name:'中部科學園區'},
-    {lat:23.15,lng:120.34,r:5,name:'台南科學園區'},{lat:22.82,lng:120.42,r:5,name:'南部科學園區'},
-    {lat:25.04,lng:121.62,r:2.5,name:'南港/內湖科技園區'},{lat:25.08,lng:121.58,r:2,name:'內湖科技園區'},
-    {lat:24.96,lng:121.22,r:4,name:'桃園航空城/科技'}
-  ];
-  const luxury=[
-    {lat:25.033,lng:121.565,r:1.8,name:'台北信義區'},{lat:25.026,lng:121.543,r:2,name:'台北大安區'},
-    {lat:25.047,lng:121.529,r:1.5,name:'台北中山區'},{lat:24.155,lng:120.685,r:2,name:'台中七期重劃區'},
-    {lat:22.616,lng:120.305,r:2,name:'高雄左營/鼓山'},{lat:22.996,lng:120.212,r:2,name:'台南安平/新市政'}
-  ];
-  for(const p of tech){if(geoDist(lat,lng,p.lat,p.lng)<p.r)return{type:'tech',name:p.name};}
-  for(const z of luxury){if(geoDist(lat,lng,z.lat,z.lng)<z.r)return{type:'luxury',name:z.name};}
-  if(lng>121.5&&lat>22.5&&lat<25)return{type:'resort',name:'東部/度假地帶'};
-  if(lat<22.5)return{type:'resort',name:'南台灣/觀光地帶'};
-  return{type:'general',name:''};
-}
-function initMap(){
-  if(_map){_map.invalidateSize();return;}
-  const el=document.getElementById('gr-map');
-  if(!el||typeof L==='undefined')return;
-  _map=L.map('gr-map').setView([23.97,120.97],7);
-  window._map=_map;
-  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© OpenStreetMap',maxZoom:18}).addTo(_map);
-  _map.on('click',function(e){
-    const lat=e.latlng.lat,lng=e.latlng.lng;
-    if(_marker)_marker.remove();
-    _marker=L.marker([lat,lng]).addTo(_map);
-    revGeocode(lat,lng);
-  });
-}
-function searchAddr(){
-  const q=document.getElementById('map-addr').value.trim();
-  if(!q)return;
-  const info=document.getElementById('map-info');
-  if(info){info.style.display='block';info.textContent='搜尋中...';}
-  fetch('https://nominatim.openstreetmap.org/search?q='+encodeURIComponent(q)+'&countrycodes=tw&format=json&limit=1')
-    .then(r=>r.json()).then(function(data){
-      if(!data||!data.length){if(info)info.textContent='找不到地址，請輸入更完整的地址';return;}
-      const lat=parseFloat(data[0].lat),lng=parseFloat(data[0].lon);
-      if(!_map)initMap();
-      _map.setView([lat,lng],14);
-      if(_marker)_marker.remove();
-      _marker=L.marker([lat,lng]).addTo(_map);
-      revGeocode(lat,lng);
-    }).catch(function(){if(info)info.textContent='定位失敗，請稍後再試';});
-}
-function revGeocode(lat,lng){
-  const info=document.getElementById('map-info');
-  if(info){info.style.display='block';info.textContent='定位中...';}
-  const ar=detectAreaType(lat,lng);
-  window.mapAreaType=ar.type;window.mapAreaName=ar.name;
-  fetch('https://nominatim.openstreetmap.org/reverse?lat='+lat+'&lon='+lng+'&format=json&accept-language=zh-TW')
-    .then(r=>r.json()).then(function(data){
-      const a=data.address||{};
-      const cityRaw=a.city||a.county||a.state_district||'';
-      const dist=a.suburb||a.district||a.town||a.village||'';
-      const cityMap={'台北':'台北市','臺北':'台北市','新北':'新北市','桃園':'桃園市','台中':'台中市','臺中':'台中市',
-        '台南':'台南市','臺南':'台南市','高雄':'高雄市','基隆':'基隆市','新竹市':'新竹市','新竹縣':'新竹縣',
-        '苗栗':'苗栗縣','彰化':'彰化縣','南投':'南投縣','雲林':'雲林縣','嘉義市':'嘉義市','嘉義縣':'嘉義縣',
-        '屏東':'屏東縣','宜蘭':'宜蘭縣','花蓮':'花蓮縣','台東':'台東縣','臺東':'台東縣'};
-      let matched='';
-      for(const k in cityMap){if(cityRaw.includes(k)){matched=cityMap[k];break;}}
-      const sel=document.getElementById('gr-city');
-      if(sel&&matched){
-        for(const o of sel.options){if(o.text===matched){sel.value=o.value;updCity();break;}}
-      }
-      window.mapLocKey=(dist||cityRaw||'');
-      showLejuPanel(matched||cityRaw,dist);
-      var distKey=(dist||'').replace(/[區市鄉鎮村]$/,'');
-      window.mapDistKey=distKey;
-      window.mapCityKey=matched||cityRaw||'';
-      showLejuBldgPanel(distKey,computeUserUnitPrice());
-      showRealPricePanel(distKey,window.mapCityKey);
-      let areaLabel={tech:'科技/園區地帶',luxury:'精華豪宅地帶',resort:'度假/觀光地帶',general:''}[ar.type]||'';
-      let txt=(cityRaw||'未知')+(dist?' '+dist:'');
-      if(ar.name)txt+=' ｜ '+ar.name;
-      if(areaLabel)txt+='（'+areaLabel+'）';
-      if(info)info.textContent=txt;
-      if(_marker)_marker.bindPopup('<b>'+txt+'</b>').openPopup();
-    }).catch(function(){if(info)info.textContent='無法取得地址（地區類型已偵測）';});
-}
-function togglePtype(){
-  const t=document.querySelector('input[name="ptype"]:checked').value;
-  document.getElementById('price-total').style.display=t==='total'?'flex':'none';
-  document.getElementById('price-unit').style.display=t==='unit'?'flex':'none';
-  updateCriteria();
-}
-function analyzeBuyer(){
-  const priceType=document.querySelector('input[name="ptype"]:checked').value;
-  const s1=parseFloat(document.getElementById('sz1').value)||0;
-  const s2=parseFloat(document.getElementById('sz2').value)||s1;
-  let totalAvg=0,unitAvg=0;
-  if(priceType==='total'){
-    const p1=parseFloat(document.getElementById('pt1').value)||0;
-    const p2=parseFloat(document.getElementById('pt2').value)||p1;
-    totalAvg=(p1+p2)/2;
-    if(s1+s2>0)unitAvg=totalAvg/((s1+s2)/2);
-  } else {
-    unitAvg=parseFloat(document.getElementById('pu1').value)||0;
-    if(s1+s2>0)totalAvg=unitAvg*((s1+s2)/2);
-  }
-  const avgSize=(s1+s2)/2||0;
-  return {totalAvg,unitAvg,avgSize,
-    isLuxury:totalAvg>3000||unitAvg>100,
-    isHighEnd:totalAvg>=1500||unitAvg>=60,
-    isMid:totalAvg>=800||unitAvg>=30,
-    isSmall:avgSize>0&&avgSize<25,
-    isLarge:avgSize>50};
-}
-function getStrategies(p){
-  if(p.isLuxury)return[
-    {name:'頂奢豪宅買家',desc:'高淨值精品生活族群，豪宅主力客群，重視品牌地段象徵與奢華居住體驗',cats:[['__rich',45],['金融',25],['旅遊生活',20],['美食',10]]},
-    {name:'資產配置投資客',desc:'財富管理意識強，視不動產為資產配置工具，追求保值與高流動性增值',cats:[['金融',40],['__rich',30],['商業',20],['__hidden_biz',10]]},
-    {name:'頂奢品味換屋',desc:'追求生活質感的成熟換屋族，重視社區等級、精品周邊與私密性',cats:[['__rich',40],['娛樂',20],['旅遊生活',25],['時尚美妝',15]]}
-  ];
-  if(p.isHighEnd)return[
-    {name:'中高資產換屋族',desc:'具換屋實力的熟齡買家，重視格局空間、優質學區與成熟生活機能',cats:[['家居',25],['健康運動',20],['金融',20],['旅遊生活',20],['教育',15]]},
-    {name:'理財型投資買家',desc:'看重增值潛力與穩定租金收益，財務規劃意識強的理性置產族',cats:[['金融',35],['房地產興趣',25],['商業',20],['__hidden_biz',20]]},
-    {name:'生活品味追求者',desc:'重視居住體驗與質感氛圍，對社區美食文化與周邊生活資源敏感',cats:[['旅遊生活',30],['美食',25],['娛樂',25],['時尚美妝',20]]}
-  ];
-  if(p.isMid)return[
-    {name:'首購換屋家庭',desc:'計畫購屋的三口小家庭，重視學區機能、坪效規劃與社區安全',cats:[['教育',25],['家居',20],['旅遊生活',20],['健康運動',20],['__young',15]]},
-    {name:'中價位投資客',desc:'以租養貸或資產增值為目標，關注投報率與地段租賃需求強度',cats:[['金融',35],['房地產興趣',30],['商業',20],['科技',15]]},
-    {name:'生活感首購族',desc:'重視日常生活感的年輕買家，對周邊機能、交通便利與社群氣氛敏感',cats:[['旅遊生活',30],['美食',25],['__young',25],['娛樂',20]]}
-  ];
-  return[
-    {name:'年輕首購主力',desc:'社會新鮮人或新婚族，強調捷運便利、低總價輕鬆入場與未來增值空間',cats:[['__young',35],['旅遊生活',25],['娛樂',20],['科技',20]]},
-    {name:'小坪數投資族',desc:'以出租獲利為主，鎖定學區或工作機能強烈的精華地段小宅',cats:[['金融',40],['商業',30],['__hidden_biz',20],['科技',10]]},
-    {name:'實用機能族群',desc:'注重CP值與日常生活便利，以機能完善、公設實用為首要考量',cats:[['美食',30],['健康運動',30],['旅遊生活',20],['教育',20]]}
-  ];
-}
-// Keyword sets for real-estate buyer relevance scoring within each special category.
-// Tags with direct purchase-intent language rank higher than tangentially-related ones.
-const _richKw  =['Luxury','Premium','Wealth','Private','Exclusive','High-net-worth','Fine dining','Private bank','Asset management','Boutique hotel','First class','Hedge fund','Private equity','Certified Financial'];
-const _youngKw =['TikTok','Instagram','Esport','Streaming','K-pop','Pop culture','Anime','Sneaker','Music festival','Social media','Cryptocurrency','Startup','NFT','Mobile app','Podcast'];
-const _reKw    =['Real estate','Mortgage','Home buyer','Condominium','Townhouse','Residential','Renovation','Open house','Rental','Real estate developer'];
-const _techKw  =['Software','DevOps','Machine learning','Artificial intelligence','Cloud','Cybersecurity','Open source','Programming','Data science','GitHub','Stack Overflow','Android'];
-const _civilKw =['Retirement','Pension','Life insurance','Public service','Government','Civil service','Cultural tourism','Art exhibition','Continuing education','Non-profit'];
-function _kwBonus(name,kwList){
-  // Returns 0..2 — 1 point per keyword hit, capped at 2
-  let hits=0;
-  for(let i=0;i<kwList.length&&hits<2;i++){if(name.toLowerCase().includes(kwList[i].toLowerCase()))hits++;}
-  return hits;
-}
-function scoreTag(d,cat){
-  let base;
-  if(cat==='__rich'&&d.sp==='rich'){base=10+_kwBonus(d.cp,_richKw);}
-  else if(cat==='__young'&&d.sp==='young'){base=10+_kwBonus(d.cp,_youngKw);}
-  else if(cat==='__hidden'&&d.sp==='hidden'){base=10;}
-  else if((cat==='房地產興趣'||cat==='__re')&&d.sp==='re'){base=8+_kwBonus(d.cp,_reKw);}
-  else if((cat==='科技'||cat==='__tech')&&d.sp==='tech'){base=8+_kwBonus(d.cp,_techKw);}
-  else if(cat==='__civil'&&d.sp==='civil'){base=8+_kwBonus(d.cp,_civilKw);}
-  else{
-    const at=window.mapAreaType||'general';
-    if(at==='tech'&&(d.sp==='tech'||d.c==='科技')){base=7;}
-    else if(at==='luxury'&&d.sp==='rich'){base=7;}
-    else if(at==='resort'&&(d.c==='旅遊生活'||d.c==='娛樂')){base=5;}
-    else if(d.c===cat){
-      const catKwMap={'房地產興趣':_reKw,'科技':_techKw,'金融':_richKw};
-      const kw=catKwMap[cat];
-      base=kw?2+_kwBonus(d.cp,kw):2;
-    }else{base=1;}
-  }
-  const mCatMap={'__rich':'__rich','__young':'__family','__hidden':'__rich',
-    '房地產興趣':'__re','__re':'__re','科技':'__tech','__tech':'__tech','__civil':'__civil'};
-  const mCat=mCatMap[cat]||'__general';
-  const unitPrice=window.lejuBldgPrice||computeUserUnitPrice()||55;
-  return Math.round(base*getTagMultiplier(mCat,unitPrice,window.mapAreaType||'general'));
-}
-function matchExtraLocs(val){
-  const parts=val.split(/[,，、\s]+/).map(s=>s.trim()).filter(Boolean);
-  let pois=[];
-  parts.forEach(function(d){
-    if(POI[d]){pois=pois.concat(POI[d]);}
-    else{Object.keys(POI).forEach(function(k){if(k.includes(d)||(d.length>=2&&k.startsWith(d)))pois=pois.concat(POI[k]);});}
-  });
-  return [...new Set(pois)];
-}
-function previewExtraLocs(){
-  const val=(document.getElementById('extra-locs')||{}).value||'';
-  const pois=matchExtraLocs(val);
-  const el=document.getElementById('extra-poi-preview');
-  if(!el)return;
-  if(pois.length){el.style.display='block';el.innerHTML='<b>對應地標：</b>'+pois.join('、');}
-  else el.style.display='none';
-}
-function getExtraPois(){return matchExtraLocs((document.getElementById('extra-locs')||{}).value||'');}
-function genPkg(){
-  const p=analyzeBuyer();
-  const hasInput=document.getElementById('pt1').value||document.getElementById('pt2').value||document.getElementById('pu1').value||document.getElementById('sz1').value;
-  if(!hasInput){alert('請填入價格或坪數條件，AI 才能分析買家輪廓');return;}
+/* ===== 區域分析資料（整理自各建案受眾分析報告排行與有效/無效 DNA，2026-12-18） ===== */
+const RG_UPDATED='2026-12-18';
+// t: [建案, 受眾組名, 成效筆數(null=只有有效標記), 單位(名單/訊息), 單筆成本(null=無)]
+const REGIONS=[
+{id:'r-beitun',name:'北屯・水湳',pos:'市區換屋／高總價',city:'台中',
+ sum:'捷運機廠、水湳經貿與十期一帶。新案單價約50～70萬/坪，總價從1,400萬到4,000萬都有，主力是三房換屋與置產客。',
+ judge:{money:'1,400～4,000萬',who:'教授、生技醫學、電子工程、科技主管、醫師高管',where:'本區＋水湳、中科、逢甲通勤圈'},
+ verdict:'同一套金融投資標籤，放在南興公園+6有效、放在十期無效：這區的地標比標籤更關鍵。',
+ projects:[['景立方菁英','三房37～39坪・1,888萬/戶・實登約50萬/坪'],['景立方層峰','三房36～37坪／四房42～44坪'],['原潮APT','二房23～26坪・55～58萬/坪・約1,388萬'],['富華創新之序','三房47.6～52坪・68～70萬/坪・3,500～4,000萬']],
+ top:[['景立方菁英','30-65 / 水湳北屯 / 生技醫學・電子工程・商管・大學教授',154,'名單',262],['景立方菁英','28-60 / 正北屯+8K / 投資置產・雙語教育・高收興趣',147,'名單',188],['景立方菁英','27-55 / 北屯潭子 / 年輕人興趣（1510）',104,'名單',204],['景立方菁英','30-60 / 豐原后科潭子 / 投資置產・科技業・名車',59,'名單',281],['景立方層峰','30-65 / 南興公園+6 / 父母成家興趣',43,'名單',167],['景立方層峰','28-55 / 南興公園+6 / 科技新貴・旅遊',43,'名單',187],['富華創新之序','35-64 / 西屯中科 / 科技新貴・投資理財',35,'名單',215],['景立方菁英','32-60 / 74沿線 / 投資・工程師・成家・露營',34,'名單',283],['原潮APT','35-60 / 潭子北屯太平 / 子女置產',15,'名單',867],['原潮APT','30-55 / 中科水湳中清 / 科技自營商（1510）',14,'名單',428]],
+ good:['學術、醫療、工程類高知識職稱','投資置產＋雙語教育','科技新貴＋旅遊（旅遊一定要綁 AI 科技人設）','父母成家＝室內設計＋591＋家長','美食掛在科技人設上有效'],
+ bad:['常旅行、國際飛行常客這類行為標籤','十期：外匯、黃金、石油、保險','美食掛小企業主','新婚二代、退休保健、社交名流精品'],
+ lm:['南興公園+6','正北屯+8K','水湳','中科路','逢甲','台積電15B','漢神洲際']},
 
-  // ── Validate user-defined interest rows before generating ──
-  const rows=[...document.querySelectorAll('#gr-rows .gr-row')];
-  let fixedCats=[],autoPct=0;
-  rows.forEach(function(r){
-    const pct=parseInt(r.querySelector('.gr-pct').value)||0;
-    if(!pct)return;
-    if(r.dataset.type==='kw'){
-      const kw=(r.querySelector('.gr-kw')||{}).value||'';
-      if(kw.trim())fixedCats.push(['__kw:'+kw.trim(),pct]);
-    }else{
-      const cat=(r.querySelector('.gr-cat')||{}).value||'';
-      if(!cat)return;
-      if(cat==='__auto')autoPct+=pct;
-      else fixedCats.push([cat,pct]);
-    }
-  });
-  const useUserCats=fixedCats.length>0||autoPct>0;
-  if(useUserCats){
-    const totalPct=fixedCats.reduce((s,c)=>s+c[1],0)+autoPct;
-    // Warn if percentage rows exist but all are zero
-    if(totalPct===0&&rows.length>0){
-      alert('您已新增分類列，但所有百分比均為 0%。\n請為每個分類輸入百分比，或刪除所有列讓 AI 自動分配。');return;
-    }
-    // Warn and stop if total exceeds 100%
-    if(totalPct>100){
-      alert('各項百分比合計為 '+totalPct+'%，超出 '+(totalPct-100)+'%。\n請調整各項百分比，合計不得超過 100%。');return;
-    }
-  }
+{id:'r-south',name:'南區・東區・太平',pos:'市區首購／小宅',city:'台中',
+ sum:'中興大學、大慶車站、LALAPORT 到太平一帶。以二房小宅與首購為主，總價約800～1,400萬。',
+ judge:{money:'800～1,500萬',who:'上班族首購、教育學術、年輕自住、科技工業小資',where:'本區＋大里、東區；西屯市政不列入'},
+ verdict:'訊息型小宅成本最低。名單型要靠教育學術與財會專業切角；同標籤改用西屯市政地標，CPL 貴 2～3 倍。',
+ projects:[['富宇玥和','南區・近一年實登約51萬/坪・二房1,368萬起'],['浩瀚湖濱城','東區・二／三／四房＋辦公室'],['坤悅涵仰','太平・三房37～41坪'],['大興家園','太平・二房16～21坪・798～888萬']],
+ top:[['大興家園','28-55 / 十期東區 / 餐廳・串流媒體',90,'訊息',125],['大興家園','28-60 / 北屯太平東區 / 年輕自住',61,'訊息',131],['大興家園','28-60 / 大里太平 / 科技工業・賺錢',58,'訊息',97],['富宇玥和','28-60 / 國資圖+6km / 房地產',27,'名單',258],['富宇玥和','28-60 / 南區東區大里 / 年輕人興趣',27,'名單',305],['富宇玥和','35-60 / 興大南區 / 教授教育',27,'名單',321],['富宇玥和','28-60 / 國資圖+6km / 高資產女性置產族（1510）',22,'名單',270],['富宇玥和','33-60 / 東區南屯南區 / 注重教育・銀行業・理財顧問',16,'名單',324],['浩瀚湖濱城','35-55 / 東區北區中區 / 法律執業者＋運動',11,'名單',562]],
+ good:['教育學術職稱','財會法律專業＋自己比價訂房（1510）','文青追星韓流、健身理財','小資族切汽機車'],
+ bad:['通勤上班族＋首購補助','小型企業零售電商網紅','閱讀出版型文青','小資族切持家省錢','西屯市政特區地標'],
+ lm:['中興大學','文心森林公園','大慶車站','國資圖','LALAPORT','太原車站','大里軟體園區']},
 
-  const city=document.getElementById('gr-city').value||'';
-  const dists=[...document.querySelectorAll('.dist-cb:checked')].map(c=>c.value);
-  let basePois=[];dists.forEach(d=>{if(POI[d])basePois=basePois.concat(POI[d])});
-  // Auto-fill from city if no districts selected
-  if(basePois.length===0&&city&&TW[city]){
-    TW[city].forEach(d=>{if(POI[d])basePois=basePois.concat(POI[d]);});
-  }
-  const extraPois=getExtraPois();
-  // Deduplicated combined pool: base first, then extra
-  const allPois=[...new Set([...basePois,...extraPois])];
+{id:'r-coast',name:'海線',pos:'在地生活圈',city:'台中',
+ sum:'沙鹿、清水、龍井、梧棲。總價1,000～1,600萬的二～三房大樓與透天，買家大多在海線生活、工作。',
+ judge:{money:'1,000～1,600萬',who:'醫護人員、中科工程師、在地業主、公教',where:'海線生活圈；中科只配投資科技'},
+ verdict:'標籤不變、只把地標換成中科就失效。海線買家要用海線地標鎖，中科圈只留給投資科技族。',
+ projects:[['富宇時代之丘','沙鹿・二房22～28坪／三房32～33坪・1,198萬起'],['富宇時代花園','沙鹿・實登均價40.8萬/坪・1,598萬/戶'],['華偉知見','沙鹿・純二房26坪'],['富宇大琚','清水・二房／三房・988萬起'],['御墅微風','龍井・連棟透天'],['敘UNO','龍井・投資店面・成交均價28萬/坪']],
+ top:[['富宇時代之丘','25-55 / 龍井西屯沙鹿 / 不鎖興趣廣投',114,'訊息',104],['富宇時代之丘','28-60 / 沙鹿西屯 / 醫療人員',78,'訊息',78],['富宇時代之丘','30-60 / 中科沙鹿 / 工程師・軟體開發',68,'訊息',89],['富宇時代之丘','35-65 / 東海沙鹿 / 護理人員興趣',66,'名單',147],['華偉知見','30-60 / 台1中科 / 科技工業',36,'訊息',274],['敘UNO','30-55 / 沙鹿東海 / 零售批發自營',33,'名單',331],['富宇時代之丘','35-65 / 東海沙鹿 / 餐廳・中小企業業務',29,'名單',91],['御墅微風','28-60 / 龍井+5 / 純房產',21,'名單',172],['富宇大琚','30-65 / 清水 / 工廠小型業主家庭',18,'名單',238]],
+ good:['醫護人員（訊息成本全區最低）','不鎖興趣的廣投','在地零售批發自營','純房產、新婚、上班族（龍井+5）','中科地標只配投資科技 DNA'],
+ bad:['清水案擴到中科、大雅、神岡、西屯（零成效）','沙鹿、龍井、東海的年輕人興趣','冷門嗜好（重機、異寵、黑膠）'],
+ lm:['龍井車站+5','沙鹿','清水','梧棲','東海','靜宜','嶺東']},
 
-  const strategies=getStrategies(p);
-  const out=document.getElementById('gr-out');
-  const labels=['第1組','第2組','第3組'];
-  const tier=p.isLuxury?'豪宅頂奢':p.isHighEnd?'中高價位':p.isMid?'中價位':'平價首購';
-  const priceStr=p.totalAvg>0?'總價約'+Math.round(p.totalAvg)+'萬':(p.unitAvg>0?'單價約'+Math.round(p.unitAvg)+'萬/坪':'');
-  const sizeStr=p.avgSize>0?'坪數約'+Math.round(p.avgSize)+'坪':'';
-  const specStr=p.isLarge?'大坪數':p.isSmall?'小坪數':'';
-  const areaType=window.mapAreaType||'general';
-  const areaName=window.mapAreaName||'';
-  const areaLabel={tech:'科技/園區地帶',luxury:'精華豪宅地帶',resort:'度假/觀光地帶'}[areaType]||'';
-  const catMode=!useUserCats?'AI依案件等級自動分配興趣組合'
-    :autoPct>0?'依您設定占比生成，其中 '+autoPct+'% 由 AI 智能補充（'+strategies[0].name+'策略）'
-    :'依您設定的興趣占比生成，AI依價格優先排序標籤';
-  const parts=[priceStr,sizeStr,specStr,tier+'案件'];
-  if(areaName)parts.push(areaName+(areaLabel?' ('+areaLabel+')':''));
-  // ── AI reasoning section ──
-  // Part B: this-case evaluation
-  const p1r=p.totalAvg>0?'總價 '+Math.round(p.totalAvg)+'萬':'';
-  const p2r=p.unitAvg>0?'單價 '+Math.round(p.unitAvg)+'萬/坪':'';
-  const priceEvid=(p1r&&p2r)?p1r+' ／ '+p2r:(p1r||p2r||'未輸入價格');
-  const tierReason=p.isLuxury?priceEvid+' → 豪宅頂奢策略':p.isHighEnd?priceEvid+' → 中高價換屋策略':p.isMid?priceEvid+' → 中價位策略':priceEvid+' → 平價首購策略';
-  const areaReason=areaType==='tech'?'偵測到科技園區 → 科技業標籤獲 +7 地區加成':areaType==='luxury'?'偵測到精華豪宅地帶 → 有錢興趣標籤獲 +7 地區加成':areaType==='resort'?'偵測到度假觀光地帶 → 旅遊娛樂標籤獲 +5 地區加成':'一般住宅地帶 → 無地區加成';
-  const topScoreLabel=p.isLuxury?'有錢興趣標籤（12分）':p.isHighEnd?'有錢興趣 ／ 房地產直接標籤（10分）':p.isMid?'房地產直接標籤（10分）':'房地產直接標籤（8分）';
-  const stratRows=strategies.map(function(s,i){return '<div style="margin-top:3px"><b>第'+(i+1)+'組 '+s.name+'</b>：'+s.cats.map(function(c){return c[0]+' '+c[1]+'%';}).join(' ／ ')+'</div>';}).join('');
-  let html='<div class="ai-reason-box">';
-  html+='<div class="ai-r-hd">建案分析<\/div>';
-  html+='<div class="ai-r-row"><span class="ai-r-n">1</span><span>'+tierReason+'</span></div>';
-  html+='<div class="ai-r-row"><span class="ai-r-n">2</span><span>地區：'+areaReason+'</span></div>';
-  html+='<div class="ai-r-row"><span class="ai-r-n">3</span><span>最高優先標籤類型：'+topScoreLabel+'</span></div>';
-  html+='<div class="ai-r-row"><span class="ai-r-n">4</span><span>生成策略：'+stratRows+'</span></div>';
-  html+='</div>';
-  html+='<div style="margin-bottom:14px;padding:12px 16px;background:var(--al);border:1px solid var(--ab);border-radius:10px;font-size:12px;color:var(--a)"><b>AI 分析：</b>'+parts.filter(Boolean).join(' ／ ')+'<br><span style="color:var(--sub)">'+catMode+'</span></div>';
+{id:'r-wuri',name:'烏日・南屯',pos:'交通樞紐／商辦',city:'台中',
+ sum:'烏日高鐵與嶺東一帶。總價約1,000萬的首購換屋和商辦投資並存，南屯另有高總價透天。',
+ judge:{money:'約1,000萬（住宅）',who:'企業主管、行銷人資、上班族、科技投資族',where:'烏日＋南區嶺東，可外延西屯北屯'},
+ verdict:'商辦靠企業主管和商業服務背景；住宅以上班族最穩，投資置產次之。',
+ projects:[['鵬程59','烏日・製造業首購換屋・約1,000萬'],['富旺商城','烏日・商辦投資／展店加盟'],['益豐莊園主人','南屯・透天別墅・5,880萬/戶（尚無實測）']],
+ top:[['富旺商城','30-65 / 嶺東烏日南區 / 企業主管',71,'名單',364],['富旺商城','30-60 / 嶺東烏日南區 / 行銷・人力管理',39,'名單',367],['富旺商城','30-60 / 靜宜東海西屯北屯 / 企業主管',39,'名單',311],['鵬程59','28-55 / 烏日+5 / 上班族',17,'名單',293],['鵬程59','28-60 / 西屯市政+5 / 科技投資',13,'名單',316],['鵬程59','28-55 / 烏日+5 / 投資置產客',10,'名單',382]],
+ good:['企業主管＋投資（商辦）','行銷、人資等商業服務背景','烏日上班族','科技投資'],
+ bad:['烏日彰化：警消、公務員','南屯烏日：製造業、大車司機','餐飲零售美業（量小）'],
+ lm:['嶺東大學','烏日高鐵站','烏日+5','南區','西屯市政+5']},
 
-  // ── Per-package deduplication: reset used Set each package ──
-  // Rationale: using a single global `used` across 3 packages means packages 2 and 3
-  // are forced to use progressively lower-quality tags, since the best tags were
-  // consumed by package 1. Each package targets a different buyer persona, so
-  // it is correct for each to independently select the highest-ranked tags for its
-  // own category mix. Overlap across packages is acceptable (ads manager handles it).
-  const allTagsCombined=new Set(); // tracks all tags ever used, for the summary stat
-  let pkgSelections=[];
+{id:'r-shancheng',name:'山城',pos:'在地傳產',city:'台中',
+ sum:'豐原、后里、潭子一帶。透天與小宅並存，客群是在地傳產和后里園區的上班族。',
+ judge:{money:'1,000～1,500萬',who:'傳產自營、工程師、軍警、主管成家',where:'后里＋豐原＋外埔，可加中科后里園區'},
+ verdict:'在地職業組合最穩。投資族要用「交易策略、投資報酬率」這類具體動機詞才有效。',
+ projects:[['后麗18','后里・四房透天47～81坪・1,488萬'],['喜全築白','豐原・二房雙套房20～26坪']],
+ top:[['后麗18','30-60 / 后里豐原 / 傳產・自營・工程師・軍警',47,'訊息',224],['后麗18','30-55 / 后里外埔 / 主管・成家・休旅車',38,'訊息',204],['后麗18','30-55 / 后里豐原 / 投資理財',27,'訊息',176],['后麗18','30-55 / 大甲外埔 / 觀光農企家庭',25,'訊息',189],['后麗18','28-50 / 后里中科 / 科技業家庭',21,'訊息',180],['喜全築白','30-60 / 豐原潭子 / 投資興趣',7,'名單',332],['喜全築白','30-65 / 豐原后里清水 / 親子交通工業',5,'名單',431]],
+ good:['傳產自營＋穩定職業','主管成家＋休旅車','具體投資動機詞（交易策略、投資報酬率）'],
+ bad:['泛用房地產類詞的純投資組','機械製造（零潛客）'],
+ lm:['后里','豐原車站+5','外埔','中科后里園區','潭子']},
 
-  for(let pkg=0;pkg<3;pkg++){
-    const strat=strategies[pkg];
-    // Each package starts with a clean deduplication slate
-    const used=new Set();
-    // Determine category list: user-fixed + AI填auto / 全AI / 全用戶
-    let catList,catTotal;
-    if(!useUserCats){catList=strat.cats;catTotal=100;}
-    else if(autoPct===0){catList=fixedCats;catTotal=fixedCats.reduce((s,c)=>s+c[1],0)||100;}
-    else{
-      const fixedTotal=fixedCats.reduce((s,c)=>s+c[1],0);
-      const aiBase=strat.cats.filter(c=>!fixedCats.find(f=>f[0]===c[0]));
-      const aiBaseTotal=aiBase.reduce((s,c)=>s+c[1],0)||1;
-      const aiScaled=aiBase.map(c=>[c[0],Math.round(c[1]/aiBaseTotal*autoPct)]).filter(c=>c[1]>0);
-      catList=[...fixedCats,...aiScaled];
-      catTotal=(fixedTotal+autoPct)||100;
-    }
-    const sel=[];
-    catList.forEach(function(pair){
-      const cat=pair[0],pct=pair[1];
-      const n=Math.max(1,Math.round(30*pct/catTotal));
-      const pool=spPool(cat,used);
-      pool.sort(function(a,b){return scoreTag(b,cat)-scoreTag(a,cat)||a.cp.localeCompare(b.cp);});
-      pool.slice(0,n).forEach(function(d){used.add(d.cp);sel.push(d);});
-    });
-    // Fill to 30 using top category
-    if(sel.length<30){
-      const fillCat=catList[0][0];
-      spPool(fillCat,used).sort(function(a,b){return scoreTag(b,fillCat)-scoreTag(a,fillCat)||a.cp.localeCompare(b.cp);}).slice(0,30-sel.length).forEach(function(d){used.add(d.cp);sel.push(d);});
-    }
-    if(sel.length<30){
-      D.filter(function(d){return !used.has(d.cp);}).sort(function(a,b){return a.cp.localeCompare(b.cp);}).slice(0,30-sel.length).forEach(function(d){used.add(d.cp);sel.push(d);});
-    }
-    const s30=sel.slice(0,30);
-    s30.forEach(function(d){allTagsCombined.add(d.cp);});
-    pkgSelections.push(s30);
-  }
+{id:'r-hsinchu',name:'新竹',pos:'科技通勤',city:'新竹',
+ sum:'竹科通勤圈。北區37～41萬/坪、關埔81～87萬/坪、新埔透天3,600～4,000萬，同一縣市價差很大。',
+ judge:{money:'1,400～4,000萬',who:'業主、家庭換屋、軍公教、高階主管',where:'竹北＋東區＋湖口，基地+6K'},
+ verdict:'窄的竹科職稱（科技新貴、IC 設計工程師）一直掛零；業主、家庭、廣泛專業才有量。',
+ projects:[['LUCE VIVA','北區・三房38～43坪・37～41萬/坪'],['富宇學森','東區關埔・81～87萬/坪'],['昌禾大苑首席','新埔・透天・3,600～4,000萬'],['裏山森活','湖口・三房32～33坪・約1,400萬']],
+ top:[['昌禾大苑首席','30-60 / 竹北湖口 / 精品房產',17,'名單',306],['LUCE VIVA','30-64 / 基地+6K / 小家庭＋房地產',16,'名單',230],['LUCE VIVA','30-60 / 基地+6K / 軍公教',11,'名單',668],['昌禾大苑首席','35-65 / 竹北東區湖口 / 高階主管',10,'名單',568],['LUCE VIVA','30-60 / 北區南寮 / 漁業自營商',10,'名單',468],['LUCE VIVA','28-50 / 東區竹北 / 工程師×汽車',9,'名單',585],['LUCE VIVA','30-60 / 竹科竹北 / 新婚首購',9,'名單',630],['裏山森活','28-60 / 湖口 / 上班族',null,'名單',null],['裏山森活','28-60 / 湖口竹北 / 製造工程・上班族',null,'名單',null]],
+ good:['小家庭＋房地產','用行業類別鎖軍公教','自營商（不是生產端）','具體技術興趣＋愛車、理財','湖口上班族消費（外送、團購、網購）'],
+ bad:['空泛竹科頭銜（科技新貴、科技投資）','行政公務員＋政治時事興趣','育兒綁美食娛樂','工程師宅興趣（動漫、Steam）'],
+ lm:['基地+6K','竹北','湖口工業區','湖口車站','台元科技園區']},
 
-  // Summary stat: total unique tags across all 3 packages (after dedup)
-  html+='<div style="margin-bottom:12px;padding:8px 14px;background:var(--goodl);border:1px solid var(--goodb);border-radius:8px;font-size:12px;color:var(--good);font-weight:600">已生成，共選出 '+allTagsCombined.size+' 個標籤</div>';
+{id:'r-miaoli',name:'竹南・頭份',pos:'科技通勤',city:'苗栗',
+ sum:'竹南科學園區與頭份市區。二房小宅總價約780～1,160萬，三～四房約1,500～2,300萬。',
+ judge:{money:'800～2,300萬',who:'銀行保險業、科技業、教師公務員',where:'竹南頭份＋竹南科學園區'},
+ verdict:'職業或嗜好切角有效，新婚、育兒這類人生事件切角無效。',
+ projects:[['八德盛景','頭份・二房20～29坪・780～1,160萬'],['宜誠日沐','竹南・30～43坪・實登49～53萬/坪']],
+ top:[['八德盛景','28-55 / 竹南頭份 / 銀行保險業',185,'訊息',116],['八德盛景','28-55 / 竹北竹南科 / 程式・運動・電玩',74,'訊息',118],['八德盛景','28-55 / 竹北竹南科 / 科技商務',57,'訊息',117],['八德盛景','28-55 / 竹北竹南科 / 教育享樂',41,'訊息',141],['八德盛景','28-55 / 竹南頭份 / 小家庭・科技業・公務員',24,'訊息',146],['宜誠日沐','30-65 / 竹南 / 注重機能教育',null,'訊息',null],['宜誠日沐','28-60 / 新竹國1 / 在地職業',null,'訊息',null]],
+ good:['銀行保險業（主力）','程式・運動・電玩（重開後已疲乏）','科技商務','機能教育'],
+ bad:['工程師 3C 硬體品牌＋碩士','新婚育兒','親子股票','只用基地+5單一地標'],
+ lm:['竹南光復路','兆豐頭份分行+3','竹南科學園區+5','國泰夜市','君毅高中']},
 
-  for(let pkg=0;pkg<3;pkg++){
-    const strat=strategies[pkg];
-    const s30=pkgSelections[pkg];
-    const tagIds=s30.map(function(d){return d.cp;}).join('||');
-    const pkgPois=allPois.length?[0,1,2].map(function(i){return allPois[(pkg*3+i)%allPois.length];}).filter(function(v,i,a){return a.indexOf(v)===i;}).slice(0,Math.min(3,allPois.length)):[];
-    // radii: display radius rings (km) for the up-to-3 POI pins in each package
-    const radii=[2,3,5];
-    const locHtml=pkgPois.length?'<div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:8px">'+pkgPois.map(function(pp,i){return '<span style="font-size:11px;background:var(--al);color:var(--a);border:1px solid var(--ab);border-radius:10px;padding:2px 8px">'+pp+' +'+radii[i]+'公里</span>';}).join('')+'</div>':'';
-    const tagsHtml=s30.map(function(d){
-      const safe=d.cp.replace(/\\/g,'\\\\').replace(/'/g,"\\'");
-      return '<div class="ptag" onclick="ct(\''+safe+'\')">'+d.cp+(d.z?'<span class="ptag-c">'+d.z+'</span>':'')+'</div>';
-    }).join('');
-    const perfHtml=calcPkgPerf(p,getAdType());
-    html+='<div class="pkg" data-tags="'+tagIds.replace(/"/g,'&quot;')+'" style="margin-bottom:12px">';
-    html+='<div class="gr-pkg-title"><div class="pbadge">'+labels[pkg]+'</div><span style="font-size:12px;font-weight:600;color:var(--tx)">'+strat.name+'</span><button class="cp-all" onclick="cpAll(this)">複製全部 ('+s30.length+')</button></div>';
-    html+=locHtml;
-    html+='<div style="font-size:11px;color:var(--sub);margin-bottom:8px;padding:6px 10px;background:var(--s2);border-radius:6px;line-height:1.55">'+strat.desc+'</div>';
-    html+='<div class="ptags">'+tagsHtml+'</div>';
-    html+=perfHtml;
-    html+='</div>';
-  }
-  out.innerHTML=html;
-  setTimeout(function(){out.scrollIntoView({behavior:'smooth',block:'start'});},50);
-}
-(function(){
-  const LEJU_DATA={
-    '台北市':[{dist:'大安',price:132},{dist:'南港',price:112},{dist:'信義',price:111},{dist:'松山',price:107},{dist:'大同',price:102},{dist:'中山',price:101},{dist:'士林',price:93},{dist:'文山',price:89},{dist:'萬華',price:85}],
-    '新北市':[{dist:'永和',price:77},{dist:'板橋',price:73},{dist:'中和',price:69},{dist:'新店',price:68},{dist:'新莊',price:62},{dist:'林口',price:56},{dist:'淡水',price:35}],
-    '桃園市':[{dist:'桃園',price:43}],
-    '新竹市':[{dist:'新竹',price:47}],
-    '台中市':[{dist:'台中',price:41}]
-  };
-  window.showLejuPanel=function(city,highlightDist){
-    const anchor=document.getElementById('leju-panel-anchor');
-    if(!anchor)return;
-    const old=document.getElementById('leju-panel');if(old)old.remove();
-    const rows=LEJU_DATA[city];
-    if(!rows||!rows.length)return;
-    const sorted=[...rows].sort(function(a,b){return b.price-a.price;});
-    const maxPrice=sorted[0].price;
-    const normHL=(highlightDist||'').replace(/[區市鄉鎮]$/,'');
-    function isCur(d){return d.replace(/[區市鄉鎮]$/,'')=== normHL||d===highlightDist;}
-    const rowsHtml=sorted.map(function(r){
-      const cur=isCur(r.dist);
-      const pct=Math.round(r.price/maxPrice*100);
-      return '<div class="leju-row"><span class="leju-label'+(cur?' is-current':'')+'">'+r.dist+'<\/span><div class="leju-bar-track"><div class="leju-bar-fill'+(cur?' is-current':'')+'" style="width:'+pct+'%"><\/div><\/div><span class="leju-value'+(cur?' is-current':'')+'">'+r.price+'<\/span><\/div>';
-    }).join('');
-    const panel=document.createElement('div');
-    panel.id='leju-panel';
-    panel.style.cssText='padding:10px 11px 9px;background:var(--s2);border:1px solid var(--bd);border-radius:var(--radius-card);margin-bottom:12px';
-    panel.innerHTML='<div class="leju-header"><span class="leju-title">地區行情參考<\/span><span class="leju-unit">萬／坪　近一年均價<\/span><\/div><div class="leju-rows">'+rowsHtml+'<\/div><div class="leju-source">資料來源：樂居 leju.com.tw<\/div>';
-    anchor.appendChild(panel);
-  };
-})();
-function getTagMultiplier(cat,unitPrice,areaType){
-  const TIERS=[
-    {min:130,max:Infinity,w:{__rich:3.0,__re:1.5,__tech:1.2,__civil:0.5,__family:0.8,__general:0.6}},
-    {min:90,max:129,w:{__rich:2.2,__re:1.8,__tech:1.5,__civil:0.8,__family:1.0,__general:0.8}},
-    {min:65,max:89,w:{__rich:1.4,__re:2.0,__tech:1.8,__civil:1.2,__family:1.5,__general:1.0}},
-    {min:50,max:64,w:{__rich:0.8,__re:2.0,__tech:1.6,__civil:1.8,__family:2.0,__general:1.2}},
-    {min:0,max:49,w:{__rich:0.5,__re:1.8,__tech:1.2,__civil:2.0,__family:2.5,__general:1.5}}
-  ];
-  const AREA={
-    luxury:{__rich:1.3,__re:1.0,__tech:0.9,__civil:0.6,__family:0.8,__general:0.7},
-    tech:{__rich:0.8,__re:1.1,__tech:1.6,__civil:0.9,__family:1.2,__general:1.0},
-    resort:{__rich:0.9,__re:1.0,__tech:0.8,__civil:1.1,__family:1.3,__general:1.4},
-    general:{__rich:1.0,__re:1.0,__tech:1.0,__civil:1.0,__family:1.0,__general:1.0}
-  };
-  const VALID=['__rich','__re','__tech','__civil','__family','__general'];
-  if(VALID.indexOf(cat)<0)return 1.0;
-  const ar=AREA[areaType]||AREA.general;
-  const up=(typeof unitPrice==='number'&&unitPrice>0)?unitPrice:55;
-  const tier=TIERS.find(function(t){return up>=t.min&&up<=t.max;});
-  const base=tier?tier.w[cat]:1.0;
-  const raw=base*(ar[cat]||1.0);
-  return Math.round(Math.min(3.5,Math.max(0.3,raw))*100)/100;
-}
-var EXTRA_TAGS=[
-  {cat:'財務投資',en:'Finance / Investment',tags:[
-    {en:'Investment',zh:'投資'},{en:'Financial planning',zh:'財務規劃'},
-    {en:'Stock market',zh:'股票市場'},{en:'Mutual fund',zh:'共同基金'},
-    {en:'Retirement planning',zh:'退休規劃'},{en:'Wealth management',zh:'財富管理'},
-    {en:'Personal finance',zh:'個人理財'},{en:'Asset management',zh:'資產管理'},
-    {en:'Passive income',zh:'被動收入'},{en:'Portfolio management',zh:'投資組合管理'}
-  ]},
-  {cat:'房產直接',en:'Real Estate Direct',tags:[
-    {en:'Real estate',zh:'房地產'},{en:'Mortgage loan',zh:'房屋貸款'},
-    {en:'Home buying',zh:'購屋'},{en:'Property investment',zh:'不動產投資'},
-    {en:'New construction',zh:'新成屋'},{en:'Real estate broker',zh:'房仲'},
-    {en:'House hunting',zh:'找房'},{en:'Home ownership',zh:'置產'},
-    {en:'Real estate developer',zh:'建商'},{en:'Interest rate',zh:'利率'}
-  ]},
-  {cat:'親子家庭',en:'Parenting & Family',tags:[
-    {en:'Parenting',zh:'親子教養'},{en:'New parents',zh:'新手父母'},
-    {en:'Infant',zh:'嬰幼兒'},{en:'Baby shower',zh:'迎嬰派對'},
-    {en:'Child education',zh:'兒童教育'},{en:'Educational toys',zh:'益智玩具'},
-    {en:'Kindergarten',zh:'幼稚園'},{en:'Primary school',zh:'小學'},
-    {en:'Child development',zh:'兒童發展'},{en:'Baby products',zh:'嬰兒用品'}
-  ]},
-  {cat:'健康運動',en:'Health & Fitness',tags:[
-    {en:'Health & fitness',zh:'健康健身'},{en:'Running',zh:'跑步'},
-    {en:'Gym',zh:'健身房'},{en:'Yoga',zh:'瑜伽'},
-    {en:'Cycling',zh:'騎單車'},{en:'Swimming',zh:'游泳'},
-    {en:'Healthy eating',zh:'健康飲食'},{en:'Wellness',zh:'健康生活'},
-    {en:'Organic food',zh:'有機食品'},{en:'Sports nutrition',zh:'運動營養'}
-  ]},
-  {cat:'科技職場',en:'Tech & Career',tags:[
-    {en:'Software engineering',zh:'軟體工程'},{en:'Information technology',zh:'資訊科技'},
-    {en:'Artificial intelligence',zh:'人工智慧'},{en:'Cloud computing',zh:'雲端運算'},
-    {en:'Data science',zh:'資料科學'},{en:'Semiconductor',zh:'半導體'},
-    {en:'Electronics engineering',zh:'電子工程'},{en:'Startup',zh:'新創公司'},
-    {en:'Tech industry',zh:'科技業'},{en:'Science park',zh:'科學園區'}
-  ]},
-  {cat:'汽車交通',en:'Automotive',tags:[
-    {en:'Automobile',zh:'汽車'},{en:'Car dealership',zh:'汽車經銷商'},
-    {en:'Electric vehicle',zh:'電動車'},{en:'Luxury vehicle',zh:'豪華車'},
-    {en:'Tesla',zh:'特斯拉'},{en:'BMW',zh:'寶馬'},
-    {en:'Mercedes-Benz',zh:'賓士'},{en:'Toyota',zh:'豐田'},
-    {en:'Hyundai',zh:'現代'},{en:'Car insurance',zh:'車險'}
-  ]},
-  {cat:'旅遊度假',en:'Travel & Leisure',tags:[
-    {en:'Travel',zh:'旅遊'},{en:'International travel',zh:'國際旅行'},
-    {en:'Hotel',zh:'飯店'},{en:'Resort',zh:'度假村'},
-    {en:'Vacation',zh:'假期'},{en:'Airbnb',zh:'民宿'},
-    {en:'Tourism',zh:'觀光'},{en:'Cruise',zh:'郵輪'},
-    {en:'Backpacking',zh:'背包旅行'},{en:'Sightseeing',zh:'觀光景點'}
-  ]},
-  {cat:'美食生活',en:'Food & Dining',tags:[
-    {en:'Restaurants',zh:'餐廳'},{en:'Fine dining',zh:'精緻餐飲'},
-    {en:'Food delivery',zh:'外送服務'},{en:'Cooking',zh:'烹飪'},
-    {en:'Gourmet food',zh:'美食'},{en:'Baking',zh:'烘焙'},
-    {en:'Coffee',zh:'咖啡'},{en:'Wine',zh:'葡萄酒'},
-    {en:'Foodie',zh:'美食愛好者'},{en:'Brunch',zh:'早午餐'}
-  ]},
-  {cat:'精品奢華',en:'Luxury & Fashion',tags:[
-    {en:'Luxury goods',zh:'精品'},{en:'Designer handbags',zh:'名牌包'},
-    {en:'Jewelry',zh:'珠寶'},{en:'Chanel',zh:'香奈兒'},
-    {en:'Louis Vuitton',zh:'路易威登'},{en:'Hermès',zh:'愛馬仕'},
-    {en:'Fashion',zh:'時尚'},{en:'Luxury watches',zh:'名錶'},
-    {en:'High-end shopping',zh:'高端購物'},{en:'Premium lifestyle',zh:'頂級生活'}
-  ]},
-  {cat:'職場創業',en:'Business & Entrepreneurship',tags:[
-    {en:'Entrepreneurship',zh:'創業'},{en:'Small business',zh:'小型企業'},
-    {en:'Marketing',zh:'行銷'},{en:'Leadership',zh:'領導力'},
-    {en:'Career development',zh:'職涯發展'},{en:'Business networking',zh:'商業社交'},
-    {en:'MBA',zh:'企業管理碩士'},{en:'Executive',zh:'高階主管'},
-    {en:'Management consulting',zh:'管理顧問'},{en:'Real estate agent',zh:'房仲業務'}
-  ]}
+{id:'r-changhua',name:'彰化',pos:'首購在地',city:'彰化',
+ sum:'彰化市彰師大與車站一帶，以及溪州鄉。新婚首購與在地自營為主。',
+ judge:{money:'首購級（600萬起）',who:'新婚成家、在地自營、跨縣市通勤族',where:'彰化市＋和美，可外拉烏日大肚'},
+ verdict:'新婚成家是唯一持續有效的主力，跨縣市（烏日大肚）通勤族次之。',
+ projects:[['坤育師大苑','彰化市・彰師大首排・近彰化車站'],['植福豪運來','溪州・二房26～27坪・約600多萬（尚未上線）']],
+ top:[['坤育師大苑','28-55 / 彰師大車站+6K / 新婚成家',34,'名單',269],['坤育師大苑','28-55 / 烏日大肚 / 建築・生活品質',20,'名單',349],['坤育師大苑','28-55 / 彰市和美 / 房地產',19,'名單',369],['坤育師大苑','28-55 / 基地+5K / 年輕興趣',18,'名單',378],['坤育師大苑','28-55 / 彰市和美 / 零售批發自營',12,'名單',330]],
+ good:['新婚成家首購','跨縣市通勤換屋','溪州區域參考：傳產青農、製造業半導體'],
+ bad:['年輕興趣（量小、成本偏高）'],
+ lm:['彰化師範大學','彰化車站+6K','和美','烏日','大肚']},
+
+{id:'r-chiayi',name:'嘉義',pos:'鄉鎮在地',city:'嘉義',
+ sum:'大林火車站步行圈的四房44～49坪產品，零公設。客群是在地家庭與農工業。',
+ judge:{money:'鄉鎮換屋級',who:'家庭主婦、農工業、在地自營',where:'大林＋新港＋民雄＋斗南'},
+ verdict:'鄉鎮案以在地家庭主婦量最大。同樣是農業或批發，搭配的地標不同，結果差很多。',
+ projects:[['中祐雅苑','大林・四房44～49坪・零公設']],
+ top:[['中祐雅苑','28-55 / 大林新港 / 家庭主婦',153,'訊息',175],['中祐雅苑','28-55 / 大林新港 / 農工業',62,'訊息',206],['中祐雅苑','28-55 / 大林嘉北 / 戶外・傳統美食',41,'訊息',165],['中祐雅苑','30-50 / 大林新港 / 傳統首購',33,'訊息',247],['中祐雅苑','28-60 / 大林大崎頂 / 遊覽業',20,'訊息',194]],
+ good:['家庭主婦（廚房家務）','農企業','登山、釣魚、名車','國3沿線工商自營','嘉義市老闆自營（耐斯廣場＋高鐵西路）'],
+ bad:['教授置產政治（大學地標）','工具機股票房產（大埔美單一地標）','斗南斗六零售電商'],
+ lm:['大林鎮','新港老街','民雄','斗南','國3大林交流道']},
+
+{id:'r-taoyuan',name:'桃園青埔',pos:'高鐵高總價',city:'桃園',
+ sum:'A18 高鐵站旁重劃區。三房46坪／四房60～66坪，總價3,303～5,146萬。',
+ judge:{money:'3,300萬以上',who:'竹科工程師＋投資、1% 高資產、高端業務保險',where:'不鎖現居地：青埔＋竹科沿線＋雙北'},
+ verdict:'高總價客群靠財富符號和高鐵通勤，不需要鎖在地。',
+ projects:[['新大墨','青埔・三房46坪／四房60～66坪・3,303～5,146萬']],
+ top:[['新大墨','35-65 / 青埔+竹科 / 科技業＋一點投資',66,'名單',102],['新大墨','35-65 / 北台灣高資產 / 類似受眾',31,'名單',255],['新大墨','35-65 / 北部＋豪宅品牌錨點 / 1%族群',28,'名單',179],['新大墨','35-65 / 已互動名單 / 再行銷',20,'名單',165],['新大墨','35-65 / 雙北 / 精品・愛旅遊',17,'名單',274],['新大墨','30-65 / 雙北 / 高端業務保險',11,'名單',133]],
+ good:['科技業＋適度投資','1%族群＋豪宅品牌錨點','高端業務保險','類似受眾'],
+ bad:['名品商圈地標（華泰＋大江）成本偏高'],
+ lm:['青埔重劃區','竹科沿線','雙北','高鐵桃園站']},
+
+{id:'r-special',name:'特殊產品',pos:'不鎖現居地',city:'跨區',
+ sum:'不是一般住宅：行動木屋（全台客源）與實木百葉窗代理（工商案）。客群看生活需求，不看住哪裡。',
+ judge:{money:'依產品而定',who:'退休度假、露營戶外、搬家裝修族',where:'不鎖現居地：大範圍地標＋興趣'},
+ verdict:'大範圍地標配生活情境興趣（退休度假、露營、搬家）比職業切角有效。',
+ projects:[['自然紅屋','石岡・行動木屋・全台客源'],['臻富裕','清水・實木百葉窗代理・工商案']],
+ top:[['自然紅屋','35-65 / 中彰投 / 退休度假',171,'名單',112],['臻富裕','25-55 / 北部中彰 / 百葉簾・家具',118,'訊息',177],['自然紅屋','35-65 / 中部 / 露營',111,'名單',113],['臻富裕','28-55 / 台中市區＋豐原后里 / 搬家・家具零售',101,'訊息',143],['臻富裕','25-55 / 大台中 / 美學裝潢',101,'訊息',182],['自然紅屋','35-65 / 水湳石岡+8 / 戶外家具・露營',44,'名單',285],['自然紅屋','35-65 / 桃竹苗 / 長輩休閒',19,'名單',102]],
+ good:['退休度假、露營','搬家＋家具零售','預製屋、居家風格、庭院家具（共通核心）','南高屏只有業主框架有效'],
+ bad:['北彰化家具零售','南投 B2B 採購','南高屏中年有錢興趣'],
+ lm:['石岡情人橋+10','中北部5地標+20','台中車站+10','豐原+5','后里+5']}
 ];
-var _xShown={};
-var XTAG_SHOW=5;
-var _dbTagSet=null;
-function _getDbTagSet(){if(_dbTagSet)return _dbTagSet;_dbTagSet=new Set(D.map(function(d){return d.cp;}));return _dbTagSet;}
-function _xPickRandom(gi){
-  var g=EXTRA_TAGS[gi];if(!g)return[];
-  var dbSet=_getDbTagSet();
-  var arr=g.tags.filter(function(t){return!dbSet.has(t.en);}).slice();
-  for(var i=arr.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var tmp=arr[i];arr[i]=arr[j];arr[j]=tmp;}
-  return arr.slice(0,XTAG_SHOW);
-}
-function _buildXtagChips(gi){
-  return (_xShown[gi]||[]).map(function(t){
-    var en=t.en.replace(/'/g,'&#39;');
-    return '<span class="xtag-chip" onclick="copyXtag(this,\''+en+'\')">'+
-      '<span class="xtag-chip-en">'+t.en+'<\/span>'+
-      '<span class="xtag-chip-zh">'+t.zh+'<\/span><\/span>';
-  }).join('');
-}
-function shuffleXtags(gi){
-  _xShown[gi]=_xPickRandom(gi);
-  var chips=document.getElementById('xtag-chips-'+gi);
-  var btn=document.getElementById('xtag-shuf-'+gi);
-  if(chips)chips.innerHTML=_buildXtagChips(gi);
-  if(btn){btn.style.transform='rotate(180deg)';setTimeout(function(){btn.style.transform='';},280);}
-}
-function shuffleAllXtags(){
-  EXTRA_TAGS.forEach(function(g,gi){shuffleXtags(gi);});
-}
-function renderExtraTags(){
-  var sec=document.getElementById('extra-tags-section');
-  if(!sec)return;
-  EXTRA_TAGS.forEach(function(g,gi){_xShown[gi]=_xPickRandom(gi);});
-  var html='<div class="xtag-section">';
-  html+='<div class="xtag-hd"><span class="xtag-hd-title">延伸興趣（未收錄標籤）　共 '+EXTRA_TAGS.length+' 類　點擊複製<\/span>';
-  html+='<button class="xtag-shuffle-all" onclick="shuffleAllXtags()">🔄 全部刷新<\/button><\/div>';
-  html+='<div class="xtag-grid">';
-  EXTRA_TAGS.forEach(function(g,gi){
-    html+='<div class="xtag-card">';
-    html+='<div class="xtag-card-hd"><div><div class="xtag-card-cat">'+g.cat+'<\/div><div class="xtag-card-en">'+g.en+'<\/div><\/div>';
-    html+='<button class="xtag-card-shuf" id="xtag-shuf-'+gi+'" onclick="shuffleXtags('+gi+')" title="換一批">🔄<\/button><\/div>';
-    html+='<div class="xtag-chips" id="xtag-chips-'+gi+'">'+_buildXtagChips(gi)+'<\/div>';
-    html+='<\/div>';
-  });
-  html+='<\/div><\/div>';
-  sec.innerHTML=html;
-}
-function copyXtag(el,text){
-  if(navigator.clipboard){
-    navigator.clipboard.writeText(text).then(function(){
-      el.classList.add('copied');
-      setTimeout(function(){el.classList.remove('copied');},900);
-    });
-  }
-}
-var _bldgAreaMap={'大安':'luxury','信義':'luxury','中山':'luxury','南港':'tech',
-  '竹北':'tech','新竹市':'tech','淡水':'resort'};
-function clearBldg(){
-  var addrBlock=document.getElementById('addr-search-block');
-  if(addrBlock){addrBlock.style.opacity='';addrBlock.style.pointerEvents='';}
-  var an=document.getElementById('bldg-analysis-anchor');if(an)an.innerHTML='';
-  var rp=document.getElementById('real-price-anchor');if(rp)rp.innerHTML='';
-}
-function showBldgAnalysis(item){
-  var anchor=document.getElementById('bldg-analysis-anchor');
-  if(!anchor||!item||!item.price)return;
-  var distKey=item.distKey||'';
-  var prof=getBuyerProfile(item.price,distKey,window.mapAreaType||'general');
-  var card=document.createElement('div');
-  card.className='lbp-card';
-  card.style.marginTop='10px';
-  var h='<div class="lbp-header"><span class="lbp-title">建案分析<\/span><\/div>';
-  h+='<table style="width:100%;font-size:11px;border-collapse:collapse;line-height:1.7">';
-  h+='<tr><td style="color:var(--sub);width:68px;vertical-align:top">建案名稱<\/td><td style="font-weight:600;color:var(--tx)">'+item.name+'<\/td><\/tr>';
-  h+='<tr><td style="color:var(--sub);vertical-align:top">地點<\/td><td style="color:var(--tx)">'+(item.dist||'')+(item.city?' ・ '+item.city:'')+'<\/td><\/tr>';
-  h+='<tr><td style="color:var(--sub);vertical-align:top">均價<\/td><td style="font-weight:700;color:var(--a-dark)">'+item.price+' 萬\/坪<\/td><\/tr>';
-  if(prof.relativeNote){
-    h+='<tr><td style="color:var(--sub);vertical-align:top">地區比對<\/td><td style="color:var(--tx)">'+prof.relativeNote+'<\/td><\/tr>';
-  }
-  h+='<tr><td style="color:var(--sub);vertical-align:top">案件定位<\/td><td style="color:var(--tx)"><b>'+prof.tierLabel+'<\/b><\/td><\/tr>';
-  h+='<tr><td style="color:var(--sub);vertical-align:top">主力客群<\/td><td style="color:var(--tx)">'+prof.buyers.join('、')+'<\/td><\/tr>';
-  h+='<tr><td style="color:var(--sub);vertical-align:top">推薦標籤<\/td><td style="color:var(--tx)">'+prof.catFocus+'<\/td><\/tr>';
-  h+='<\/table><div class="lbp-source">分析依據：樂居成交均價 + 地區比對<\/div>';
-  card.innerHTML=h;
-  anchor.innerHTML='';
-  anchor.appendChild(card);
-}
-function computeUserUnitPrice(){
-  var ptype=document.querySelector('input[name="ptype"]:checked');
-  if(!ptype)return null;
-  var t=ptype.value;
-  var s1=parseFloat(document.getElementById('sz1').value)||0;
-  var s2=parseFloat(document.getElementById('sz2').value)||s1;
-  var avgSize=(s1+s2)/2;
-  if(t==='unit'){
-    var u=parseFloat(document.getElementById('pu1').value)||0;
-    return u>0?u:null;
-  }else{
-    var p1=parseFloat(document.getElementById('pt1').value)||0;
-    var p2=parseFloat(document.getElementById('pt2').value)||p1;
-    var totalAvg=(p1+p2)/2;
-    return (totalAvg>0&&avgSize>0)?totalAvg/avgSize:null;
-  }
-}
+
+const RG_RULES=[
+ ['地標比標籤關鍵','景立方層峰的金融投資組，南興公園+6有效、十期無效；御墅微風同一組標籤搬到中科地標就全部失效。','北屯・海線・南區'],
+ ['職業與嗜好切角，勝過人生事件','八德盛景：銀行保險業、程式運動電玩有量；新婚育兒、親子股票無效。','苗栗・新竹'],
+ ['窄職稱容易掛零','新竹的竹科工程師頭銜持續零潛客，改成業主、家庭、廣泛專業才有量；工程師要用具體技術興趣＋生活消費。','新竹'],
+ ['主題相同，切法決定成敗','大興家園：小資族切汽機車有效、切持家省錢無效。原潮APT：美食綁科技人設有效、綁小企業主無效。','台中市區'],
+ ['旅遊要綁科技人設','只用飛行常客、訂房這類行為標籤無效；旅遊配 AI、科技新貴的人設才有量。','北屯'],
+ ['訊息型小宅成本最低','八德盛景、大興家園、富宇時代之丘的訊息組，每則成本 NT$78～141，明顯低於名單型。','小宅・首購']
+];
+
+/* ===== 展示模式：建案改代號、隱藏成本與報告連結 ===== */
+let DEMO=localStorage.getItem('awDemo')==='1';
+const _pnMap={};
 (function(){
-  var BLDG={
-    '林口':[
-      {n:'原森TWIN TOWERS',p:77.6},{n:'家悅美',p:67.9},{n:'長虹天聚',p:65.0},
-      {n:'太子苑',p:62.5},{n:'立陽頤興',p:57.9},{n:'玄泰ONE',p:52.0},
-      {n:'夢想之都',p:48.6},{n:'築禾琢立',p:45.0},{n:'杜拜The Palm Island',p:41.2},{n:'世界首席',p:38.9}
-    ],
-    '新莊':[
-      {n:'富都新玉',p:76.1},{n:'勝旺新',p:74.8},{n:'泰鼎自由之丘',p:72.5},
-      {n:'青青雙橡園',p:71.3},{n:'豐隆昕誠',p:70.8},{n:'宏璟榮華',p:70.4},
-      {n:'永陞聯合公園',p:68.2},{n:'國泰新莊園',p:65.4},{n:'宏福新莊',p:51.0}
-    ],
-    '板橋':[
-      {n:'三輝白昀',p:120.8},{n:'嘉廷家傳',p:84.0},{n:'君麟',p:79.6},
-      {n:'新美齊画世代',p:76.7},{n:'板橋璞園的家',p:76.5},{n:'民生新埔',p:76.1},
-      {n:'板橋大廈',p:66.4},{n:'板橋世家',p:61.9},{n:'鎮板橋',p:49.5},{n:'大庭新城',p:49.2}
-    ],
-    '大安':[
-      {n:'台北之星',p:215.0},{n:'吾雙',p:201.6},{n:'大陸耑岫',p:180.0},
-      {n:'大安A+',p:164.2},{n:'大安傳家',p:147.7},{n:'大安薈館',p:132.4},
-      {n:'大安國宅',p:96.5},{n:'大安捷運廣場',p:95.9},{n:'大安1景',p:89.6}
-    ],
-    '信義':[
-      {n:'法意大樓',p:199.1},{n:'信義之星',p:168.9},{n:'璞園信義',p:160.7},
-      {n:'吉祥如藝',p:139.9},{n:'信義香榭',p:110.5},{n:'鼎真麗澤',p:91.0},{n:'信義國際',p:84.2}
-    ],
-    '中山':[
-      {n:'中山Q1',p:114.1},{n:'帝璽',p:113.2},{n:'中山居',p:107.1},
-      {n:'品中山',p:104.8},{n:'中山隱',p:104.1},{n:'中山官邸',p:100.6},
-      {n:'太子中山大樓',p:86.0},{n:'中山民權大樓',p:73.4},{n:'中山首府',p:65.7}
-    ],
-    '南港':[
-      {n:'世界明珠',p:146.7},{n:'國泰SKY PARK',p:139.9},{n:'國協天玥',p:126.8},
-      {n:'東方大境',p:121.2},{n:'擎天森林',p:109.1},{n:'昆陽園',p:108.5},
-      {n:'蘋果廣場',p:94.0},{n:'東方大地',p:81.7},{n:'南港軟體園區2',p:73.3},{n:'南港花園社區',p:63.1}
-    ],
-    '桃園':[
-      {n:'合眾MRT',p:52.0},{n:'百俊吾双',p:50.9},{n:'金龍皇璽',p:50.9},
-      {n:'益騏新画峰',p:49.2},{n:'匯聚',p:49.1},{n:'昭揚縱橫',p:41.3},
-      {n:'長榮富豪',p:28.3},{n:'青天花園',p:28.2}
-    ],
-    '新竹市':[
-      {n:'新東京',p:75.1},{n:'沅朔曦月',p:59.3},{n:'昌益文清',p:57.7},
-      {n:'科技之心',p:53.7},{n:'米樂第',p:52.9},{n:'鴻築MM21',p:46.1},
-      {n:'綠光金澤',p:49.1},{n:'和風大樓',p:43.6},{n:'雲冠天下',p:30.3}
-    ],
-    '竹北':[
-      {n:'昌益御邸',p:91.9},{n:'豐采520',p:88.1},{n:'坤山臻真',p:74.0},
-      {n:'若山若餘山',p:69.1},{n:'高峰匯',p:62.8},{n:'禾子旺星光',p:61.9},
-      {n:'竹北101',p:43.2},{n:'金洋微上',p:39.3},{n:'六家高鐵B區',p:30.7},{n:'竹北雄觀',p:21.9}
-    ],
-    '永和':[
-      {n:'頂溪大苑',p:109.8},{n:'M PLUS',p:99.9},{n:'漢皇River Sky',p:91.6},
-      {n:'詠和心',p:80.1},{n:'黃金時代',p:64.0},{n:'恆豐大樓',p:63.6},
-      {n:'鉅陞永麗花園',p:61.5},{n:'漢寶臺大苑',p:55.6},{n:'永和路華廈',p:49.7},{n:'永和成功',p:40.0}
-    ],
-    '中和':[
-      {n:'漢皇方圓',p:114.7},{n:'和御',p:80.1},{n:'大同新紀元',p:78.4},
-      {n:'玖原君邸',p:78.3},{n:'冠德心禾匯',p:78.0},{n:'遠雄CASA',p:70.3},
-      {n:'永邦恆美',p:57.3},{n:'中和路公寓',p:49.0},{n:'中和100',p:44.2}
-    ],
-    '新店':[
-      {n:'寶安JR',p:96.1},{n:'江陵天喆',p:94.8},{n:'華固譽誠',p:94.4},
-      {n:'波爾多',p:69.7},{n:'敦南之森',p:65.5},{n:'新店臺北人',p:64.9},
-      {n:'現代君址',p:62.9},{n:'家瑞敦南花園',p:48.4}
-    ],
-    '淡水':[
-      {n:'十得向陽',p:41.6},{n:'翰林苑上水',p:39.5},{n:'新海城',p:38.6},
-      {n:'台北灣銀河',p:37.4},{n:'天藝',p:37.2},{n:'和光五明',p:35.5},
-      {n:'上水',p:34.4},{n:'伊東市',p:34.1},{n:'台北灣四季之旅',p:29.6},{n:'淡水人',p:26.0}
-    ]
-  };
-  var DIST_CENTER={
-    '林口':{lat:25.079,lng:121.382,city:'新北市'},
-    '新莊':{lat:25.041,lng:121.459,city:'新北市'},
-    '板橋':{lat:25.012,lng:121.466,city:'新北市'},
-    '大安':{lat:25.026,lng:121.543,city:'台北市'},
-    '信義':{lat:25.033,lng:121.564,city:'台北市'},
-    '中山':{lat:25.064,lng:121.524,city:'台北市'},
-    '南港':{lat:25.054,lng:121.607,city:'台北市'},
-    '桃園':{lat:24.993,lng:121.301,city:'桃園市'},
-    '新竹市':{lat:24.803,lng:120.968,city:'新竹市'},
-    '竹北':{lat:24.846,lng:121.014,city:'新竹縣'},
-    '永和':{lat:25.013,lng:121.519,city:'新北市'},
-    '中和':{lat:25.003,lng:121.500,city:'新北市'},
-    '新店':{lat:24.972,lng:121.541,city:'新北市'},
-    '淡水':{lat:25.168,lng:121.448,city:'新北市'}
-  };
-  window._BLDG=BLDG;
-  window._DIST_CENTER=DIST_CENTER;
-  var _bldgPins=[];
-  var _bldgMode='chart';
-  var _curDist=null;
-  var _curPrice=null;
-  function _clearPins(){
-    _bldgPins.forEach(function(m){try{m.remove();}catch(e){}});
-    _bldgPins=[];
-  }
-  function _pinPos(distKey,idx,total){
-    var c=DIST_CENTER[distKey];
-    if(!c)return null;
-    var angle=(idx/Math.max(total,1))*Math.PI*2-Math.PI/2;
-    var r=0.003+(idx%3)*0.002;
-    return {lat:c.lat+r*Math.sin(angle),lng:c.lng+r*Math.cos(angle)};
-  }
-  function _renderChart(wrap,distKey,userPrice){
-    var rows=BLDG[distKey];
-    if(!rows||!rows.length)return;
-    var sorted=rows.slice().sort(function(a,b){return b.p-a.p;});
-    var maxP=sorted[0].p;
-    var nearestIdx=-1,nearestDiff=Infinity;
-    if(userPrice!=null){
-      sorted.forEach(function(r,i){var d=Math.abs(r.p-userPrice);if(d<nearestDiff){nearestDiff=d;nearestIdx=i;}});
-    }
-    var refLabel=userPrice!=null?'<span class="lbp-refline-label">你的案件 '+Math.round(userPrice)+'萬\/坪<\/span>':'';
-    var card=document.createElement('div');
-    card.className='lbp-card';
-    card.innerHTML='<div class="lbp-header"><span class="lbp-title">'+distKey+'　建案價格分布<\/span><span class="lbp-subtitle">萬\/坪・近一年成交<\/span>'+refLabel+'<button class="lbp-mode-btn" onclick="window._bldgToggle()">🗺 地圖<\/button><\/div><div class="lbp-chart"><\/div><div class="lbp-source">資料來源：樂居 leju.com.tw<\/div>';
-    wrap.appendChild(card);
-    var chart=card.querySelector('.lbp-chart');
-    sorted.forEach(function(r,i){
-      var row=document.createElement('div');
-      row.className='lbp-row'+(i===nearestIdx?' lbp-row--nearest':'');
-      var pct=Math.round(r.p/maxP*100);
-      row.innerHTML='<div class="lbp-name">'+r.n+'<\/div><div class="lbp-track"><div class="lbp-bar" style="width:'+pct+'%"><\/div><\/div><div class="lbp-price">'+r.p+'萬<\/div>';
-      chart.appendChild(row);
-    });
-  }
-  function _renderMap(wrap,distKey,userPrice){
-    _clearPins();
-    var rows=BLDG[distKey];
-    if(!rows||!rows.length)return;
-    var sorted=rows.slice().sort(function(a,b){return b.p-a.p;});
-    var maxP=sorted[0].p,minP=sorted[sorted.length-1].p;
-    var card=document.createElement('div');
-    card.className='lbp-card';
-    card.innerHTML='<div class="lbp-header"><span class="lbp-title">'+distKey+'　建案價格地圖<\/span><span class="lbp-subtitle">萬\/坪・近一年成交<\/span><button class="lbp-mode-btn" onclick="window._bldgToggle()">📊 圖表<\/button><\/div><div class="lbp-source" style="margin-top:2px">點選價格標籤查看建案名稱　資料：樂居<\/div>';
-    wrap.appendChild(card);
-    var m=window._map;
-    if(!m)return;
-    var ctr=DIST_CENTER[distKey];
-    if(ctr)m.setView([ctr.lat,ctr.lng],14);
-    var nearestPrice=null;
-    if(userPrice!=null){
-      nearestPrice=sorted.reduce(function(b,r){return Math.abs(r.p-userPrice)<Math.abs(b.p-userPrice)?r:b;},sorted[0]).p;
-    }
-    sorted.forEach(function(r,i){
-      var pos=_pinPos(distKey,i,sorted.length);
-      if(!pos)return;
-      var ratio=maxP>minP?(r.p-minP)/(maxP-minP):0.5;
-      var hue=Math.round((1-ratio)*210);
-      var isN=(userPrice!=null&&r.p===nearestPrice);
-      var outline=isN?'outline:2px solid #ff6b35;box-shadow:0 0 0 3px rgba(255,107,53,.3);':'';
-      var html='<div style="padding:3px 8px;background:hsl('+hue+',65%,42%);color:#fff;border-radius:12px;font-size:10px;font-weight:700;white-space:nowrap;box-shadow:0 1px 4px rgba(0,0,0,.35);cursor:pointer;'+outline+'">'+r.p+'萬<\/div>';
-      var icon=L.divIcon({className:'',html:html,iconAnchor:[28,12]});
-      var mk=L.marker([pos.lat,pos.lng],{icon:icon}).addTo(m);
-      mk.bindPopup('<b>'+r.n+'<\/b><br>均價 '+r.p+' 萬\/坪');
-      _bldgPins.push(mk);
-    });
-  }
-  window._bldgToggle=function(){
-    _bldgMode=(_bldgMode==='chart'?'map':'chart');
-    var wrap=document.getElementById('leju-bldg-panel');
-    if(!wrap)return;
-    wrap.innerHTML='';
-    if(_bldgMode==='map'){_renderMap(wrap,_curDist,_curPrice);}
-    else{_clearPins();_renderChart(wrap,_curDist,_curPrice);}
-  };
-  window.showLejuBldgPanel=function(distKey,userPrice){
-    _curDist=distKey;_curPrice=userPrice;
-    var wrap=document.getElementById('leju-bldg-panel');
-    if(!wrap)return;
-    wrap.innerHTML='';
-    _clearPins();
-    if(_bldgMode==='map'){_renderMap(wrap,distKey,userPrice);}
-    else{_renderChart(wrap,distKey,userPrice);}
-  };
+  const order=[];
+  REGIONS.forEach(r=>r.projects.forEach(p=>{if(!order.includes(p[0]))order.push(p[0]);}));
+  YOU.forEach(d=>{if(d.proj&&!d.proj.startsWith('AI識別：')&&!order.includes(d.proj))order.push(d.proj);});
+  const L='ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+  order.forEach((p,i)=>{_pnMap[p]='建案'+(i<26?L[i]:L[Math.floor(i/26)-1]+L[i%26]);});
 })();
-function getAdType(){
-  const el=document.querySelector('input[name="adtype"]:checked');
-  return el?el.value:'名單';
+function pn(p){if(!DEMO||!p)return p;return _pnMap[p]||p;}
+function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function toggleDemo(){DEMO=!DEMO;localStorage.setItem('awDemo',DEMO?'1':'0');applyDemo();}
+function applyDemo(){
+  document.body.classList.toggle('demo',DEMO);
+  const b=document.getElementById('demoBtn');if(b){b.textContent=DEMO?'展示模式：開':'展示模式：關';b.classList.toggle('on',DEMO);}
+  buildProjList();ry();renderRegions();
 }
-function getBuyerProfile(unitPrice,distKey,areaType){
-  var bldg=window._BLDG&&window._BLDG[distKey];
-  var distMedian=null;
-  if(bldg&&bldg.length){
-    var ps=bldg.map(function(r){return r.p;}).sort(function(a,b){return a-b;});
-    distMedian=ps[Math.floor(ps.length/2)];
-  }
-  var tier,tierLabel,buyers,catFocus;
-  if(unitPrice>=150){
-    tier='ultra';tierLabel='豪宅頂奢';
-    buyers=['高資產人士','企業主','私人銀行客戶','海外投資客'];
-    catFocus='有錢興趣、頂奢生活、財富管理、私人銀行';
-  }else if(unitPrice>=80){
-    tier='high';tierLabel='高端';
-    buyers=['高階主管','金融業高管','科技業高管','成功創業者'];
-    catFocus='有錢興趣、理財投資、品質生活、換屋需求';
-  }else if(unitPrice>=50){
-    tier='midhigh';tierLabel='中高端換屋';
-    buyers=['換屋族','科技業工程師','雙薪家庭','高階公務員'];
-    catFocus='科技業興趣、換屋房地產、家庭教育、理財規劃';
-  }else if(unitPrice>=30){
-    tier='mid';tierLabel='中端首購';
-    buyers=['首購族','公務員','年輕雙薪夫妻','有房需求家庭'];
-    catFocus='首購需求、公務員族群、家庭生活、房地產直接';
-  }else{
-    tier='entry';tierLabel='平價首購';
-    buyers=['社會新鮮人','租轉買族','剛性需求首購'];
-    catFocus='年輕首購、生活機能、租轉買族';
-  }
-  if(areaType==='tech'&&(tier==='midhigh'||tier==='mid')){
-    buyers=['竹科/桃科工程師','換屋族','雙薪工程師家庭','科技業上班族'];
-    catFocus='科技業興趣（園區工程師）、換屋房地產、家庭生活、理財規劃';
-  }
-  if(areaType==='luxury'&&tier!=='mid'&&tier!=='entry'){
-    catFocus='有錢興趣、頂奢生活、財富管理、豪宅購置';
-  }
-  if(areaType==='resort'){
-    buyers=buyers.concat(['度假置產族','退休規劃者']);
-    catFocus=catFocus+'、旅遊休閒、退休規劃';
-  }
-  var relativeNote='';
-  if(distMedian&&unitPrice>0){
-    var ratio=Math.round((unitPrice/distMedian-1)*100);
-    if(ratio>15)relativeNote=distKey+'區均價約'+distMedian+'萬/坪，高出 '+ratio+'%（地區高端）';
-    else if(ratio<-15)relativeNote=distKey+'區均價約'+distMedian+'萬/坪，低於 '+Math.abs(ratio)+'%（地區平價）';
-    else relativeNote=distKey+'區均價約'+distMedian+'萬/坪，與周邊相近';
-  }
-  return {tier:tier,tierLabel:tierLabel,buyers:buyers,catFocus:catFocus,distMedian:distMedian,relativeNote:relativeNote};
+
+/* ===== 興趣標籤庫：分類方格 ===== */
+function tagBoxes(list,q,total){
+  const g={};list.forEach(d=>{if(!g[d.c])g[d.c]=[];g[d.c].push(d);});
+  const ents=Object.entries(g).sort((a,b)=>b[1].length-a[1].length);
+  const dot={rich:['rich','有錢興趣'],young:['young','年輕興趣'],hidden:['hidden','隱藏興趣'],re:['re','房地產興趣'],tech:['tech','科技業興趣'],civil:['civil','公務員興趣'],travel:['travel','旅遊興趣'],biz:['biz','自營商']};
+  const head='<div class="io-head"><h2>興趣關鍵字</h2><span>'+ents.length+' 類・'+(total||list.length)+' 個標籤</span><span class="io-hint">點標籤即複製</span></div>';
+  return head+'<div class="tagboxes">'+ents.map(([c,items])=>
+    '<section class="catbox'+(items.length>40?' big':'')+'"><div class="catbox-hd"><span>'+esc(c)+'</span><em>'+items.length+'</em></div><div class="chips">'+
+    items.map(d=>{const zh=d.z&&d.z!==d.cp?d.z:'';const sp=dot[d.sp];
+      return '<div class="card chip" data-cp="'+d.cp.replace(/"/g,'&quot;')+'"'+(sp?' title="'+sp[1]+'"':'')+'>'+(sp?'<i class="dot dot-'+sp[0]+'"></i>':'')+'<span class="te">'+hl(d.cp,q)+'</span>'+(zh?'<span class="tz">'+hl(zh,q)+'</span>':'')+'</div>';}).join('')+
+    '</div></section>').join('')+'</div>';
 }
-function showRealPricePanel(distKey,city){
-  var anchor=document.getElementById('real-price-anchor');
-  if(!anchor)return;
-  anchor.innerHTML='';
-  var distName=(distKey||'')+'區';
-  // Always render a link card first
-  var linkCard=document.createElement('div');
-  linkCard.className='lbp-card';linkCard.style.marginTop='10px';
-  linkCard.innerHTML='<div class="lbp-header"><span class="lbp-title">實價登錄<\/span><span class="lbp-subtitle">'+distName+'<\/span><\/div>'+
-    '<div style="font-size:11px;color:var(--sub);padding:6px 0 2px">直接查詢官方資料：<a href="https://plvr.land.moi.gov.tw/" target="_blank" style="color:var(--a);font-weight:600">內政部不動產成交案件查詢<\/a><\/div>'+
-    '<div class="lbp-source">資料來源：內政部實價登錄<\/div>';
-  anchor.appendChild(linkCard);
-  // Attempt live data for New Taipei
-  if(city==='新北市'){
-    var url='https://data.ntpc.gov.tw/api/datasets/acce802d-58cc-4dff-9e7a-9ecc517f78be/json?page=0&size=10&filter='+encodeURIComponent("district eq '"+distName+"'");
-    fetch(url).then(function(r){return r.json();}).then(function(data){
-      if(!data||!data.length)return;
-      var rows=data.filter(function(d){return parseInt(d['單價元\/平方公尺']||0)>0;}).slice(0,5);
-      if(!rows.length)return;
-      var card=document.createElement('div');
-      card.className='lbp-card';card.style.marginTop='6px';
-      var inner='<div class="lbp-header"><span class="lbp-title">近期實價登錄<\/span><span class="lbp-subtitle">'+distName+' 近期成交<\/span><\/div>';
-      rows.forEach(function(d){
-        var sqm=parseInt(d['單價元\/平方公尺'])||0;
-        var ping=Math.round(sqm*3.3058/10000*10)/10;
-        var ym=d['交易年月']||'';
-        var yr=(parseInt(ym.substring(0,3))||0)+1911;
-        var mo=parseInt(ym.substring(3,5))||0;
-        var addr=(d['土地區段位置或建物區段門牌']||'').substring(0,18);
-        inner+='<div style="display:grid;grid-template-columns:60px 1fr 48px;align-items:center;gap:6px;padding:5px 0;border-bottom:1px solid var(--bd);font-size:11px">';
-        inner+='<span style="color:var(--sub)">'+yr+'/'+mo+'<\/span>';
-        inner+='<span style="color:var(--tx);overflow:hidden;text-overflow:ellipsis;white-space:nowrap">'+addr+'<\/span>';
-        inner+='<span style="text-align:right;font-weight:600;color:var(--a-dark)">'+ping+'萬<\/span><\/div>';
-      });
-      inner+='<div class="lbp-source">資料來源：新北市政府開放資料 data.ntpc.gov.tw<\/div>';
-      card.innerHTML=inner;
-      anchor.appendChild(card);
-    }).catch(function(){});
-  }
+function loadMoreRi(){_riLimit+=500;const q=document.getElementById('q');const qv=q?q.value.trim().toLowerCase():'';const more=_riAll.length>_riLimit?'<div class="more-wrap"><button class="more-btn" onclick="loadMoreRi()">顯示更多（還有 '+(_riAll.length-_riLimit)+' 筆）</button></div>':'';document.getElementById('io').innerHTML=tagBoxes(_riAll.slice(0,_riLimit),qv,_riAll.length)+more;}
+
+/* ===== 區域分析 ===== */
+function fmtCost(r){if(r[4]==null)return '';return '<span class="cost">NT$'+r[4].toLocaleString()+'</span>';}
+function fmtRes(r){if(r[2]==null)return '<span class="res res-tag">有效</span>';return '<span class="res"><b>'+r[2]+'</b>'+(r[3]==='訊息'?'則訊息':'筆名單')+'</span>';}
+function renderRegions(){
+  const out=document.getElementById('ro');if(!out)return;
+  const nProj=REGIONS.reduce((s,r)=>s+r.projects.length,0);
+  const nTop=REGIONS.reduce((s,r)=>s+r.top.length,0);
+  const nRes=REGIONS.reduce((s,r)=>s+r.top.reduce((a,t)=>a+(t[2]||0),0),0);
+  let h='';
+  h+='<div class="note"><b>使用說明</b>每個區域整理自該區建案的實測排行：先看客群判斷，再看哪些受眾組真的有量、哪些方向要避開。數字是該組累計名單或訊息筆數'+(DEMO?'；展示版已隱藏成本與建案名稱。':'，成本為單筆名單（CPL）或單則訊息成本。')+'</div>';
+  h+='<div class="kpis"><div><b>'+REGIONS.length+'</b><span>區域</span></div><div><b>'+nProj+'</b><span>建案</span></div><div><b>'+nTop+'</b><span>優等受眾組</span></div><div><b>'+nRes.toLocaleString()+'</b><span>這些組累計名單＋訊息</span></div><div class="kpi-date"><span>整理日期</span><b>'+RG_UPDATED+'</b></div></div>';
+  // 全部區域
+  h+='<h3 class="blk-t">全部區域</h3><div class="ovw">'+REGIONS.map(r=>
+    '<a class="ovw-box" href="#'+r.id+'" onclick="goRg(event,\''+r.id+'\')"><div class="ovw-hd"><span>'+esc(r.name)+'</span><em>'+r.projects.length+' 案</em></div><div class="ovw-pos">'+esc(r.city)+'・'+esc(r.pos)+'</div><div class="ovw-chips">'+r.projects.map(p=>'<span>'+esc(pn(p[0]))+'</span>').join('')+'</div></a>').join('')+'</div>';
+  // 跨區規律
+  h+='<h3 class="blk-t">跨區規律</h3><div class="rules">'+RG_RULES.map((x,i)=>'<div class="rule"><div class="rule-n">'+String(i+1).padStart(2,'0')+'</div><div><div class="rule-t">'+esc(x[0])+'</div><div class="rule-d">'+esc(DEMO?x[1].replace(/景立方層峰|御墅微風|八德盛景|大興家園|原潮APT|富宇時代之丘/g,m=>pn(m)).replace(/，每則成本 NT\$[^，。]*/,''):x[1])+'</div><div class="rule-k">'+esc(x[2])+'</div></div></div>').join('')+'</div>';
+  // 區域卡
+  h+='<h3 class="blk-t">區域客群</h3><div class="rg-grid">'+REGIONS.map(r=>{
+    const rows=r.top.map((t,i)=>'<tr><td class="rk">'+(i+1)+'</td><td><div class="an">'+esc(t[1])+'</div><div class="ap">'+esc(pn(t[0]))+'</div></td><td class="num">'+fmtRes(t)+(DEMO?'':fmtCost(t))+'</td></tr>').join('');
+    return '<article class="rg-card" id="'+r.id+'">'+
+      '<div class="rg-hd"><div class="rg-ttl"><h3>'+esc(r.name)+'<small>（'+esc(r.pos)+'）</small></h3><span class="rg-city">'+esc(r.city)+'</span></div><p>'+esc(r.sum)+'</p></div>'+
+      '<div class="rg-sec"><div class="rg-lbl">客群判斷</div><div class="judge"><div class="jbox"><div class="jk">財力等級</div><div class="jv">'+esc(r.judge.money)+'</div></div><div class="jbox"><div class="jk">主打職稱或身份</div><div class="jv">'+esc(r.judge.who)+'</div></div><div class="jbox"><div class="jk">鎖現居地或外地</div><div class="jv">'+esc(r.judge.where)+'</div></div></div><div class="verdict">'+esc(r.verdict)+'</div></div>'+
+      '<div class="rg-sec"><div class="rg-lbl">區內建案</div><div class="pj">'+r.projects.map(p=>'<div class="pj-row"><span class="pj-chip">'+esc(pn(p[0]))+'</span><span class="pj-d">'+esc(p[1])+'</span></div>').join('')+'</div></div>'+
+      '<div class="rg-sec"><div class="rg-lbl">優等受眾（依實測量體排序）</div><table class="toptbl"><tbody>'+rows+'</tbody></table></div>'+
+      '<div class="rg-sec dna"><div><div class="rg-lbl">有效方向</div><ul class="ok">'+r.good.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></div><div><div class="rg-lbl">避開</div><ul class="ng">'+r.bad.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></div></div>'+
+      '<div class="rg-sec last"><div class="rg-lbl">有效地標</div><div class="lms">'+r.lm.map(x=>'<span>'+esc(x)+'</span>').join('')+'</div></div>'+
+    '</article>';}).join('')+'</div>';
+  out.innerHTML=h;
 }
-function updateCriteria(){
-  const box=document.getElementById('criteria-box');
-  if(!box)return;
-  const priceType=document.querySelector('input[name="ptype"]:checked').value;
-  const s1=parseFloat(document.getElementById('sz1').value)||0;
-  const s2=parseFloat(document.getElementById('sz2').value)||s1;
-  const avgSize=(s1+s2)/2;
-  let totalAvg=0,unitAvg=0;
-  if(priceType==='total'){
-    const p1=parseFloat(document.getElementById('pt1').value)||0;
-    const p2=parseFloat(document.getElementById('pt2').value)||p1;
-    totalAvg=(p1+p2)/2;
-    if(avgSize>0)unitAvg=totalAvg/avgSize;
-  }else{
-    unitAvg=parseFloat(document.getElementById('pu1').value)||0;
-    if(avgSize>0)totalAvg=unitAvg*avgSize;
-  }
-  const adType=getAdType();
-  if(totalAvg===0&&unitAvg===0){box.style.display='none';return;}
-  const priceLine=totalAvg>0?'總價約'+Math.round(totalAvg)+'萬'+(unitAvg>0?' / 單價約'+Math.round(unitAvg)+'萬/坪':''):unitAvg>0?'單價約'+Math.round(unitAvg)+'萬/坪':'';
-  const sizeLine=(avgSize>0&&(totalAvg>0||unitAvg>0))?'坪數約'+Math.round(avgSize)+'坪':'';
-  const at=window.mapAreaType||'general';
-  const atLabel={tech:'科技園區',luxury:'精華豪宅',resort:'度假觀光',general:'一般住宅'}[at];
-  const adDesc={'名單':'名單廣告 — 優先觸及有購屋意願用戶，以留資為轉換目標','訊息':'訊息廣告 — 導流 Messenger 對話，觸及高互動意願用戶','1510':'1510 影音 — 15秒短影片 + 靜態素材，擴大品牌觸及與案件印象'}[adType]||adType;
-  const prof=getBuyerProfile(unitAvg||0,window.mapDistKey||'',at);
-  const lines=['案件定位：'+prof.tierLabel+(unitAvg>0?' ('+Math.round(unitAvg)+'萬/坪)':'')+(atLabel?' ｜ '+atLabel+'地帶':'')];
-  if(priceLine)lines.push('價格條件：'+priceLine);
-  if(sizeLine)lines.push('坪數條件：'+sizeLine);
-  if(prof.relativeNote)lines.push('地區比對：'+prof.relativeNote);
-  lines.push('目標族群：'+prof.buyers.join('、'));
-  lines.push('廣告形式：'+adDesc);
-  lines.push('AI 優先選取：「'+prof.catFocus+'」，依地點×單價雙因子評分排序');
-  box.innerHTML=lines.join('<br>');
-  box.style.display='block';
-  if(window.mapDistKey)showLejuBldgPanel(window.mapDistKey,computeUserUnitPrice());
-}
-function calcPkgPerf(p,adType){
-  const at=window.mapAreaType||'general';
-  // CPL benchmarks calibrated from real Taiwan real estate META ad data
-  let cplLo,cplHi;
-  if(p.isLuxury){cplLo=700;cplHi=1400;}
-  else if(p.isHighEnd){cplLo=400;cplHi=800;}
-  else if(p.isMid){cplLo=250;cplHi=550;}
-  else{cplLo=180;cplHi=380;}
-  if(at==='luxury'){cplLo=Math.round(cplLo*1.15);cplHi=Math.round(cplHi*1.15);}
-  if(at==='tech'){cplLo=Math.round(cplLo*0.92);cplHi=Math.round(cplHi*0.92);}
-  if(adType==='名單'){
-    return '<div class="pkg-perf"><span class="perf-label">預計成效</span><span class="perf-item">預估 CPL：NT$'+cplLo+'～'+cplHi+'</span></div>';
-  }else if(adType==='訊息'){
-    return '<div class="pkg-perf"><span class="perf-label">預計成效</span><span class="perf-item">預估每次對話：NT$'+cplLo+'～'+cplHi+'</span></div>';
-  }else{
-    const cpmLo=p.isLuxury?120:p.isHighEnd?90:p.isMid?70:55;
-    const cpmHi=p.isLuxury?200:p.isHighEnd?160:p.isMid?130:100;
-    return '<div class="pkg-perf"><span class="perf-label">預計成效</span><span class="perf-item">預估 CPM：NT$'+cpmLo+'～'+cpmHi+'</span></div>';
-  }
-}
-function loadMoreRi(){_riLimit+=500;const q=document.getElementById('q');const qv=q?q.value.trim().toLowerCase():'';const show=_riAll.slice(0,_riLimit),g={};show.forEach(d=>{if(!g[d.c])g[d.c]=[];g[d.c].push(d);});const out=document.getElementById('io');const more=_riAll.length>_riLimit?'<div style="text-align:center;padding:20px"><button onclick="loadMoreRi()" style="padding:9px 28px;background:var(--a);color:#fff;border:none;border-radius:8px;font-size:13px;font-weight:600;cursor:pointer">顯示更多（還有 '+(_riAll.length-_riLimit)+' 筆）</button></div>':'';out.innerHTML=Object.entries(g).sort((a,b)=>b[1].length-a[1].length).map(([c,items])=>'<div class="sec"><div class="sh"><div class="st">'+c+'</div><div class="sc">'+items.length+' 個</div><div class="ln"></div></div><div class="grid">'+items.map(d=>{const spBadge=d.sp==='rich'?'<div class="tc tc-rich">有錢興趣</div>':d.sp==='young'?'<div class="tc tc-young">年輕興趣</div>':d.sp==='hidden'?'<div class="tc tc-hidden">隱藏興趣</div>':d.sp==='re'?'<div class="tc tc-re">房地產興趣</div>':d.sp==='tech'?'<div class="tc tc-tech">科技業興趣</div>':d.sp==='civil'?'<div class="tc tc-civil">公務員興趣</div>':'';const savedBadge='';const zhCat=d.c&&d.c!=='其他'?(d.z?d.z+' / '+d.c:d.c):(d.z||'');return '<div class="card" data-cp="'+d.cp.replace(/"/g,'&quot;')+'"><span class="cb">複製</span><div class="te">'+hl(d.cp,qv)+'</div>'+(zhCat?'<div class="tz">'+hl(zhCat,qv)+'</div>':'')+spBadge+'</div>';}).join('')+'</div></div>').join('')+more;}
+function goRg(e,id){e.preventDefault();const el=document.getElementById(id);if(el)window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-16,behavior:'smooth'});}
+
 (function(){var _cpTimer=null;var _lastRtag=null;var _lastTime=0;var io=document.getElementById('io');if(!io)return;io.addEventListener('click',function(e){var card=e.target.closest('.card');if(card){ct(card.getAttribute('data-cp'));return;}var rtag=e.target.closest('.rtag');if(!rtag)return;var v=rtag.getAttribute('data-cp');var now=Date.now();if(rtag===_lastRtag&&now-_lastTime<350){clearTimeout(_cpTimer);_cpTimer=null;_lastRtag=null;_lastTime=0;saveTag(v,rtag);renderSavedPool();}else{clearTimeout(_cpTimer);_lastRtag=rtag;_lastTime=now;_cpTimer=setTimeout(function(){_lastRtag=null;_lastTime=0;ct(v);},350);}});})();
-const _stEl=document.getElementById('statTags');if(_stEl)_stEl.textContent=D.filter(d=>!d.r).length;buildICats();ri();ry();rt();buildProjList();renderExtraTags();</script></body></html>
+const _stEl=document.getElementById('statTags');if(_stEl)_stEl.textContent=D.filter(d=>!d.r).length.toLocaleString();document.getElementById('statPkgs').textContent=YOU.length;document.getElementById('statRegions').textContent=REGIONS.length;buildICats();ri();applyDemo();</script></body></html>
