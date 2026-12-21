@@ -310,6 +310,14 @@ body.demo .demo-note{display:block}
 .rule-d{font-size:13.5px;color:#5f5a52;line-height:1.7}
 .rule-k{display:inline-block;font-size:11px;color:var(--sub);margin-top:8px;background:var(--s2);border-radius:7px;padding:2px 8px}
 .rg-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(560px,1fr));gap:16px;align-items:start}
+.blk-row{display:flex;align-items:center;justify-content:space-between;gap:12px}.blk-row .blk-t{margin-bottom:14px}
+.rg-all{font-family:inherit;font-size:12.5px;color:var(--tx);background:var(--s);border:1px solid var(--bd2);border-radius:10px;padding:7px 14px;cursor:pointer;margin-top:18px}.rg-all:hover{background:var(--s2)}
+.rg-hd{cursor:pointer;user-select:none}.rg-hd:hover{background:var(--s3)}
+.rg-card:not(.open)>.rg-sec{display:none}
+.rg-tg{flex-shrink:0;width:30px;height:30px;border-radius:8px;border:1px solid var(--bd2);background:var(--s);display:flex;align-items:center;justify-content:center;margin-left:8px}
+.rg-tg::before{content:'';width:7px;height:7px;border-right:1.5px solid var(--sub);border-bottom:1.5px solid var(--sub);transform:translateY(-2px) rotate(45deg);transition:transform .2s}
+.rg-card.open .rg-tg::before{transform:translateY(2px) rotate(-135deg)}
+.rg-ttl .rg-city{margin-left:auto}
 .rg-card{background:var(--s);border:1px solid var(--bd);border-radius:16px;scroll-margin-top:16px;box-shadow:var(--shadow-sm);overflow:hidden}
 .rg-hd{padding:22px 24px 18px;background:var(--s2)}
 .rg-ttl{display:flex;justify-content:space-between;align-items:center;gap:10px}
@@ -797,10 +805,10 @@ function renderRegions(){
   // 跨區規律
   h+='<h3 class="blk-t">跨區規律</h3><div class="rules">'+RG_RULES.map((x,i)=>'<div class="rule"><div class="rule-n">'+String(i+1).padStart(2,'0')+'</div><div><div class="rule-t">'+esc(x[0])+'</div><div class="rule-d">'+esc(DEMO?x[1].replace(/景立方層峰|御墅微風|八德盛景|大興家園|原潮APT|富宇時代之丘/g,m=>pn(m)).replace(/，每則成本 NT\$[^，。]*/,''):x[1])+'</div><div class="rule-k">'+esc(x[2])+'</div></div></div>').join('')+'</div>';
   // 區域卡
-  h+='<h3 class="blk-t">區域客群</h3><div class="rg-grid">'+REGIONS.map(r=>{
+  h+='<div class="blk-row"><h3 class="blk-t">區域客群</h3><button class="rg-all" onclick="rgAll()">全部展開</button></div><div class="rg-grid">'+REGIONS.map(r=>{
     const rows=r.top.map((t,i)=>'<tr><td class="rk" data-n="'+(i+1)+'">'+(i+1)+'</td><td><div class="an">'+esc(t[1])+'</div><div class="ap">'+esc(pn(t[0]))+'</div></td><td class="num">'+fmtRes(t)+(DEMO?'':fmtCost(t))+'</td></tr>').join('');
     return '<article class="rg-card" id="'+r.id+'">'+
-      '<div class="rg-hd"><div class="rg-ttl"><h3>'+esc(r.name)+'<small>（'+esc(r.pos)+'）</small></h3><span class="rg-city">'+esc(r.city)+'</span></div><p>'+esc(r.sum)+'</p></div>'+
+      '<div class="rg-hd" onclick="rgToggle(this.parentNode)"><div class="rg-ttl"><h3>'+esc(r.name)+'<small>（'+esc(r.pos)+'）</small></h3><span class="rg-city">'+esc(r.city)+'</span><span class="rg-tg" aria-hidden="true"></span></div><p>'+esc(r.sum)+'</p></div>'+
       '<div class="rg-sec"><div class="rg-lbl">客群判斷</div><div class="judge"><div class="jbox"><div class="jk">財力等級</div><div class="jv">'+esc(r.judge.money)+'</div></div><div class="jbox"><div class="jk">主打職稱或身份</div><div class="jv">'+esc(r.judge.who)+'</div></div><div class="jbox"><div class="jk">鎖現居地或外地</div><div class="jv">'+esc(r.judge.where)+'</div></div></div><div class="verdict">'+esc(r.verdict)+'</div></div>'+
       '<div class="rg-sec"><div class="rg-lbl">區內建案</div><div class="pj">'+r.projects.map(p=>'<div class="pj-row"><span class="pj-chip">'+esc(pn(p[0]))+'</span><span class="pj-d">'+esc(p[1])+'</span></div>').join('')+'</div></div>'+
       '<div class="rg-sec"><div class="rg-lbl">優等受眾（依實測量體排序）</div><table class="toptbl"><tbody>'+rows+'</tbody></table></div>'+
@@ -808,8 +816,27 @@ function renderRegions(){
       '<div class="rg-sec last"><div class="rg-lbl">有效地標</div><div class="lms">'+r.lm.map(x=>'<span>'+esc(x)+'</span>').join('')+'</div></div>'+
     '</article>';}).join('')+'</div>';
   out.innerHTML=h;
+  rgEq();
 }
-function goRg(e,id){e.preventDefault();const el=document.getElementById(id);if(el)window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-16,behavior:'smooth'});}
+// 同一列的卡片：各區塊高度對齊、一起展開收合
+function rgRowOf(card){const t=card.offsetTop;return Array.from(document.querySelectorAll('.rg-card')).filter(c=>c.offsetTop===t);}
+function rgToggle(card){const open=!card.classList.contains('open');rgRowOf(card).forEach(c=>c.classList.toggle('open',open));rgEq();rgAllLbl();}
+function rgAll(){const cs=Array.from(document.querySelectorAll('.rg-card'));const open=!cs.every(c=>c.classList.contains('open'));cs.forEach(c=>c.classList.toggle('open',open));rgEq();rgAllLbl();}
+function rgAllLbl(){const b=document.querySelector('.rg-all');if(!b)return;const cs=Array.from(document.querySelectorAll('.rg-card'));b.textContent=cs.length&&cs.every(c=>c.classList.contains('open'))?'全部收合':'全部展開';}
+function rgEq(){
+  const cs=Array.from(document.querySelectorAll('.rg-card'));
+  cs.forEach(c=>Array.from(c.children).forEach(x=>{x.style.minHeight='';}));
+  const rows={};cs.forEach(c=>{(rows[c.offsetTop]=rows[c.offsetTop]||[]).push(c);});
+  Object.keys(rows).forEach(k=>{const g=rows[k];if(g.length<2)return;
+    const n=g[0].children.length;
+    for(let i=0;i<n;i++){let m=0;g.forEach(c=>{const x=c.children[i];if(x&&x.offsetHeight>m)m=x.offsetHeight;});
+      if(m)g.forEach(c=>{const x=c.children[i];if(x)x.style.minHeight=m+'px';});}
+  });
+}
+window.addEventListener('resize',()=>{clearTimeout(window._rgT);window._rgT=setTimeout(rgEq,120);});
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(rgEq);
+if(typeof sw==='function'){const _sw0=sw;sw=function(t){_sw0.apply(this,arguments);if(t==='r')rgEq();};}
+function goRg(e,id){e.preventDefault();const el=document.getElementById(id);if(el&&!el.classList.contains('open'))rgToggle(el);if(el)window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-16,behavior:'smooth'});}
 
 (function(){var _cpTimer=null;var _lastRtag=null;var _lastTime=0;var io=document.getElementById('io');if(!io)return;io.addEventListener('click',function(e){var card=e.target.closest('.card');if(card){ct(card.getAttribute('data-cp'));return;}var rtag=e.target.closest('.rtag');if(!rtag)return;var v=rtag.getAttribute('data-cp');var now=Date.now();if(rtag===_lastRtag&&now-_lastTime<350){clearTimeout(_cpTimer);_cpTimer=null;_lastRtag=null;_lastTime=0;saveTag(v,rtag);renderSavedPool();}else{clearTimeout(_cpTimer);_lastRtag=rtag;_lastTime=now;_cpTimer=setTimeout(function(){_lastRtag=null;_lastTime=0;ct(v);},350);}});})();
 const _stEl=document.getElementById('statTags');if(_stEl)_stEl.textContent=D.filter(d=>!d.r).length.toLocaleString();document.getElementById('statPkgs').textContent=YOU.length;document.getElementById('statRegions').textContent=REGIONS.length;buildICats();ri();applyDemo();</script></body></html>
