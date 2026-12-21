@@ -7,25 +7,25 @@
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 :root{
-  --accent:#607d96;--accent-dark:#4d6a82;--accent-light:#eaf0f6;--accent-border:#a8bed0;
-  --bg:#f2f3f1;--s:#ffffff;--bd:#e4e5e2;--tx:#2e2c29;--sub:#7d7870;--sub2:#a8a199;
-  --good:#1e6e3f;--goodl:#e6f4ea;--warn:#c05c00;
+  --accent:#6f7c87;--accent-dark:#5d6872;--accent-light:#eef0f2;--accent-border:#b5bcc3;
+  --bg:#f3f2f1;--s:#ffffff;--bd:#e5e3e2;--tx:#2e2b29;--sub:#7c7571;--sub2:#a59f9c;
+  --good:#5f2d34;--goodl:#f2e8e9;--warn:#833d47;
   --radius:12px;--shadow-xs:0 1px 3px rgba(0,0,0,.05);--shadow-sm:0 2px 8px rgba(0,0,0,.07);--shadow-card:0 2px 10px rgba(0,0,0,.06),0 1px 3px rgba(0,0,0,.04);
 }
 body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft JhengHei','Segoe UI',sans-serif;background:var(--bg);color:var(--tx);font-size:14px;line-height:1.6;min-height:100vh}
-.page-header{background:linear-gradient(180deg,#0d1824 0%,#091218 100%);padding:0 40px;height:56px;display:flex;align-items:center;gap:14px;position:sticky;top:0;z-index:100;box-shadow:0 1px 0 rgba(255,255,255,.04),0 4px 20px rgba(0,0,0,.35);border-bottom:1px solid rgba(255,255,255,.05)}
-.ph-logo{width:30px;height:30px;background:linear-gradient(135deg,#7a9ab5,var(--accent-dark));border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:900;color:#fff;flex-shrink:0}
-.ph-title{font-size:14px;font-weight:700;color:#f1f5f9;letter-spacing:-.2px}
-.ph-sub{font-size:11px;color:#475569;margin-left:2px}
+.page-header{background:linear-gradient(180deg,#16191b 0%,#0f1112 100%);padding:0 40px;height:56px;display:flex;align-items:center;gap:14px;position:sticky;top:0;z-index:100;box-shadow:0 1px 0 rgba(255,255,255,.04),0 4px 20px rgba(0,0,0,.35);border-bottom:1px solid rgba(255,255,255,.05)}
+.ph-logo{width:30px;height:30px;background:linear-gradient(135deg,#8d98a2,var(--accent-dark));border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:900;color:#ffffff;flex-shrink:0}
+.ph-title{font-size:14px;font-weight:700;color:#f4f5f6;letter-spacing:-.2px}
+.ph-sub{font-size:11px;color:#4f5961;margin-left:2px}
 .ph-nav{margin-left:auto;display:flex;gap:8px;align-items:center}
-.ph-nav a{font-size:12px;color:#94a3b8;text-decoration:none;padding:5px 13px;border-radius:6px;border:1px solid rgba(96,125,150,.2);background:rgba(96,125,150,.1);font-weight:500}
-.ph-nav a:hover{background:rgba(96,125,150,.2);color:#e2e8f0}
-#btt{position:fixed;right:24px;bottom:28px;width:38px;height:38px;border-radius:50%;background:rgba(10,16,24,.75);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.12);color:rgba(255,255,255,.85);font-size:15px;cursor:pointer;opacity:0;transform:translateY(8px);transition:opacity .2s,transform .2s;pointer-events:none;z-index:150;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 10px rgba(0,0,0,.3);font-family:inherit}
+.ph-nav a{font-size:12px;color:#9da7af;text-decoration:none;padding:5px 13px;border-radius:6px;border:1px solid rgba(111,124,135,.2);background:rgba(111,124,135,.1);font-weight:500}
+.ph-nav a:hover{background:rgba(111,124,135,.2);color:#e7e9eb}
+#btt{position:fixed;right:24px;bottom:28px;width:38px;height:38px;border-radius:50%;background:rgba(15,17,19,.75);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.12);color:rgba(255,255,255,.85);font-size:15px;cursor:pointer;opacity:0;transform:translateY(8px);transition:opacity .2s,transform .2s;pointer-events:none;z-index:150;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 10px rgba(0,0,0,.3);font-family:inherit}
 #btt.show{opacity:1;transform:translateY(0);pointer-events:auto}
-#btt:hover{background:rgba(20,32,48,.9);transform:translateY(-2px)}
+#btt:hover{background:rgba(31,34,37,.9);transform:translateY(-2px)}
 .wrap{max-width:1200px;margin:0 auto;padding:32px 40px 48px}
 .case-header{background:var(--s);border:1px solid var(--bd);border-radius:var(--radius);padding:20px 24px;margin-bottom:10px;display:flex;align-items:center;gap:18px;box-shadow:var(--shadow-card)}
-.case-logo{width:44px;height:44px;background:linear-gradient(135deg,var(--accent),var(--accent-dark));border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900;color:#fff;flex-shrink:0}
+.case-logo{width:44px;height:44px;background:linear-gradient(135deg,var(--accent),var(--accent-dark));border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900;color:#ffffff;flex-shrink:0}
 .case-info h2{font-size:17px;font-weight:700;color:var(--tx);letter-spacing:-.3px}
 .case-info p{font-size:12px;color:var(--sub);margin-top:3px;line-height:1.5}
 .case-stats{margin-left:auto;display:flex;gap:28px;flex-shrink:0}
@@ -45,27 +45,27 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
 .profile-card:hover{box-shadow:var(--shadow-sm);transform:translateY(-2px)}
 .profile-icon{width:34px;height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:17px;margin-bottom:12px}
 .profile-icon.blue{background:var(--accent-light)}
-.profile-icon.teal{background:#e0eff2}
-.profile-icon.amber{background:#fdf0dc}
+.profile-icon.teal{background:#f0e2e4}
+.profile-icon.amber{background:#f2e7e8}
 .profile-name{font-size:15px;font-weight:700;color:var(--tx);margin-bottom:4px}
 .profile-meta{font-size:12px;color:var(--sub);margin-bottom:10px}
-.profile-tags{font-size:12px;color:#4a5568;margin-bottom:10px;line-height:1.6}
+.profile-tags{font-size:12px;color:#505a62;margin-bottom:10px;line-height:1.6}
 .profile-behavior{font-size:12px;color:var(--sub);line-height:1.55;margin-bottom:12px}
 .profile-badge{display:inline-block;font-size:11px;font-weight:700;padding:4px 11px;border-radius:20px;margin-top:2px}
-.badge-blue{background:var(--accent-light);color:#2a4a62;border:1px solid var(--accent-border)}
-.badge-teal{background:#e0eff2;color:#2f6672;border:1px solid #87b5be}
-.badge-amber{background:#fdf0dc;color:#7a5c20;border:1px solid #d4b06a}
+.badge-blue{background:var(--accent-light);color:#3f464d;border:1px solid var(--accent-border)}
+.badge-teal{background:#f0e2e4;color:#485159;border:1px solid #c4818a}
+.badge-amber{background:#f2e7e8;color:#693139;border:1px solid #c27c86}
 /* Tags */
 .tags-row{display:flex;flex-wrap:wrap;gap:8px}
 .core-tag{display:inline-flex;align-items:center;gap:5px;padding:7px 14px;background:var(--s);border:1.5px solid var(--bd);border-radius:20px;font-size:13px;font-weight:600;color:var(--tx);cursor:pointer;transition:all .15s}
-.core-tag:hover{border-color:var(--accent-border);background:var(--accent-light);color:#2a4a62}
+.core-tag:hover{border-color:var(--accent-border);background:var(--accent-light);color:#3f464d}
 .core-tag .arr{font-size:11px;color:var(--accent-border)}
 /* Tips */
 .tips{display:flex;flex-direction:column;gap:10px}
 .tip{background:var(--s);border:1px solid var(--bd);border-radius:var(--radius);padding:16px 18px;display:flex;gap:16px;align-items:flex-start;cursor:pointer;transition:border-color .15s,box-shadow .15s;box-shadow:var(--shadow-xs)}
 .tip:hover{border-color:var(--accent-border);box-shadow:var(--shadow-sm)}
-.tip-num{width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:900;flex-shrink:0;color:#fff}
-.c1{background:var(--accent)}.c2{background:#5a7aaa}.c3{background:#3a8a6a}.c4{background:#8a7a3a}.c5{background:#7a5a4a}
+.tip-num{width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:900;flex-shrink:0;color:#ffffff}
+.c1{background:var(--accent)}.c2{background:#76838e}.c3{background:#853f48}.c4{background:#853f48}.c5{background:#853f48}
 .tip-body{flex:1}
 .tip-title{font-size:13px;font-weight:700;color:var(--tx);margin-bottom:5px;line-height:1.4}
 .tip-desc{font-size:12px;color:var(--sub);line-height:1.65}
@@ -84,22 +84,22 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
 .creative-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:20px}
 .creative-card{background:var(--s);border:1px solid var(--bd);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow-xs);cursor:pointer;transition:box-shadow .15s,transform .15s}
 .creative-card:hover{box-shadow:var(--shadow-sm);transform:translateY(-2px)}
-.creative-card.best{border-color:var(--accent-border);background:#f0f6fa}
+.creative-card.best{border-color:var(--accent-border);background:#f4f5f6}
 .creative-name{font-size:13px;font-weight:700;color:var(--tx);margin-bottom:6px}
 .creative-badge{display:inline-block;font-size:10px;font-weight:700;padding:3px 8px;border-radius:8px;margin-bottom:8px}
-.cb-top{background:var(--accent-light);color:#2a4a62;border:1px solid var(--accent-border)}
-.cb-active{background:#d8ead2;color:#3d6b4f;border:1px solid #96c4a8}
-.cb-new{background:#fdf0dc;color:#7a5c20;border:1px solid #d4b06a}
-.cb-retired{background:#f0f0f0;color:#888;border:1px solid #ccc}
+.cb-top{background:var(--accent-light);color:#3f464d;border:1px solid var(--accent-border)}
+.cb-active{background:#ead2d5;color:#72363e;border:1px solid #cb8f97}
+.cb-new{background:#f2e7e8;color:#693139;border:1px solid #c27c86}
+.cb-retired{background:#f1f0ef;color:#8e8682;border:1px solid #cfcbc9}
 .creative-stats{font-size:12px;color:var(--sub);line-height:1.75}
 .creative-stats b{color:var(--tx)}
 /* Insight box */
 .insight-box{background:var(--s);border:1px solid var(--bd);border-radius:var(--radius);padding:20px 24px;box-shadow:var(--shadow-xs)}
 .insight-title{font-size:14px;font-weight:700;color:var(--tx);margin-bottom:14px}
-.insight-highlight{background:var(--accent-light);border-left:3px solid var(--accent);padding:12px 16px;border-radius:0 8px 8px 0;margin-bottom:16px;font-size:13px;color:#1a3a52;font-weight:600;line-height:1.65}
+.insight-highlight{background:var(--accent-light);border-left:3px solid var(--accent);padding:12px 16px;border-radius:0 8px 8px 0;margin-bottom:16px;font-size:13px;color:#31363b;font-weight:600;line-height:1.65}
 .insight-sub{font-size:13px;font-weight:700;color:var(--tx);margin-bottom:10px;margin-top:14px}
 .insight-list{list-style:none;display:flex;flex-direction:column;gap:7px}
-.insight-list li{font-size:13px;color:#4a5568;padding-left:18px;position:relative;line-height:1.6}
+.insight-list li{font-size:13px;color:#505a62;padding-left:18px;position:relative;line-height:1.6}
 .insight-list li::before{content:'→';position:absolute;left:0;color:var(--accent-border);font-size:12px;top:1px}
 /* New directions */
 .new-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
@@ -110,9 +110,9 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
 /* Ranking */
 .rk-row{background:var(--s);border:1px solid var(--bd);border-left:3px solid var(--bd);border-radius:var(--radius);padding:14px 18px 14px 14px;margin-bottom:6px;display:flex;gap:14px;align-items:center;box-shadow:none;transition:border-left-color .15s,box-shadow .15s,transform .15s;cursor:pointer}
 .rk-row:hover{border-left-color:var(--accent);box-shadow:0 2px 12px rgba(0,0,0,.06);transform:translateX(2px)}
-.rk-row.gold{border-left-color:#e6a820;background:linear-gradient(90deg,#fffef0 0%,#fff 70%)}
-.rk-row.silver{border-left-color:#9aa5b4;background:linear-gradient(90deg,#f5f7fa 0%,#fff 70%)}
-.rk-row.bronze{border-left-color:#c47f3a;background:linear-gradient(90deg,#fdf7f0 0%,#fff 70%)}
+.rk-row.gold{border-left-color:#b05662;background:linear-gradient(90deg,#faf5f6 0%,#ffffff 70%)}
+.rk-row.silver{border-left-color:#aba6a3;background:linear-gradient(90deg,#f7f8f8 0%,#ffffff 70%)}
+.rk-row.bronze{border-left-color:#ad515d;background:linear-gradient(90deg,#f9f4f5 0%,#ffffff 70%)}
 .rk-medal{width:26px;height:26px;display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0}
 .rk-rank{width:32px;height:32px;border-radius:50%;background:var(--accent-light);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;color:var(--accent);flex-shrink:0}
 .rk-body{flex:1;min-width:0}
@@ -120,14 +120,14 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
 .rk-loc{font-size:11px;color:var(--sub2);line-height:1.4;margin-bottom:7px}
 .rk-tags{display:flex;flex-wrap:wrap;gap:4px}
 .rk-tag{font-size:10px;font-weight:600;padding:2px 8px;border-radius:8px;line-height:1.5}
-.t-biz{background:#fff3e0;color:#bf5600;border:1px solid #ffd0a0}
-.t-fin{background:#e8f0fe;color:#1a56b0;border:1px solid #93b4e8}
-.t-prop{background:#e6f4ea;color:#1e6e3f;border:1px solid #8ecba3}
-.t-edu{background:#e0f7f4;color:#00695c;border:1px solid #7cd6cc}
-.t-ind{background:#eceff1;color:#37474f;border:1px solid #b0bec5}
-.t-sim{background:#fce4ec;color:#880e4f;border:1px solid #f48fb1}
-.t-fam{background:#f3e8ff;color:#5b21b6;border:1px solid #c4b5fd}
-.t-lux{background:#fef3c7;color:#92400e;border:1px solid #fcd34d}
+.t-biz{background:#f4ebec;color:#823d46;border:1px solid #e1bec3}
+.t-fin{background:#f2f3f4;color:#5b666f;border:1px solid #b7bec4}
+.t-prop{background:#f2e8e9;color:#5f2d34;border:1px solid #ca8f97}
+.t-edu{background:#f1e6e7;color:#472227;border:1px solid #c88a92}
+.t-ind{background:#edeff0;color:#3c434a;border:1px solid #b4bbc1}
+.t-sim{background:#f4ebed;color:#663037;border:1px solid #d8abb1}
+.t-fam{background:#f7f0f1;color:#92454f;border:1px solid #e7cbcf}
+.t-lux{background:#edd8db;color:#6d333b;border:1px solid #c5848d}
 .rk-stats{display:flex;gap:24px;flex-shrink:0;align-items:center}
 .rk-stat-block{text-align:right}
 .rk-result{font-size:28px;font-weight:900;color:var(--tx);line-height:1;letter-spacing:-1px;font-variant-numeric:tabular-nums}
@@ -135,7 +135,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
 .rk-cpl{font-size:18px;font-weight:800;color:var(--warn);line-height:1;font-variant-numeric:tabular-nums}
 .rk-cpl.good-cpl{color:var(--good)}
 .rk-cpl-l{font-size:10px;color:var(--sub2);font-weight:600;text-transform:uppercase;letter-spacing:.2px;margin-top:2px}
-.rk-spend{font-size:13px;font-weight:700;color:#6d6560;line-height:1;font-variant-numeric:tabular-nums}
+.rk-spend{font-size:13px;font-weight:700;color:#6c6561;line-height:1;font-variant-numeric:tabular-nums}
 .rk-spend-l{font-size:10px;color:var(--sub2);font-weight:600;text-transform:uppercase;letter-spacing:.2px;margin-top:2px}
 .page-footer{text-align:center;font-size:11px;color:var(--sub2);margin-top:12px;padding-bottom:8px}
 /* ── Aud-card (可展開受眾卡) ── */
@@ -144,7 +144,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
 .aud-card{background:var(--s);border:1px solid var(--bd);border-radius:var(--radius);box-shadow:var(--shadow-xs);overflow:hidden}
 .aud-header{display:flex;align-items:center;gap:12px;padding:13px 16px;cursor:pointer;transition:background .15s;user-select:none}
 .aud-header:hover{background:var(--accent-light)}
-.aud-num{width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;flex-shrink:0}
+.aud-num{width:24px;height:24px;border-radius:50%;background:var(--accent);color:#ffffff;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;flex-shrink:0}
 .aud-info{flex:1;min-width:0}
 .aud-name{font-size:12px;font-weight:700;color:var(--tx);line-height:1.3}
 .aud-sub{font-size:10px;color:var(--sub2);margin-top:2px}
@@ -162,31 +162,31 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
 .tag-tbl tr:nth-child(even) td{background:var(--bg)}
 .tag-tbl tbody tr{cursor:pointer;transition:background .1s}
 .tag-tbl tbody tr:hover{background:var(--accent-light)}
-.tag-tbl tbody tr.flash{background:#c8f0d4}
+.tag-tbl tbody tr.flash{background:#e9cfd3}
 .copy-all-row{display:flex;justify-content:flex-end;margin-top:6px}
 .copy-all-btn{display:inline-flex;align-items:center;gap:4px;font-size:10px;font-weight:600;color:var(--accent-dark);background:var(--accent-light);border:1px solid var(--accent-border);border-radius:6px;padding:4px 10px;cursor:pointer;transition:background .15s}
-.copy-all-btn:hover{background:var(--accent-border);color:#fff}
-.copy-all-btn.done{background:#c8f0d4;color:#1a5a34}
-#copy-toast{position:fixed;bottom:72px;left:50%;transform:translateX(-50%) translateY(8px);background:#162016;color:#90d8a8;font-size:11px;font-weight:600;padding:7px 16px;border-radius:18px;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s;z-index:300;white-space:nowrap}
+.copy-all-btn:hover{background:var(--accent-border);color:#ffffff}
+.copy-all-btn.done{background:#e9cfd3;color:#4f252b}
+#copy-toast{position:fixed;bottom:72px;left:50%;transform:translateX(-50%) translateY(8px);background:#251114;color:#cf99a0;font-size:11px;font-weight:600;padding:7px 16px;border-radius:18px;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s;z-index:300;white-space:nowrap}
 #copy-toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 /* ── Tab navigation ── */
 .tab-bar{display:flex;gap:6px;margin-bottom:22px;background:var(--s);border:1px solid var(--bd);border-radius:10px;padding:5px;box-shadow:var(--shadow-xs)}
 .tab-btn{flex:1;padding:8px 14px;border-radius:7px;border:none;background:transparent;font-size:13px;font-weight:600;color:var(--sub);cursor:pointer;transition:all .15s;text-align:center}
-.tab-btn.active{background:#7a5a8a;color:#fff;box-shadow:0 2px 6px rgba(122,90,138,.3)}
-.tab-bar .tab-btn:nth-child(2).active{background:#607d96;color:#fff;box-shadow:0 2px 6px rgba(96,125,150,.3)}
-.tab-bar .tab-btn:nth-child(3).active{background:#4a6a5a;color:#fff;box-shadow:0 2px 6px rgba(74,106,90,.3)}
-.tab-btn:hover:not(.active){background:#f0edf5;color:#5a3a6a}
+.tab-btn.active{background:#9b4954;color:#ffffff;box-shadow:0 2px 6px rgba(155,73,84,.3)}
+.tab-bar .tab-btn:nth-child(2).active{background:#6f7c87;color:#ffffff;box-shadow:0 2px 6px rgba(111,124,135,.3)}
+.tab-bar .tab-btn:nth-child(3).active{background:#7a3a42;color:#ffffff;box-shadow:0 2px 6px rgba(122,58,66,.3)}
+.tab-btn:hover:not(.active){background:#f5edee;color:#70343c}
 .tab-pane{display:none}
 .tab-pane.show{display:block}
 .page-banner{border-radius:var(--radius);padding:18px 24px;margin-bottom:22px;display:flex;align-items:center;gap:20px;box-shadow:var(--shadow-card)}
-.page-banner.main{background:linear-gradient(135deg,#5a3a6a,#7a5a8a);color:#fff}
-.page-banner.alt{background:linear-gradient(135deg,#4d6a82,#607d96);color:#fff}
+.page-banner.main{background:linear-gradient(135deg,#70343c,#9b4954);color:#ffffff}
+.page-banner.alt{background:linear-gradient(135deg,#5d6872,#6f7c87);color:#ffffff}
 .banner-icon{width:40px;height:40px;background:rgba(255,255,255,.1);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900;flex-shrink:0}
 .banner-title{font-size:16px;font-weight:800;letter-spacing:-.2px}
 .banner-sub{font-size:12px;opacity:.8;margin-top:2px}
 .banner-stats{margin-left:auto;display:flex;gap:28px;flex-shrink:0}
 .bs{text-align:right}
-.bs-n{font-size:22px;font-weight:800;color:#fff;line-height:1;letter-spacing:-.5px;font-variant-numeric:tabular-nums}
+.bs-n{font-size:22px;font-weight:800;color:#ffffff;line-height:1;letter-spacing:-.5px;font-variant-numeric:tabular-nums}
 .bs-l{font-size:10px;color:rgba(255,255,255,.7);margin-top:3px;font-weight:600;letter-spacing:.3px;text-transform:uppercase}
 .rk-grid{display:flex;flex-direction:column;gap:7px}
 .rank-op-grid{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;gap:20px;align-items:stretch}
@@ -197,8 +197,8 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
 .rank-op-grid>.section:nth-child(1) .rk-row,.rank-op-grid>.section:nth-child(3) .tip{flex:1;min-height:0}
 @media(max-width:900px){.rank-op-grid{display:block}}
 
-/* 帳號配色統一（主粉專=紫 #7a5a8a／1510=藍 #607d96，比照富宇玥和） */
-.page-banner.main,.page-banner.main-banner{background:linear-gradient(135deg,#5a3a6a,#7a5a8a)!important;color:#fff}.page-banner.alt,.page-banner.alt-banner{background:linear-gradient(135deg,#4d6a82,#607d96)!important;color:#fff}.tab-btn.active{background:#7a5a8a!important;color:#fff!important;box-shadow:0 2px 6px rgba(122,90,138,.3)!important}.tab-bar .tab-btn:nth-child(2).active{background:#607d96!important;box-shadow:0 2px 6px rgba(96,125,150,.3)!important}.tab-btn:hover:not(.active){background:#f0edf5;color:#5a3a6a}
+/* 帳號配色統一（主粉專=紫 #9b4954／1510=藍 #6f7c87，比照富宇玥和） */
+.page-banner.main,.page-banner.main-banner{background:linear-gradient(135deg,#70343c,#9b4954)!important;color:#ffffff}.page-banner.alt,.page-banner.alt-banner{background:linear-gradient(135deg,#5d6872,#6f7c87)!important;color:#ffffff}.tab-btn.active{background:#9b4954!important;color:#ffffff!important;box-shadow:0 2px 6px rgba(155,73,84,.3)!important}.tab-bar .tab-btn:nth-child(2).active{background:#6f7c87!important;box-shadow:0 2px 6px rgba(111,124,135,.3)!important}.tab-btn:hover:not(.active){background:#f5edee;color:#70343c}
 </style>
 <style>
 .profiles.four{grid-template-columns:repeat(4,1fr)}
@@ -207,8 +207,56 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
 .trend-tbl{width:100%;border-collapse:collapse;font-size:12.5px;background:var(--s);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-xs)}
 .trend-tbl th,.trend-tbl td{padding:8px 12px;border-bottom:1px solid var(--bd);text-align:left}
 .trend-tbl th{background:var(--accent-light);color:var(--accent-dark);font-weight:700}
-.trend-tbl td.bad{color:#b03a2e;font-weight:700}.trend-tbl td.ok{color:var(--good);font-weight:700}
+.trend-tbl td.bad{color:#974752;font-weight:700}.trend-tbl td.ok{color:var(--good);font-weight:700}
 </style>
+<style>/* AW-THEME 灰白酒紅 */
+:root{--bg:#f4f3f2;--s:#fcfcfb;--s2:#f0efed;--s3:#e7e5e2;--bd:#e2e0dd;--bd2:#cdc9c5;--tx:#33302f;--sub:#86817e;--sub2:#a19c98;
+--accent:#7b3a44;--accent-dark:#5e2a33;--accent-light:#f4ebec;--accent-border:#dcc3c7;--a:#7b3a44;--al:#f4ebec;--ab:#dcc3c7;
+--good:#7b3a44;--goodl:#f4ebec;--warn:#86817e;--shadow-xs:none;--shadow-sm:0 2px 10px rgba(80,70,50,.05);--shadow-card:none}
+body{font-family:'Noto Sans TC',-apple-system,'PingFang TC','Microsoft JhengHei',sans-serif!important;background:var(--bg)!important;color:var(--tx);-webkit-font-smoothing:antialiased;letter-spacing:.02em}
+.page-header{background:var(--s)!important;border-bottom:1px solid var(--bd)!important;box-shadow:none!important}
+.ph-logo{background:var(--accent)!important;box-shadow:none!important;border-radius:8px!important;font-weight:500!important}
+.ph-title{color:var(--tx)!important;font-weight:500!important;letter-spacing:.06em!important}
+.ph-sub{color:var(--sub2)!important}
+.ph-nav a{color:var(--tx)!important;background:var(--s)!important;border:1px solid var(--bd2)!important;border-radius:10px!important}
+.ph-nav a:hover{background:var(--s2)!important}
+#btt{background:var(--s)!important;color:var(--tx)!important;border:1px solid var(--bd2)!important;border-radius:10px!important;backdrop-filter:none!important}
+#copy-toast{background:var(--accent-dark)!important;color:#fcfcfb!important}
+.case-logo{background:var(--accent)!important;box-shadow:none!important;font-weight:500!important}
+.stat-n,.bs-n,.rk-result,.phase-cpl{font-weight:500!important;letter-spacing:0!important}
+.case-info h2,.banner-title,.profile-name,.rk-name,.tip-title,.insight-title{font-weight:500!important}
+.sec-title{color:var(--tx)!important;font-weight:500!important;font-size:13px!important;letter-spacing:.08em!important;text-transform:none!important}
+.sec-title::before{width:14px!important;height:3px!important;background:var(--accent)!important}
+.tab-btn{font-weight:500!important}
+.tab-btn.active,.tab-bar .tab-btn.active{background:var(--accent)!important;color:#fcfcfb!important;box-shadow:none!important}
+.tab-bar .tab-btn:nth-child(2).active{background:#6b7781!important}
+.tab-bar .tab-btn:nth-child(3).active{background:#5e5956!important}
+.tab-btn:hover:not(.active){background:var(--s2)!important;color:var(--tx)!important}
+.page-banner,.page-banner.main,.page-banner.alt,.page-banner.main-banner{background:var(--s3)!important;color:var(--tx)!important;border:1px solid var(--bd)!important;box-shadow:none!important}
+.page-banner .banner-sub,.page-banner .bs-l{color:var(--sub)!important;opacity:1!important}
+.page-banner .bs-n,.page-banner .banner-title{color:var(--tx)!important}
+.banner-icon{background:var(--accent)!important;color:#fcfcfb!important}
+.page-banner.alt .banner-icon{background:#6b7781!important}
+.rk-row,.rk-row.gold,.rk-row.silver,.rk-row.bronze{background:var(--s)!important;border-left:1px solid var(--bd)!important;box-shadow:none!important}
+.rk-row:hover{border-color:var(--accent-border)!important}
+.rk-medal{width:26px!important;height:26px!important;border-radius:7px!important;background:var(--accent-dark)!important;color:#fcfcfb!important;font-size:12px!important;font-weight:500!important}
+.rk-rank{border-radius:7px!important;background:var(--s2)!important;color:var(--sub)!important;font-weight:500!important}
+.rk-tag,.t-biz,.t-fin,.t-prop,.t-edu,.t-ind,.t-sim,.t-fam,.t-lux{background:var(--s2)!important;color:var(--sub)!important;border:1px solid var(--bd)!important;border-radius:6px!important;font-weight:400!important}
+.rk-tag:first-child{background:var(--accent-light)!important;color:var(--accent-dark)!important;border-color:var(--accent-border)!important}
+.rk-cpl{color:var(--sub)!important;font-weight:500!important}
+.rk-cpl.good-cpl{color:var(--accent)!important}
+.rk-spend{color:var(--sub)!important;font-weight:400!important}
+.tip-num,.c1,.c2,.c3,.c4,.c5{background:var(--accent)!important;border-radius:7px!important;font-weight:500!important}
+.aud-num{background:var(--accent)!important;border-radius:6px!important;font-weight:500!important}
+.profile-icon,.profile-icon.blue,.profile-icon.teal,.profile-icon.amber{background:var(--s2)!important}
+.profile-badge,.badge-blue,.badge-teal,.badge-amber,.creative-badge,.cb-top,.cb-active,.cb-new{background:var(--accent-light)!important;color:var(--accent-dark)!important;border:1px solid var(--accent-border)!important;border-radius:6px!important}
+.cb-retired{background:var(--s2)!important;color:var(--sub2)!important;border:1px solid var(--bd)!important}
+.creative-card.best{background:var(--accent-light)!important;border-color:var(--accent-border)!important}
+.insight-highlight{color:var(--accent-dark)!important}
+.profile-tags,.insight-list li{color:var(--tx)!important}
+.tag-tbl tbody tr.flash,.copy-all-btn.done{background:var(--accent-light)!important;color:var(--accent-dark)!important}
+.emo{filter:grayscale(1);opacity:.75}
+</style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
 
@@ -241,7 +289,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
   <div class="sec-title">四大核心受眾輪廓（主粉專＋1510 · 2024/03–2026/06）</div>
   <div class="profiles four">
     <div class="profile-card">
-      <div class="profile-icon blue">🎓</div>
+      <div class="profile-icon blue"><span class="emo">🎓</span></div>
       <div class="profile-name">北屯雙語教育高收家長</div>
       <div class="profile-meta">年齡 28–60｜正北屯+8km</div>
       <div class="profile-tags">興趣：投資置產 + 雙語教育 + 高收入</div>
@@ -249,7 +297,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
       <span class="profile-badge badge-blue">主粉專 · 147潛客 · CPL$188</span>
     </div>
     <div class="profile-card">
-      <div class="profile-icon teal">🔬</div>
+      <div class="profile-icon teal"><span class="emo">🔬</span></div>
       <div class="profile-name">知識型專業族</div>
       <div class="profile-meta">年齡 30–65｜水湳+北屯</div>
       <div class="profile-tags">興趣：生技醫學 + 電子工程 + 商管 + 大學教授</div>
@@ -257,7 +305,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
       <span class="profile-badge badge-teal">主粉專 · 154潛客 · CPL$262</span>
     </div>
     <div class="profile-card">
-      <div class="profile-icon amber">🏭</div>
+      <div class="profile-icon amber"><span class="emo">🏭</span></div>
       <div class="profile-name">山線/74科技製造置產族</div>
       <div class="profile-meta">年齡 30–65｜后科潭子豐原 / 74沿線</div>
       <div class="profile-tags">興趣：科技業 + 工程師 + 名車 + 露營/電動車 + 自營製造</div>
@@ -265,7 +313,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
       <span class="profile-badge badge-amber">主粉專93＋1510共33潛客 · CPL$281–331</span>
     </div>
     <div class="profile-card">
-      <div class="profile-icon blue">🎧</div>
+      <div class="profile-icon blue"><span class="emo">🎧</span></div>
       <div class="profile-name">北屯潭子年輕成家族</div>
       <div class="profile-meta">年齡 27–55｜北屯潭子</div>
       <div class="profile-tags">興趣：年輕人娛樂生活 + 新婚 + 小型企業主 + 幼兒教育</div>
@@ -348,7 +396,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
   <div class="sec-title">主粉專成果前 5 名（曝光≥5,000）</div>
   <div class="rk-grid">
   <div class="rk-row gold">
-    <div class="rk-medal">🥇</div>
+    <div class="rk-medal">1</div>
     <div class="rk-body">
       <div class="rk-name">28-60 / 正北屯+8K / 投資置產/雙語教育/高收興趣</div>
       <div class="rk-loc">正北屯+8km · 2024/05 最佳版90潛客 CPL$133</div>
@@ -361,7 +409,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
     </div>
   </div>
   <div class="rk-row silver">
-    <div class="rk-medal">🥈</div>
+    <div class="rk-medal">2</div>
     <div class="rk-body">
       <div class="rk-name">30-65 / 水湳北屯 / 生技醫學/電子工程/商管/大學教授</div>
       <div class="rk-loc">水湳+北屯 · 8版累計 · 量體最大</div>
@@ -374,7 +422,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
     </div>
   </div>
   <div class="rk-row bronze">
-    <div class="rk-medal">🥉</div>
+    <div class="rk-medal">3</div>
     <div class="rk-body">
       <div class="rk-name">30-60 / 豐原后科潭子 / 投資置產/科技業/名車</div>
       <div class="rk-loc">后里科學園區+潭子 · 0703改版CPL$193</div>
@@ -489,7 +537,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
   <div class="sec-title alt-bar">1510成果前 5 名（曝光≥5,000，不含再行銷）</div>
   <div class="rk-grid">
   <div class="rk-row gold">
-    <div class="rk-medal">🥇</div>
+    <div class="rk-medal">1</div>
     <div class="rk-body">
       <div class="rk-name">27-55 / 北屯潭子 / 年輕人興趣（0217三調）-1510</div>
       <div class="rk-loc">北屯潭子 · 留言33 訊息14 · 1510量體最大</div>
@@ -502,7 +550,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
     </div>
   </div>
   <div class="rk-row silver">
-    <div class="rk-medal">🥈</div>
+    <div class="rk-medal">2</div>
     <div class="rk-body">
       <div class="rk-name">35-60 / 西屯水湳 / youtuber/進口代理商/投資興趣-1510</div>
       <div class="rk-loc">西屯水湳 · 留言15 · 冷受眾最低CPL</div>
@@ -515,7 +563,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
     </div>
   </div>
   <div class="rk-row bronze">
-    <div class="rk-medal">🥉</div>
+    <div class="rk-medal">3</div>
     <div class="rk-body">
       <div class="rk-name">28-55 / 北屯 / 新婚/小型企業主/親子/幼兒教育/數位行銷-1510</div>
       <div class="rk-loc">北屯 · 小家庭工作室族</div>
@@ -608,7 +656,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
 
 </div>
 
-<div id="toast" style="position:fixed;bottom:28px;left:50%;transform:translateX(-50%) translateY(20px);background:#2e2c29;color:#fff;font-size:12.5px;padding:10px 20px;border-radius:24px;opacity:0;transition:all .25s;pointer-events:none;z-index:999;white-space:nowrap">📋 已複製 → 貼至 Claude 對話</div>
+<div id="toast" style="position:fixed;bottom:28px;left:50%;transform:translateX(-50%) translateY(20px);background:#2e2b29;color:#ffffff;font-size:12.5px;padding:10px 20px;border-radius:24px;opacity:0;transition:all .25s;pointer-events:none;z-index:999;white-space:nowrap"><span class="emo">📋</span> 已複製 → 貼至 Claude 對話</div>
 <script>
 const MAIN_G=[{"n": "28-60/正北屯+8K/雙語教育×投資置產高收（DNA原組重啟）", "sub": "主粉專最強DNA·147潛客·CPL$188·最佳版$133", "logic": "2024年5月最佳版90潛客、CPL$133，是菁英全期最便宜的冷受眾。這群人是北屯在地的雙薪高收家長，孩子在念雙語/私立小學，手上有閒錢會分散置產。現在菁英已完工，對他們來說「不用等三年、小孩轉學區當學期就能搬」是最直接的成交點。原組標籤結構保留，補足理財與教育消費面，用寬受眾重開。", "lm": ["正北屯（北屯區公所）+8km", "松竹車站+3km"], "tags": [["Bilingual education", "雙語教育"], ["International school", "國際學校"], ["Private school", "私立學校"], ["English language", "英語學習"], ["Cambridge English", "劍橋英檢"], ["Kumon", "功文數學"], ["Tutoring", "課後輔導"], ["Study abroad", "出國留學"], ["Investment", "投資"], ["Wealth management", "財富管理"], ["Stock market", "股票市場"], ["Exchange-traded fund", "ETF指數股票型基金"], ["High net worth individual", "高淨值人士"], ["Luxury goods", "精品"], ["Lexus", "凌志汽車"], ["Mercedes-Benz", "賓士"], ["BMW", "BMW寶馬"], ["Frequent flyer", "常旅客"], ["Business class", "商務艙"], ["Japan travel", "日本旅遊"], ["Fine dining", "精緻餐飲"], ["Golf", "高爾夫"], ["Costco", "好市多"], ["New home", "新成屋"], ["Home buying", "購屋"], ["Quality of life", "生活品質"]]}, {"n": "30-60/松竹站+6・正北屯/才藝教育家長（雙語DNA延伸）", "sub": "同雙語教育DNA，改從孩子才藝課表切入", "logic": "雙語高收組的家長除了語言，週末的行程是鋼琴、游泳、程式積木。這群爸媽最在意「接送動線」：松竹雙鐵站步行5分、北屯才藝班密集，三房剛好一間給小孩一間當琴房/書房。用才藝教育消費取代雙語標籤，避免與第1組重疊，測試同一群家長的不同興趣入口。", "lm": ["松竹車站+6km", "正北屯（北屯區公所）+5km"], "tags": [["Piano", "鋼琴"], ["Music lessons", "音樂課程"], ["Violin", "小提琴"], ["Swimming lessons", "游泳課"], ["STEAM education", "STEAM教育"], ["Robotics", "機器人"], ["LEGO Education", "樂高教育"], ["Coding for kids", "兒童程式設計"], ["Ballet", "芭蕾"], ["Art education", "美術教育"], ["Chess", "西洋棋"], ["Abacus", "珠心算"], ["Early childhood education", "幼兒教育"], ["Children's books", "兒童讀物"], ["Educational toys", "益智玩具"], ["Science museum", "科學博物館"], ["Family travel", "家庭旅遊"], ["Parenting", "育兒"], ["Toyota Sienta", "Toyota Sienta休旅車"], ["Volvo", "富豪汽車"], ["Personal finance", "個人理財"], ["Savings", "儲蓄"], ["Insurance", "保險"], ["New home", "新成屋"], ["Home buying", "購屋"], ["Quality of life", "生活品質"]]}, {"n": "30-65/水湳北屯/生技醫學×電子工程×商管教授（DNA原組重啟）", "sub": "量體最大DNA·154潛客·CPL$262", "logic": "水湳教授組在2024年連跑三個月、154潛客，是全期最穩的知識型受眾。中興、中國醫、逢甲、東海的教職研究人員與生技/電子工程師，收入穩、決策理性，會比坪數、看公設比、看實價登錄。菁英實價均價約50萬/坪、低於區域行情，正好打這群「算過才買」的人。原組結構保留重開。", "lm": ["水湳經貿園區+5km", "北屯區公所+5km"], "tags": [["Biotechnology", "生物科技"], ["Medicine", "醫學"], ["Biomedical engineering", "生物醫學工程"], ["Pharmacology", "藥理學"], ["Electronic engineering", "電子工程"], ["Electrical engineering", "電機工程"], ["Business administration", "企業管理"], ["Master of Business Administration", "MBA企管碩士"], ["Professor", "教授"], ["Higher education", "高等教育"], ["Academic research", "學術研究"], ["Science", "科學"], ["Harvard Business Review", "哈佛商業評論"], ["The Economist", "經濟學人"], ["National Geographic", "國家地理"], ["Classical music", "古典音樂"], ["Reading", "閱讀"], ["Museum", "博物館"], ["Hiking", "登山健行"], ["Coffee", "咖啡"], ["Investment", "投資"], ["Personal finance", "個人理財"], ["Insurance", "保險"], ["New home", "新成屋"], ["Home buying", "購屋"], ["Quality of life", "生活品質"]]}, {"n": "30-60/水湳+中興大學/研究員×實驗室科研族（教授DNA延伸）", "sub": "教授DNA往下延伸至研究員、博士後、實驗室主管", "logic": "教授組有效，但教授人數有限。同一個學術生態圈裡更大的一群是研究員、博士後、實驗室主管、研究助理升正職的人，年齡偏輕、正在找第一間或換第二間房。標籤改走科研工具與期刊，區隔第3組的教授/MBA框架。", "lm": ["水湳經貿園區+5km", "國立中興大學+4km"], "tags": [["Research", "研究"], ["Scientist", "科學家"], ["Laboratory", "實驗室"], ["Doctor of Philosophy", "博士"], ["Nature (journal)", "Nature期刊"], ["Science (journal)", "Science期刊"], ["Molecular biology", "分子生物學"], ["Chemistry", "化學"], ["Biochemistry", "生物化學"], ["Data analysis", "數據分析"], ["Statistics", "統計學"], ["Python (programming language)", "Python程式語言"], ["Clinical trial", "臨床試驗"], ["Agricultural science", "農業科學"], ["Environmental science", "環境科學"], ["TED (conference)", "TED演講"], ["Podcast", "Podcast"], ["Board games", "桌遊"], ["Camping", "露營"], ["Cycling", "自行車"], ["Coffee", "咖啡"], ["Personal finance", "個人理財"], ["Savings", "儲蓄"], ["New home", "新成屋"], ["Home buying", "購屋"], ["Quality of life", "生活品質"]]}, {"n": "30-60/豐原后科潭子/科技業×名車×投資置產（DNA原組重啟）", "sub": "0703改版CPL$193·4版合計59潛客", "logic": "后里科學園區、潭子加工區上班的科技業中階主管，住豐原潭子，但小孩大了想往北屯市區靠。74快速道路接國道4號回廠區15分鐘，菁英位置剛好是「市區生活＋通勤廠區」的折衷點。名車標籤確認財力，2024年驗證有效，原組重開。", "lm": ["后里科學園區+6km", "潭子加工區+5km", "豐原車站+5km"], "tags": [["Technology", "科技"], ["Semiconductor", "半導體"], ["Electronics", "電子產業"], ["Engineering", "工程"], ["Manufacturing", "製造業"], ["Automation", "自動化"], ["Industrial engineering", "工業工程"], ["Project management", "專案管理"], ["Investment", "投資"], ["Stock market", "股票市場"], ["Dividend", "股利"], ["Toyota", "豐田汽車"], ["Lexus", "凌志汽車"], ["Mercedes-Benz", "賓士"], ["BMW", "BMW寶馬"], ["Audi", "奧迪"], ["Volvo", "富豪汽車"], ["SUV", "休旅車"], ["Golf", "高爾夫"], ["Fishing", "釣魚"], ["Japan travel", "日本旅遊"], ["Costco", "好市多"], ["Personal finance", "個人理財"], ["New home", "新成屋"], ["Home buying", "購屋"], ["Quality of life", "生活品質"]]}, {"n": "30-60/潭子加工區+后科/精密機械×半導體設備工程師（科技DNA延伸）", "sub": "科技名車DNA深化至中部特有的精密機械產業", "logic": "中部科技業不是只有晶圓，潭子、后里、大雅一整圈是工具機、半導體設備、自動化零組件。這群工程師收入在百萬上下、加班多，重視「回家路程」和「車位好停」。菁英平面車位1:1.23配比，是這群開休旅車的人會注意的細節。", "lm": ["潭子加工區+5km", "后里科學園區+6km"], "tags": [["Machine tool", "工具機"], ["CNC", "CNC數控加工"], ["Precision engineering", "精密工程"], ["Mechanical engineering", "機械工程"], ["Semiconductor equipment", "半導體設備"], ["Industrial automation", "工業自動化"], ["Robotics", "機器人"], ["AutoCAD", "AutoCAD繪圖"], ["SolidWorks", "SolidWorks"], ["Quality control", "品質管理"], ["Lean manufacturing", "精實生產"], ["Supply chain", "供應鏈"], ["Engineer", "工程師"], ["Toyota RAV4", "Toyota RAV4"], ["Honda CR-V", "Honda CR-V"], ["Ford Kuga", "Ford Kuga"], ["Car accessories", "汽車配件"], ["Fishing", "釣魚"], ["Camping", "露營"], ["Badminton", "羽球"], ["Baseball", "棒球"], ["Stock market", "股票市場"], ["Personal finance", "個人理財"], ["New home", "新成屋"], ["Home buying", "購屋"], ["Quality of life", "生活品質"]]}, {"n": "32-60/74沿線/工程師×露營×電動車（DNA原組重啟）", "sub": "2024年4月驗證·34潛客·CPL$283", "logic": "74快速道路沿線（大里、太平、北屯）上班的工程師家庭，週末露營、開電動車或油電車。這組在2024年兩版都穩定落在CPL$266–289。菁英1,300坪庭園＋近大坑登山步道，對戶外派家庭是加分。原組重開。", "lm": ["74快速道路北屯段+5km", "大坑風景區+6km"], "tags": [["Engineer", "工程師"], ["Engineering", "工程"], ["Camping", "露營"], ["Glamping", "豪華露營"], ["Snow Peak", "Snow Peak露營品牌"], ["Coleman", "Coleman露營品牌"], ["Outdoor recreation", "戶外休閒"], ["Hiking", "登山健行"], ["Electric vehicle", "電動車"], ["Tesla, Inc.", "特斯拉"], ["Hybrid vehicle", "油電混合車"], ["Toyota", "豐田汽車"], ["SUV", "休旅車"], ["Gogoro", "Gogoro電動機車"], ["Cycling", "自行車"], ["Fishing", "釣魚"], ["Barbecue", "烤肉"], ["Family travel", "家庭旅遊"], ["Investment", "投資"], ["Stock market", "股票市場"], ["Personal finance", "個人理財"], ["Costco", "好市多"], ["Decathlon", "迪卡儂"], ["New home", "新成屋"], ["Home buying", "購屋"], ["Quality of life", "生活品質"]]}, {"n": "30-55/74沿線+北屯/智慧居家×3C科技家庭（74工程師DNA延伸）", "sub": "同74工程師族群，改從居家科技消費切入", "logic": "同一群74沿線工程師，週末不露營的那一半在家研究掃地機器人、智慧家電、NAS。這群人看房會問網路、插座、電動車充電樁，菁英有充電設備（含預留）是對口賣點。標籤以居家科技為主，區隔第7組的戶外派。", "lm": ["74快速道路北屯段+5km", "松竹車站+4km"], "tags": [["Smart home", "智慧居家"], ["Home automation", "家庭自動化"], ["Robot vacuum", "掃地機器人"], ["Dyson", "Dyson"], ["Panasonic", "國際牌"], ["Xiaomi", "小米"], ["Apple Inc.", "蘋果"], ["iPhone", "iPhone"], ["iPad", "iPad"], ["Google Nest", "Google Nest"], ["Network-attached storage", "NAS網路儲存"], ["Gadgets", "3C小物"], ["Consumer electronics", "消費性電子"], ["Home theater", "家庭劇院"], ["PlayStation", "PlayStation"], ["Nintendo Switch", "任天堂Switch"], ["Electric vehicle", "電動車"], ["EV charging station", "電動車充電站"], ["Tesla, Inc.", "特斯拉"], ["Engineer", "工程師"], ["Technology", "科技"], ["Online shopping", "網路購物"], ["Personal finance", "個人理財"], ["New home", "新成屋"], ["Home buying", "購屋"], ["Quality of life", "生活品質"]]}, {"n": "27-55/十期+東區/591房產×上班族（2026有效DNA）", "sub": "2026年最佳·15潛客·CPL$361", "logic": "2026年整體CPL偏高的情況下，十期/591房產/上班族是少數跑出量的組。這群人已經在591、樂屋上比價，正在看北屯新成屋，買點是「今天簽、年底就能住」。現成屋最適合這種已進入看房期的上班族，延伸補足看房行為標籤與上班族日常消費。", "lm": ["十期（北屯東區交界）+5km", "松竹車站+4km"], "tags": [["591房屋交易網", "591房屋交易網"], ["Rakuya", "樂屋網"], ["Sinyi Realty", "信義房屋"], ["Yungching Realty", "永慶房屋"], ["Interior design", "室內設計"], ["IKEA", "IKEA宜家家居"], ["Home decor", "居家裝飾"], ["Furniture", "家具"], ["Personal finance", "個人理財"], ["Savings", "儲蓄"], ["Credit card", "信用卡"], ["LINE Pay", "LINE Pay"], ["Office worker", "上班族"], ["Commuting", "通勤"], ["Taiwan Railway", "台鐵"], ["Taichung MRT", "台中捷運"], ["Uber Eats", "Uber Eats"], ["Starbucks", "星巴克"], ["Netflix", "Netflix"], ["Japan travel", "日本旅遊"], ["Costco", "好市多"], ["Carrefour", "家樂福"], ["Toyota", "豐田汽車"], ["New home", "新成屋"], ["Home buying", "購屋"], ["Quality of life", "生活品質"]]}, {"n": "35-65/北屯/親子教育×公務教職（2026有效DNA）", "sub": "2026年4月·14潛客·CPL$467", "logic": "北屯公務員、國中小老師、公家單位雙薪家庭，收入穩定、貸款條件好，最怕預售屋交屋延遲風險。菁英已拿使照、實品看得到，對這群「保守型買家」是最安心的選擇。延伸補足教育與穩健理財標籤。", "lm": ["北屯區公所+6km", "松竹車站+4km"], "tags": [["Public sector", "公部門"], ["Government", "政府機關"], ["Civil service", "公務員"], ["Teacher", "教師"], ["Education", "教育"], ["Primary school", "小學"], ["Secondary education", "中等教育"], ["Parenting", "育兒"], ["Children's books", "兒童讀物"], ["Educational toys", "益智玩具"], ["Reading", "閱讀"], ["Public Television Service", "公共電視"], ["Chunghwa Post", "中華郵政"], ["Savings", "儲蓄"], ["Insurance", "保險"], ["Exchange-traded fund", "ETF指數股票型基金"], ["Dividend", "股利"], ["Family travel", "家庭旅遊"], ["Hiking", "登山健行"], ["Cooking", "料理"], ["Costco", "好市多"], ["Toyota", "豐田汽車"], ["Health", "健康"], ["New home", "新成屋"], ["Home buying", "購屋"], ["Quality of life", "生活品質"]]}, {"n": "35-65/東區太平/在地傳產自營商（2026有效DNA）", "sub": "2026年4月·14潛客·CPL$477", "logic": "東區、太平做五金、批發、加工、物流的在地老闆，現金多、看房果斷，不愛等預售。他們買菁英一是自住換新，二是幫家人就近置產（北屯比太平增值性好）。延伸補足中小企業經營與傳產消費標籤。", "lm": ["東區+太平交界+6km", "北屯區公所+6km"], "tags": [["Small business", "小型企業"], ["Entrepreneurship", "創業"], ["Self-employment", "自營業"], ["Wholesale", "批發"], ["Manufacturing", "製造業"], ["Hardware", "五金"], ["Logistics", "物流"], ["Trade", "貿易"], ["Accounting", "會計"], ["Business owner", "企業主"], ["Business networking", "商業社交"], ["Toyota", "豐田汽車"], ["Lexus", "凌志汽車"], ["Mercedes-Benz", "賓士"], ["Pickup truck", "貨卡車"], ["Tea", "茶"], ["Golf", "高爾夫"], ["Fishing", "釣魚"], ["Karaoke", "KTV卡拉OK"], ["Seafood", "海鮮"], ["Stock market", "股票市場"], ["Gold", "黃金"], ["Insurance", "保險"], ["New home", "新成屋"], ["Home buying", "購屋"], ["Quality of life", "生活品質"]]}, {"n": "33-64/頭家厝+北屯/業務×傳產×汽車（2026有效DNA）", "sub": "2026年4月·15潛客·CPL$446", "logic": "頭家厝、潭子到北屯一帶跑業務的傳產與汽車相關從業者（業代、保險、汽車銷售），收入看獎金、交際多，常開車在外。他們買房重「出入方便、好停車、有面子」。延伸補足業務工作與汽車生活標籤。", "lm": ["頭家厝車站+5km", "北屯區公所+5km"], "tags": [["Sales", "銷售"], ["Salesperson", "業務員"], ["Business development", "業務開發"], ["Automobile", "汽車"], ["Car dealership", "汽車經銷商"], ["Toyota", "豐田汽車"], ["Mazda", "馬自達"], ["Honda", "本田"], ["Nissan", "日產"], ["Car wash", "洗車"], ["Car accessories", "汽車配件"], ["Insurance agent", "保險業務"], ["Real estate agent", "房仲"], ["Networking", "人脈社交"], ["Public speaking", "公開演講"], ["Motivational speaker", "激勵演講"], ["Golf", "高爾夫"], ["Karaoke", "KTV卡拉OK"], ["Craft beer", "精釀啤酒"], ["Coffee", "咖啡"], ["Fitness", "健身"], ["Stock market", "股票市場"], ["Personal finance", "個人理財"], ["New home", "新成屋"], ["Home buying", "購屋"], ["Quality of life", "生活品質"]]}, {"n": "28-55/北屯潭子/室內裝修×年輕首購（2026有效DNA）", "sub": "2026年3月·12潛客·CPL$475", "logic": "年輕首購族已經在存Pinterest、IKEA清單，對「新家要怎麼佈置」比「地段增值」更有感。菁英三房37坪、已完工可以馬上進場裝修，對他們最有畫面。延伸補足居家風格與生活品牌標籤。", "lm": ["北屯區公所+6km", "潭子區+5km"], "tags": [["Interior design", "室內設計"], ["Home decor", "居家裝飾"], ["IKEA", "IKEA宜家家居"], ["Muji", "無印良品"], ["Nitori", "NITORI宜得利"], ["Pinterest", "Pinterest"], ["Minimalism", "極簡生活"], ["Scandinavian design", "北歐設計"], ["Furniture", "家具"], ["Lighting design", "燈光設計"], ["Houseplants", "室內植物"], ["Home improvement", "居家修繕"], ["Storage", "收納"], ["Dyson", "Dyson"], ["Coffee", "咖啡"], ["Starbucks", "星巴克"], ["Netflix", "Netflix"], ["Instagram", "Instagram"], ["Online shopping", "網路購物"], ["Shopee", "蝦皮購物"], ["Momo Shopping", "momo購物網"], ["LINE Pay", "LINE Pay"], ["Savings", "儲蓄"], ["New home", "新成屋"], ["Home buying", "購屋"], ["Quality of life", "生活品質"]]}, {"n": "33-60/北屯潭子/換屋家庭×孩子學區（2026有效DNA）", "sub": "2026年3月·5潛客·CPL$471（樣本小，值得放大）", "logic": "家裡第二個孩子出生、兩房住不下的北屯潭子家庭。現在住的是舊公寓或小宅，換屋時間壓力大，不能等預售三年。菁英三房即住＋南興國小/松竹雙鐵，賣點對口。標籤用育兒消費與家庭用車描繪，不用通用基礎標籤。", "lm": ["北屯區公所+6km", "潭子區+5km"], "tags": [["Parenting", "育兒"], ["Early childhood education", "幼兒教育"], ["Kindergarten", "幼兒園"], ["Baby products", "嬰幼兒用品"], ["Diapers", "尿布"], ["Children's clothing", "童裝"], ["Toys\"R\"Us", "玩具反斗城"], ["Educational toys", "益智玩具"], ["Family travel", "家庭旅遊"], ["Theme park", "主題樂園"], ["Toyota Sienta", "Toyota Sienta休旅車"], ["Minivan", "MPV休旅車"], ["Costco", "好市多"], ["Carrefour", "家樂福"], ["PX Mart", "全聯福利中心"], ["Cooking", "料理"], ["Baking", "烘焙"], ["Health", "健康"], ["Insurance", "保險"], ["Savings", "儲蓄"], ["LINE Pay", "LINE Pay"], ["Swimming", "游泳"], ["Picnic", "野餐"], ["New home", "新成屋"], ["Home buying", "購屋"], ["Quality of life", "生活品質"]]}, {"n": "30-60/漢神洲際+6・正北屯/投資置產×名牌精品×名車（正北屯DNA延伸）", "sub": "正北屯名牌精品名車版CPL$318·8潛客", "logic": "正北屯DNA的另一個版本把雙語教育換成名牌精品與名車，CPL$318也有效。這群人生活圈在漢神洲際、北屯崇德一帶，不一定有學齡孩子，買菁英是自住升級或第二戶置產。用精品＋名車＋資產配置描繪財力，區隔第1組的教育路線。", "lm": ["漢神洲際購物廣場+6km", "正北屯（北屯區公所）+5km"], "tags": [["Luxury goods", "精品"], ["Louis Vuitton", "路易威登"], ["Gucci", "Gucci"], ["Prada", "Prada"], ["Rolex", "勞力士"], ["Tiffany & Co.", "Tiffany蒂芙尼"], ["Mercedes-Benz", "賓士"], ["BMW", "BMW寶馬"], ["Porsche", "保時捷"], ["Lexus", "凌志汽車"], ["Volvo", "富豪汽車"], ["Investment", "投資"], ["Wealth management", "財富管理"], ["Stock market", "股票市場"], ["Private banking", "私人銀行"], ["Asset allocation", "資產配置"], ["High net worth individual", "高淨值人士"], ["Department store", "百貨公司"], ["Fine dining", "精緻餐飲"], ["Wine", "葡萄酒"], ["Golf", "高爾夫"], ["Business class", "商務艙"], ["Japan travel", "日本旅遊"], ["New home", "新成屋"], ["Home buying", "購屋"], ["Quality of life", "生活品質"]]}];
 const MAIN_G2=[{"n": "30-60/北屯+8・台中市區/投資顧問×外語×留學（DNA原組重啟）", "sub": "2024/09三調·28潛客·CPL$446·曝光2.8萬", "lm": ["北屯區公所+8km", "台中市區+10km"], "logic": "「台中新竹台北/投資顧問/外語/留學」0925三調版曝光2.8萬、28潛客，是菁英第二梯隊中量體最大的一組，但後來兩次縮小地區（西屯南屯、1024五調）都只剩1潛客。原組有效的關鍵是「投資顧問＋外語＋留學」這種國際化理財人設。這次保留人設，地區改成北屯+8＋台中市區，不再放外縣市，抓台中在地有國際視野的理財族。", "tags": [["Financial adviser", "理財顧問"], ["Investment", "投資"], ["Wealth management", "財富管理"], ["Asset allocation", "資產配置"], ["Foreign exchange market", "外匯"], ["Bonds", "債券"], ["Stock market", "股票市場"], ["English language", "英語學習"], ["Japanese language", "日語學習"], ["Business English", "商用英語"], ["Study abroad", "出國留學"], ["IELTS", "雅思"], ["TOEFL", "托福"], ["International education", "國際教育"], ["Frequent flyer", "常旅客"], ["Business travel", "商務旅行"], ["The Economist", "經濟學人"], ["Bloomberg", "彭博"], ["CNBC", "CNBC財經"], ["Fine dining", "精緻餐飲"], ["Golf", "高爾夫"], ["Lexus", "凌志汽車"], ["Insurance", "保險"], ["New home", "新成屋"], ["Home buying", "購屋"], ["Quality of life", "生活品質"]]}, {"n": "30-60/正北屯+8・松竹站/雙語教育×海外留學規劃家長", "sub": "正北屯雙語DNA × 投資顧問留學DNA 排列組合", "lm": ["正北屯（北屯區公所）+8km", "松竹車站+4km"], "logic": "兩條有效DNA的交集：正北屯雙語教育家長（147潛客、CPL$188）和外語留學族（28潛客）。這群家長已在規劃孩子國高中出國念書，看的是雪梨、溫哥華、日本的學校。前一批「才藝教育家長」是小學才藝路線，這組是更高年級的升學留學路線，財力也更高。", "tags": [["Bilingual education", "雙語教育"], ["International school", "國際學校"], ["Private school", "私立學校"], ["Study abroad", "出國留學"], ["Boarding school", "寄宿學校"], ["Summer camp", "海外夏令營"], ["IELTS", "雅思"], ["TOEFL", "托福"], ["English language", "英語學習"], ["Secondary education", "中等教育"], ["University admission", "大學入學申請"], ["Education fair", "留學展"], ["Australia travel", "澳洲旅遊"], ["Canada", "加拿大"], ["Japan travel", "日本旅遊"], ["Foreign exchange market", "外匯"], ["Wealth management", "財富管理"], ["Investment", "投資"], ["Insurance", "保險"], ["Frequent flyer", "常旅客"], ["Volvo", "富豪汽車"], ["Lexus", "凌志汽車"], ["Parenting", "育兒"], ["New home", "新成屋"], ["Home buying", "購屋"], ["Quality of life", "生活品質"]]}, {"n": "30-55/北屯+中科/追星族（DNA原組重啟）", "sub": "2024/08三調·19潛客·CPL$429·曝光2.3萬", "lm": ["北屯區公所+6km", "中部科學園區+6km"], "logic": "「中科北屯/追星族興趣」曝光2.3萬、19潛客，證明30-55歲的追星族對菁英有反應。這群人不是學生，是有工作、有存款的熟齡粉絲：買演唱會VIP票、跟團出國追星、收藏周邊。2025-2026年的追星組（27-50、28-55）都縮到年輕人＋多地區，量就跑不出來。這次回到原組的年齡和地標重開。", "tags": [["Concerts", "演唱會"], ["K-pop", "韓國流行音樂"], ["Korean pop idol", "韓國偶像"], ["Mayday (band)", "五月天"], ["Jay Chou", "周杰倫"], ["Jolin Tsai", "蔡依林"], ["Fan club", "粉絲俱樂部"], ["Music festival", "音樂節"], ["KKBOX", "KKBOX"], ["Spotify", "Spotify"], ["Korean drama", "韓國電視劇"], ["Korea travel", "韓國旅遊"], ["Japan travel", "日本旅遊"], ["Ticketing", "售票"], ["Collectibles", "收藏品"], ["Instagram", "Instagram"], ["YouTube", "YouTube"], ["Office worker", "上班族"], ["Personal finance", "個人理財"], ["Savings", "儲蓄"], ["Credit card", "信用卡"], ["Technology", "科技"], ["Online shopping", "網路購物"], ["New home", "新成屋"], ["Home buying", "購屋"], ["Quality of life", "生活品質"]]}, {"n": "30-55/北屯+中科/追星族×投資理財上班族", "sub": "追星DNA × 投資置產DNA 排列組合", "lm": ["北屯區公所+6km", "中部科學園區+6km"], "logic": "追星組19潛客、正北屯投資置產組147潛客，兩組交集是「有在投資的熟齡粉絲」。中科北屯一帶不少科技業上班族同時是追星族，演唱會票要搶、股票也要顧。標籤一半追星一半理財，跟上一組區隔。", "tags": [["Concerts", "演唱會"], ["K-pop", "韓國流行音樂"], ["Mayday (band)", "五月天"], ["Music festival", "音樂節"], ["Korean drama", "韓國電視劇"], ["Fan club", "粉絲俱樂部"], ["Spotify", "Spotify"], ["Korea travel", "韓國旅遊"], ["Investment", "投資"], ["Stock market", "股票市場"], ["Exchange-traded fund", "ETF指數股票型基金"], ["Dividend", "股利"], ["Passive income", "被動收入"], ["Wealth management", "財富管理"], ["Personal finance", "個人理財"], ["Online banking", "網路銀行"], ["Technology", "科技"], ["Semiconductor", "半導體"], ["Engineer", "工程師"], ["Office worker", "上班族"], ["Credit card", "信用卡"], ["Japan travel", "日本旅遊"], ["Coffee", "咖啡"], ["New home", "新成屋"], ["Home buying", "購屋"], ["Quality of life", "生活品質"]]}, {"n": "30-65/水湳北屯/生技醫學×環境科學×營建業（DNA原組重啟）", "sub": "2024/05·15潛客·CPL$301·曝光1.3萬", "lm": ["水湳經貿園區+5km", "北屯區公所+5km"], "logic": "教授組的前身「水湳北屯/生技醫學/環境科學/營建業」15潛客、CPL$301。跟前一批的教授組、研究員組不同，這組的關鍵是「環境科學＋營建業」：土木、環工、營造、建築技師。這群人懂建築，看房會看結構與施工品質，菁英已完工、實品看得到，對他們是加分。", "tags": [["Environmental science", "環境科學"], ["Environmental engineering", "環境工程"], ["Civil engineering", "土木工程"], ["Construction", "營建業"], ["Architecture", "建築"], ["Building materials", "建材"], ["Structural engineering", "結構工程"], ["Sustainability", "永續發展"], ["Green building", "綠建築"], ["Biotechnology", "生物科技"], ["Medicine", "醫學"], ["Public health", "公共衛生"], ["Ecology", "生態學"], ["Engineering", "工程學"], ["AutoCAD", "AutoCAD繪圖"], ["Project management", "專案管理"], ["Hiking", "登山健行"], ["Camping", "露營"], ["Investment", "投資"], ["Personal finance", "個人理財"], ["Toyota", "豐田汽車"], ["Insurance", "保險"], ["Costco", "好市多"], ["New home", "新成屋"], ["Home buying", "購屋"], ["Quality of life", "生活品質"]]}, {"n": "35-65/西屯水湳+北屯/閱讀×喜愛自然×品酒（DNA原組重啟）", "sub": "2024/04三調·15潛客·CPL$425·曝光1.3萬", "lm": ["水湳經貿園區+5km", "北屯區公所+6km"], "logic": "「西屯水湳/閱讀/喜愛自然/酒類」15潛客，是菁英少數靠生活品味興趣跑出量的組。35-65歲、愛閱讀、愛自然、會品酒，是有一定年紀和財力的知性族群。菁英1,300坪庭園、近大坑與綠空廊道，對喜愛自然的人有畫面。地區補上北屯本區。", "tags": [["Reading", "閱讀"], ["Books", "書籍"], ["Eslite Bookstore", "誠品書店"], ["Literature", "文學"], ["Nature", "大自然"], ["Hiking", "登山健行"], ["Birdwatching", "賞鳥"], ["Gardening", "園藝"], ["National park", "國家公園"], ["Wine", "葡萄酒"], ["Whisky", "威士忌"], ["Sake", "日本清酒"], ["Craft beer", "精釀啤酒"], ["Wine tasting", "品酒"], ["Classical music", "古典音樂"], ["Jazz", "爵士樂"], ["Photography", "攝影"], ["Tea", "茶"], ["Fine dining", "精緻餐飲"], ["Travel", "旅遊"], ["Investment", "投資"], ["Personal finance", "個人理財"], ["Insurance", "保險"], ["New home", "新成屋"], ["Home buying", "購屋"], ["Quality of life", "生活品質"]]}, {"n": "35-65/北屯+水湳/知識型教授×品酒閱讀", "sub": "教授DNA × 閱讀自然品酒DNA 排列組合", "lm": ["水湳經貿園區+5km", "北屯區公所+5km"], "logic": "教授組154潛客、閱讀品酒組15潛客，兩組都在水湳北屯有效。大學教授與醫師本來就是愛閱讀、會品酒的族群。把職業類興趣（高教、醫學）與生活品味（閱讀、葡萄酒、威士忌）合併，抓知識型裡生活品味較高的一層。", "tags": [["Professor", "教授"], ["Higher education", "高等教育"], ["Academic research", "學術研究"], ["Medicine", "醫學"], ["Biotechnology", "生物科技"], ["Electronic engineering", "電子工程"], ["Business administration", "企業管理"], ["Reading", "閱讀"], ["Books", "書籍"], ["Eslite Bookstore", "誠品書店"], ["Wine", "葡萄酒"], ["Whisky", "威士忌"], ["Wine tasting", "品酒"], ["Classical music", "古典音樂"], ["Museum", "博物館"], ["Nature", "大自然"], ["Hiking", "登山健行"], ["Fine dining", "精緻餐飲"], ["Europe travel", "歐洲旅遊"], ["Investment", "投資"], ["Wealth management", "財富管理"], ["Insurance", "保險"], ["Volvo", "富豪汽車"], ["New home", "新成屋"], ["Home buying", "購屋"], ["Quality of life", "生活品質"]]}, {"n": "30-65/北屯+台中市區/R&B音樂×股票×精品（DNA原組重啟）", "sub": "2024/09二調·10潛客·CPL$342", "lm": ["北屯區公所+6km", "台中市區+10km"], "logic": "「台中市區+沙鹿/R&B/股票/精品」10潛客、CPL$342，曝光7,750屬可信樣本。音樂品味（R&B、靈魂樂、爵士）＋股票＋精品，是都會、有品味的中高收入族群。沙鹿太遠，地區改成北屯＋台中市區，保留原組三種興趣。", "tags": [["Rhythm and blues", "R&B節奏藍調"], ["Soul music", "靈魂樂"], ["Jazz", "爵士樂"], ["Hip hop music", "嘻哈音樂"], ["Bruno Mars", "火星人布魯諾"], ["Spotify", "Spotify"], ["Apple Music", "Apple Music"], ["Concerts", "演唱會"], ["Vinyl record", "黑膠唱片"], ["Stocks", "股票"], ["Stock market", "股票市場"], ["Investment", "投資"], ["Exchange-traded fund", "ETF指數股票型基金"], ["Luxury goods", "精品"], ["Louis Vuitton", "路易威登"], ["Gucci", "Gucci"], ["Watches", "手錶"], ["Fashion", "時尚"], ["Sneakers", "球鞋"], ["Fine dining", "精緻餐飲"], ["Cocktail bar", "調酒吧"], ["Mercedes-Benz", "賓士"], ["BMW", "BMW寶馬"], ["New home", "新成屋"], ["Home buying", "購屋"], ["Quality of life", "生活品質"]]}, {"n": "30-60/正北屯+8/高收×R&B音樂品味×名車", "sub": "正北屯高收DNA × R&B股票精品DNA 排列組合", "lm": ["正北屯（北屯區公所）+8km", "漢神洲際購物廣場+6km"], "logic": "正北屯高收族（147潛客）裡，有一群是重生活品味的「都會雅痞」：聽R&B與爵士、開德系車、會買精品。這組用正北屯＋洲際地標，把R&B組的音樂品味和正北屯組的高收、名車合併，跟上一組（股票精品主軸）區隔。", "tags": [["Jazz", "爵士樂"], ["Rhythm and blues", "R&B節奏藍調"], ["Soul music", "靈魂樂"], ["Concerts", "演唱會"], ["Spotify", "Spotify"], ["Home audio", "家用音響"], ["Bang & Olufsen", "B&O音響"], ["High net worth individual", "高淨值人士"], ["Luxury goods", "精品"], ["Mercedes-Benz", "賓士"], ["BMW", "BMW寶馬"], ["Porsche", "保時捷"], ["Audi", "奧迪"], ["Watches", "手錶"], ["Rolex", "勞力士"], ["Fine dining", "精緻餐飲"], ["Wine", "葡萄酒"], ["Golf", "高爾夫"], ["Business class", "商務艙"], ["Investment", "投資"], ["Wealth management", "財富管理"], ["Interior design", "室內設計"], ["Fashion", "時尚"], ["New home", "新成屋"], ["Home buying", "購屋"], ["Quality of life", "生活品質"]]}, {"n": "30-60/北屯+潭子・中科/進出口貿易商×科技業", "sub": "中科潭子貿易商DNA·CPL$250（曝光3,238，小樣本）＋豐原潭子大雅版6潛客", "lm": ["北屯區公所+6km", "潭子加工區+5km", "中部科學園區+6km"], "logic": "「中科潭子/貿易商/科技業/親子教育」7潛客、CPL$250，雖然曝光只有3,238屬小樣本，但「豐原潭子大雅/貿易商/科技業/成家」也跑出6潛客，兩版方向一致。中部有大量做電子零組件、機械出口的中小型貿易商老闆與業務主管。地區收斂到北屯＋潭子＋中科，建議先小額測，曝光過5,000再判斷。", "tags": [["International trade", "國際貿易"], ["Import", "進口"], ["Export", "出口"], ["Trade", "貿易"], ["Supply chain", "供應鏈"], ["Logistics", "物流"], ["Business owner", "企業主"], ["Small business", "小型企業"], ["Technology", "科技"], ["Electronics", "電子產業"], ["Semiconductor", "半導體"], ["Machine tool", "工具機"], ["Business travel", "商務旅行"], ["Frequent flyer", "常旅客"], ["Business English", "商用英語"], ["Foreign exchange market", "外匯"], ["Investment", "投資"], ["Stock market", "股票市場"], ["Lexus", "凌志汽車"], ["Mercedes-Benz", "賓士"], ["Golf", "高爾夫"], ["Tea", "茶"], ["Parenting", "育兒"], ["New home", "新成屋"], ["Home buying", "購屋"], ["Quality of life", "生活品質"]]}, {"n": "30-65/后科潭子+北屯/貿易商老闆×名車置產", "sub": "后科潭子科技名車DNA × 貿易商DNA 排列組合", "lm": ["后里科學園區+6km", "潭子加工區+5km", "北屯區公所+6km"], "logic": "后科潭子科技名車組（59潛客、CPL$281）和貿易商組在山線地區重疊，都是有車有錢、往北屯市區靠的族群。這組把貿易商老闆的身分和名車、置產理財合併，跟上一組（貿易＋科技業主管）區隔，抓老闆層。", "tags": [["Business owner", "企業主"], ["Entrepreneurship", "創業"], ["International trade", "國際貿易"], ["Import", "進口"], ["Export", "出口"], ["Manufacturing", "製造業"], ["Small business", "小型企業"], ["Lexus", "凌志汽車"], ["Mercedes-Benz", "賓士"], ["BMW", "BMW寶馬"], ["Porsche", "保時捷"], ["Land Rover", "Land Rover"], ["Luxury goods", "精品"], ["Watches", "手錶"], ["Investment", "投資"], ["Wealth management", "財富管理"], ["Stock market", "股票市場"], ["Gold", "黃金"], ["Golf", "高爾夫"], ["Tea", "茶"], ["Business travel", "商務旅行"], ["Japan travel", "日本旅遊"], ["Fine dining", "精緻餐飲"], ["New home", "新成屋"], ["Home buying", "購屋"], ["Quality of life", "生活品質"]]}, {"n": "28-60/北屯+西屯/航空業從業族（機師·空服·地勤）", "sub": "航空族群CPL$282（曝光2,672，小樣本）", "lm": ["北屯區公所+6km", "台中國際機場（清泉崗）+10km"], "logic": "「西屯北屯烏日沙鹿/航空族群」5潛客、CPL$282，曝光2,672屬小樣本但CPL漂亮。機師、空服員、地勤、航空維修人員收入不錯、班表不固定，最在意「出門方便、回家好休息」。菁英近國道1號、74快速道路，往清泉崗機場順，已完工即住也符合他們不想管預售交屋的性格。地區收斂到北屯西屯，小額先測。", "tags": [["Aviation", "航空"], ["Airline", "航空公司"], ["Pilot", "機師"], ["Flight attendant", "空服員"], ["Airport", "機場"], ["Aircraft maintenance", "航空器維修"], ["China Airlines", "中華航空"], ["EVA Air", "長榮航空"], ["STARLUX Airlines", "星宇航空"], ["Boeing", "波音"], ["Airbus", "空中巴士"], ["Frequent flyer", "常旅客"], ["Travel", "旅遊"], ["Japan travel", "日本旅遊"], ["Europe travel", "歐洲旅遊"], ["Hotel", "飯店"], ["Luggage", "行李"], ["Duty-free shop", "免稅商店"], ["Fitness", "健身"], ["Skin care", "保養"], ["Personal finance", "個人理財"], ["Investment", "投資"], ["Insurance", "保險"], ["New home", "新成屋"], ["Home buying", "購屋"], ["Quality of life", "生活品質"]]}, {"n": "30-60/漢神洲際+6・北屯/高收常旅客×航空會員", "sub": "航空族群DNA × 正北屯高收DNA 排列組合", "lm": ["漢神洲際購物廣場+6km", "北屯區公所+6km"], "logic": "上一組是航空從業者，這組是航空的「高端客人」：商務艙、貴賓室、航空哩程會員。正北屯高收DNA本來就有常旅客、商務艙標籤，跟航空DNA合併，抓常出國的企業主管與醫師。", "tags": [["Frequent flyer", "常旅客"], ["Business class", "商務艙"], ["Airport lounge", "機場貴賓室"], ["Airline miles", "航空哩程"], ["Credit card", "信用卡"], ["China Airlines", "中華航空"], ["EVA Air", "長榮航空"], ["STARLUX Airlines", "星宇航空"], ["Business travel", "商務旅行"], ["Five-star hotel", "五星級飯店"], ["Marriott International", "萬豪酒店"], ["Europe travel", "歐洲旅遊"], ["Japan travel", "日本旅遊"], ["High net worth individual", "高淨值人士"], ["Luxury goods", "精品"], ["Watches", "手錶"], ["Wealth management", "財富管理"], ["Investment", "投資"], ["Golf", "高爾夫"], ["Fine dining", "精緻餐飲"], ["Wine", "葡萄酒"], ["Lexus", "凌志汽車"], ["Mercedes-Benz", "賓士"], ["New home", "新成屋"], ["Home buying", "購屋"], ["Quality of life", "生活品質"]]}, {"n": "32-60/北屯+潭子・中科/雙薪家庭×理財旅遊", "sub": "「豐原潭子中科/台積電/雙薪家庭/理財/旅遊」9潛客·曝光8,351", "lm": ["北屯區公所+6km", "潭子加工區+5km", "中部科學園區+6km"], "logic": "「豐原潭子中科/台積電/雙薪家庭/理財/旅遊」2026年2月曝光8,351、9潛客，「中科北屯/雙薪家庭」也有5潛客、CPL$404。雙薪＋理財＋旅遊是成形的家庭人設。這次地區往北屯本區靠，標籤保留雙薪家庭、理財、家庭旅遊，補上育兒與日常消費。", "tags": [["Dual income", "雙薪家庭"], ["Personal finance", "個人理財"], ["Savings", "儲蓄"], ["Exchange-traded fund", "ETF指數股票型基金"], ["Insurance", "保險"], ["Budgeting", "預算管理"], ["Family travel", "家庭旅遊"], ["Japan travel", "日本旅遊"], ["Theme park", "主題樂園"], ["Parenting", "育兒"], ["Early childhood education", "幼兒教育"], ["Kindergarten", "幼兒園"], ["Office worker", "上班族"], ["Engineer", "工程師"], ["Technology", "科技"], ["Costco", "好市多"], ["IKEA", "IKEA宜家家居"], ["Carrefour", "家樂福"], ["LINE Pay", "LINE Pay"], ["Credit card", "信用卡"], ["Toyota Sienta", "Toyota Sienta休旅車"], ["SUV", "休旅車"], ["Cooking", "料理"], ["New home", "新成屋"], ["Home buying", "購屋"], ["Quality of life", "生活品質"]]}, {"n": "27-55/十期+北屯/雙薪看屋族（591×雙薪家庭）", "sub": "十期591DNA（2026最佳CPL$361）× 雙薪家庭DNA 排列組合", "lm": ["十期（北屯東區交界）+5km", "北屯區公所+5km"], "logic": "2026年十期591上班族是最有效的一組（15潛客、CPL$361），雙薪家庭也是近期有量的方向。兩者合併，抓「已經在591看房的雙薪夫妻」。這群人看房目的明確，菁英現成屋、三房37坪對他們是最快落地的選擇。", "tags": [["591房屋交易網", "591房屋交易網"], ["Rakuya", "樂屋網"], ["Sinyi Realty", "信義房屋"], ["Yungching Realty", "永慶房屋"], ["Dual income", "雙薪家庭"], ["Office worker", "上班族"], ["Personal finance", "個人理財"], ["Savings", "儲蓄"], ["Budgeting", "預算管理"], ["Interior design", "室內設計"], ["IKEA", "IKEA宜家家居"], ["Home decor", "居家裝飾"], ["Furniture", "家具"], ["Parenting", "育兒"], ["Early childhood education", "幼兒教育"], ["Family travel", "家庭旅遊"], ["Costco", "好市多"], ["PX Mart", "全聯福利中心"], ["LINE Pay", "LINE Pay"], ["Credit card", "信用卡"], ["Commuting", "通勤"], ["Taiwan Railway", "台鐵"], ["Toyota", "豐田汽車"], ["New home", "新成屋"], ["Home buying", "購屋"], ["Quality of life", "生活品質"]]}, {"n": "35-65/北屯/公教家庭×自然生態親子", "sub": "親子教育公務員DNA × 閱讀喜愛自然DNA 排列組合", "lm": ["北屯區公所+6km", "大坑風景區+6km"], "logic": "「北屯/親子教育公務員」14潛客、CPL$467，和「閱讀/喜愛自然」15潛客，兩組人格接近：穩定、重教育、喜歡帶孩子親近自然。北屯公教家庭週末去大坑步道、科博館、賞鳥。菁英1,300坪庭園、近大坑，畫面對口。", "tags": [["Teacher", "教師"], ["Civil service", "公務員"], ["Public sector", "公部門"], ["Education", "教育"], ["Parenting", "育兒"], ["Children's books", "兒童讀物"], ["Reading", "閱讀"], ["Nature", "大自然"], ["Ecology", "生態學"], ["Birdwatching", "賞鳥"], ["Hiking", "登山健行"], ["Camping", "露營"], ["Science museum", "科學博物館"], ["National park", "國家公園"], ["Gardening", "園藝"], ["Picnic", "野餐"], ["Family travel", "家庭旅遊"], ["Public Television Service", "公共電視"], ["Savings", "儲蓄"], ["Insurance", "保險"], ["Dividend", "股利"], ["Toyota", "豐田汽車"], ["Costco", "好市多"], ["New home", "新成屋"], ["Home buying", "購屋"], ["Quality of life", "生活品質"]]}, {"n": "30-65/西屯北屯+中科/科技業×精品消費（DNA原組重啟）", "sub": "2024/03·7潛客·CPL$396·曝光5,355", "lm": ["北屯區公所+6km", "中部科學園區+6km"], "logic": "「西屯北屯中科/科技+精品興趣」是菁英最早一批有效組（7潛客、CPL$396）。科技業主管＋精品消費是高總價產品的典型買家。前一批的科技組都偏工程師或名車路線，這組回到原始的科技＋精品組合重開。", "tags": [["Technology", "科技"], ["Semiconductor", "半導體"], ["Electronics", "電子產業"], ["Artificial intelligence", "人工智慧"], ["Engineer", "工程師"], ["Management", "管理"], ["Luxury goods", "精品"], ["Louis Vuitton", "路易威登"], ["Hermès", "愛馬仕"], ["Chanel", "香奈兒"], ["Watches", "手錶"], ["Rolex", "勞力士"], ["Apple Inc.", "蘋果"], ["Department store", "百貨公司"], ["Fine dining", "精緻餐飲"], ["Japan travel", "日本旅遊"], ["Business class", "商務艙"], ["Investment", "投資"], ["Stock market", "股票市場"], ["Wealth management", "財富管理"], ["Mercedes-Benz", "賓士"], ["Golf", "高爾夫"], ["Fashion", "時尚"], ["New home", "新成屋"], ["Home buying", "購屋"], ["Quality of life", "生活品質"]]}, {"n": "30-60/74沿線/傳產加工×在地業務（DNA原組重啟）", "sub": "2024/08·7潛客·CPL$391·曝光6,953", "lm": ["74快速道路北屯段+5km", "頭家厝車站+5km"], "logic": "「74沿線/傳產+加工」曝光6,953、7潛客、CPL$391，跟2026年有效的「頭家厝北屯/業務傳產汽車」（15潛客）屬同一族群：74沿線、大里、太平、潭子的加工廠主管與業務。這組回到加工製造主軸，跟頭家厝業務汽車那組區隔。", "tags": [["Manufacturing", "製造業"], ["Machining", "機械加工"], ["Metalworking", "金屬加工"], ["CNC", "CNC數控加工"], ["Factory", "工廠"], ["Industrial engineering", "工業工程"], ["Quality control", "品質管理"], ["Supply chain", "供應鏈"], ["Hardware", "五金"], ["Auto parts", "汽車零件"], ["Sales", "銷售"], ["Business owner", "企業主"], ["Small business", "小型企業"], ["Toyota", "豐田汽車"], ["Pickup truck", "貨卡車"], ["SUV", "休旅車"], ["Fishing", "釣魚"], ["Tea", "茶"], ["Karaoke", "KTV卡拉OK"], ["Stock market", "股票市場"], ["Insurance", "保險"], ["Savings", "儲蓄"], ["Costco", "好市多"], ["New home", "新成屋"], ["Home buying", "購屋"], ["Quality of life", "生活品質"]]}, {"n": "30-60/西屯北屯/企業主×高現金流×投資置產", "sub": "企業主高現金流DNA（7潛客·曝光6,952）× 正北屯投資置產DNA", "lm": ["北屯區公所+6km", "漢神洲際購物廣場+6km"], "logic": "「西屯北屯/企業主/高現金流」2026年3月曝光6,952、7潛客。CPL$565偏高，但量是有的；正北屯投資置產DNA則是最便宜的一組。把兩者合併，用投資置產標籤收斂企業主族群，降低CPL。菁英現成屋可立即出租或自住，對有現金流的老闆是「錢馬上有地方放」。", "tags": [["Business owner", "企業主"], ["Entrepreneurship", "創業"], ["Small business", "小型企業"], ["Cash flow", "現金流"], ["Business management", "企業經營"], ["Accounting", "會計"], ["Investment", "投資"], ["Passive income", "被動收入"], ["Rental income", "租金收入"], ["Wealth management", "財富管理"], ["Asset allocation", "資產配置"], ["Stock market", "股票市場"], ["Gold", "黃金"], ["Private banking", "私人銀行"], ["High net worth individual", "高淨值人士"], ["Luxury goods", "精品"], ["Lexus", "凌志汽車"], ["Mercedes-Benz", "賓士"], ["Golf", "高爾夫"], ["Business networking", "商業社交"], ["Fine dining", "精緻餐飲"], ["Tea", "茶"], ["Japan travel", "日本旅遊"], ["New home", "新成屋"], ["Home buying", "購屋"], ["Quality of life", "生活品質"]]}, {"n": "30-60/北屯+水湳/醫藥生技家長×雙語教育", "sub": "教授生技醫學DNA × 正北屯雙語教育DNA 排列組合", "lm": ["水湳經貿園區+5km", "正北屯（北屯區公所）+6km"], "logic": "教授/生技醫學組（154潛客）與正北屯雙語教育組（147潛客）是菁英最強的兩條DNA，至今沒合併過。醫師、藥師、生技研發主管普遍重視孩子的雙語教育，收入也足以負擔1,888萬。用水湳＋正北屯雙地標，抓醫藥專業家長。", "tags": [["Medicine", "醫學"], ["Physician", "醫師"], ["Pharmacy", "藥學"], ["Biotechnology", "生物科技"], ["Pharmaceutical industry", "製藥業"], ["Medical research", "醫學研究"], ["Higher education", "高等教育"], ["Bilingual education", "雙語教育"], ["International school", "國際學校"], ["Private school", "私立學校"], ["English language", "英語學習"], ["Kumon", "功文數學"], ["Piano", "鋼琴"], ["Swimming lessons", "游泳課"], ["Parenting", "育兒"], ["Family travel", "家庭旅遊"], ["Investment", "投資"], ["Wealth management", "財富管理"], ["Insurance", "保險"], ["Volvo", "富豪汽車"], ["Lexus", "凌志汽車"], ["Golf", "高爾夫"], ["Fine dining", "精緻餐飲"], ["New home", "新成屋"], ["Home buying", "購屋"], ["Quality of life", "生活品質"]]}];

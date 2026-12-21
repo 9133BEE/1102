@@ -7,31 +7,31 @@
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 :root{
-  --accent:#607d96;
-  --accent-dark:#4d6a82;
-  --accent-light:#eaf0f6;
-  --accent-border:#a8bed0;
-  --bg:#f2f3f1;--s:#ffffff;--bd:#e4e5e2;--tx:#2e2c29;--sub:#7d7870;--sub2:#a8a199;
-  --good:#1e6e3f;--goodl:#e6f4ea;--warn:#c05c00;
+  --accent:#6f7c87;
+  --accent-dark:#5d6872;
+  --accent-light:#eef0f2;
+  --accent-border:#b5bcc3;
+  --bg:#f3f2f1;--s:#ffffff;--bd:#e5e3e2;--tx:#2e2b29;--sub:#7c7571;--sub2:#a59f9c;
+  --good:#5f2d34;--goodl:#f2e8e9;--warn:#833d47;
   --radius:12px;
   --shadow-xs:0 1px 3px rgba(0,0,0,.05);
   --shadow-sm:0 2px 8px rgba(0,0,0,.07);
   --shadow-card:0 2px 10px rgba(0,0,0,.06),0 1px 3px rgba(0,0,0,.04);
 }
 body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft JhengHei','Segoe UI',sans-serif;background:var(--bg);color:var(--tx);font-size:14px;line-height:1.6;min-height:100vh}
-.page-header{background:linear-gradient(180deg,#0d1824 0%,#091218 100%);padding:0 40px;height:56px;display:flex;align-items:center;gap:14px;position:sticky;top:0;z-index:100;box-shadow:0 1px 0 rgba(255,255,255,.04),0 4px 20px rgba(0,0,0,.35);border-bottom:1px solid rgba(255,255,255,.06)}
-.ph-logo{width:30px;height:30px;background:linear-gradient(135deg,#7a9ab5,var(--accent-dark));border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:900;color:#fff;flex-shrink:0;box-shadow:0 2px 8px rgba(96,125,150,.45),inset 0 1px 0 rgba(255,255,255,.15)}
-.ph-title{font-size:14px;font-weight:700;color:#ecf4f6;letter-spacing:-.2px}
-.ph-sub{font-size:11px;color:#4a7080;margin-left:2px}
+.page-header{background:linear-gradient(180deg,#16191b 0%,#0f1112 100%);padding:0 40px;height:56px;display:flex;align-items:center;gap:14px;position:sticky;top:0;z-index:100;box-shadow:0 1px 0 rgba(255,255,255,.04),0 4px 20px rgba(0,0,0,.35);border-bottom:1px solid rgba(255,255,255,.06)}
+.ph-logo{width:30px;height:30px;background:linear-gradient(135deg,#8d98a2,var(--accent-dark));border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:900;color:#ffffff;flex-shrink:0;box-shadow:0 2px 8px rgba(111,124,135,.45),inset 0 1px 0 rgba(255,255,255,.15)}
+.ph-title{font-size:14px;font-weight:700;color:#f0f1f2;letter-spacing:-.2px}
+.ph-sub{font-size:11px;color:#5b666f;margin-left:2px}
 .ph-nav{margin-left:auto;display:flex;gap:8px;align-items:center}
-.ph-nav a{font-size:12px;color:#7aaab8;text-decoration:none;padding:5px 13px;border-radius:6px;border:1px solid rgba(96,125,150,.25);background:rgba(96,125,150,.12);transition:all .15s;font-weight:500}
-.ph-nav a:hover{background:rgba(96,125,150,.22);color:#a8d8e4;border-color:rgba(96,125,150,.4)}
-#btt{position:fixed;right:24px;bottom:28px;width:38px;height:38px;border-radius:50%;background:rgba(8,18,22,.75);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.12);color:rgba(255,255,255,.85);font-size:15px;cursor:pointer;opacity:0;transform:translateY(8px);transition:opacity .2s,transform .2s;pointer-events:none;z-index:150;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 10px rgba(0,0,0,.3);font-family:inherit}
+.ph-nav a{font-size:12px;color:#8f9aa3;text-decoration:none;padding:5px 13px;border-radius:6px;border:1px solid rgba(111,124,135,.25);background:rgba(111,124,135,.12);transition:all .15s;font-weight:500}
+.ph-nav a:hover{background:rgba(111,124,135,.22);color:#c0c6cc;border-color:rgba(111,124,135,.4)}
+#btt{position:fixed;right:24px;bottom:28px;width:38px;height:38px;border-radius:50%;background:rgba(13,15,16,.75);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.12);color:rgba(255,255,255,.85);font-size:15px;cursor:pointer;opacity:0;transform:translateY(8px);transition:opacity .2s,transform .2s;pointer-events:none;z-index:150;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 10px rgba(0,0,0,.3);font-family:inherit}
 #btt.show{opacity:1;transform:translateY(0);pointer-events:auto}
-#btt:hover{background:rgba(15,35,42,.9);transform:translateY(-2px)}
+#btt:hover{background:rgba(26,29,31,.9);transform:translateY(-2px)}
 .wrap{max-width:1200px;margin:0 auto;padding:32px 40px 48px}
 .case-header{background:var(--s);border:1px solid var(--bd);border-radius:var(--radius);padding:20px 24px;margin-bottom:10px;display:flex;align-items:center;gap:18px;box-shadow:var(--shadow-card)}
-.case-logo{width:44px;height:44px;background:linear-gradient(135deg,var(--accent),var(--accent-dark));border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900;color:#fff;flex-shrink:0;box-shadow:0 3px 10px rgba(96,125,150,.35),inset 0 1px 0 rgba(255,255,255,.15)}
+.case-logo{width:44px;height:44px;background:linear-gradient(135deg,var(--accent),var(--accent-dark));border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900;color:#ffffff;flex-shrink:0;box-shadow:0 3px 10px rgba(111,124,135,.35),inset 0 1px 0 rgba(255,255,255,.15)}
 .case-info h2{font-size:17px;font-weight:700;color:var(--tx);letter-spacing:-.3px}
 .case-info p{font-size:12px;color:var(--sub);margin-top:3px;line-height:1.5}
 .case-stats{margin-left:auto;display:flex;gap:28px;flex-shrink:0}
@@ -39,7 +39,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
 .stat-n{font-size:24px;font-weight:800;color:var(--accent);line-height:1;letter-spacing:-.5px;font-variant-numeric:tabular-nums}
 .stat-l{font-size:10px;color:var(--sub2);margin-top:3px;font-weight:600;letter-spacing:.3px;text-transform:uppercase}
 .back-link{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--accent);text-decoration:none;margin-bottom:16px;padding:5px 12px;background:var(--accent-light);border-radius:20px;border:1px solid var(--accent-border);transition:all .15s}
-.back-link:hover{background:#c8e8ee;color:var(--accent-dark)}
+.back-link:hover{background:#e8ced1;color:var(--accent-dark)}
 .sec-title{font-size:12px;font-weight:700;color:var(--sub);margin-bottom:14px;display:flex;align-items:center;gap:10px;letter-spacing:.4px;text-transform:uppercase}
 .sec-title::before{content:'';display:inline-block;width:3px;height:14px;background:var(--accent);border-radius:2px;flex-shrink:0}
 .sec-title::after{content:'';flex:1;height:1px;background:var(--bd)}
@@ -49,34 +49,34 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
 .profile-card:hover{box-shadow:var(--shadow-sm);transform:translateY(-2px)}
 .profile-icon{width:34px;height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:17px;margin-bottom:12px}
 .profile-icon.teal{background:var(--accent-light)}
-.profile-icon.green{background:#d8ead2}
-.profile-icon.amber{background:#fdf0dc}
+.profile-icon.green{background:#ead2d5}
+.profile-icon.amber{background:#f2e7e8}
 .profile-name{font-size:15px;font-weight:700;color:var(--tx);margin-bottom:4px}
 .profile-meta{font-size:12px;color:var(--sub);margin-bottom:10px}
-.profile-tags{font-size:12px;color:#4a5568;margin-bottom:10px;line-height:1.6}
+.profile-tags{font-size:12px;color:#505a62;margin-bottom:10px;line-height:1.6}
 .profile-behavior{font-size:12px;color:var(--sub);line-height:1.55;margin-bottom:12px}
 .profile-badge{display:inline-block;font-size:11px;font-weight:700;padding:4px 11px;border-radius:20px;margin-top:2px}
-.badge-teal{background:var(--accent-light);color:#2f5a6a;border:1px solid var(--accent-border)}
-.badge-green{background:#d8ead2;color:#3d6b4f;border:1px solid #96c4a8}
-.badge-amber{background:#fdf0dc;color:#7a5c20;border:1px solid #d4b06a}
+.badge-teal{background:var(--accent-light);color:#454d54;border:1px solid var(--accent-border)}
+.badge-green{background:#ead2d5;color:#72363e;border:1px solid #cb8f97}
+.badge-amber{background:#f2e7e8;color:#693139;border:1px solid #c27c86}
 .tags-row{display:flex;flex-wrap:wrap;gap:8px}
 .core-tag{display:inline-flex;align-items:center;gap:5px;padding:7px 14px;background:var(--s);border:1.5px solid var(--bd);border-radius:20px;font-size:13px;font-weight:600;color:var(--tx);cursor:pointer;transition:all .15s}
-.core-tag:hover{border-color:var(--accent-border);background:var(--accent-light);color:#2f5a6a}
+.core-tag:hover{border-color:var(--accent-border);background:var(--accent-light);color:#454d54}
 .core-tag .arr{font-size:11px;color:var(--accent-border)}
 .tips{display:flex;flex-direction:column;gap:10px}
 .tip{background:var(--s);border:1px solid var(--bd);border-radius:var(--radius);padding:16px 18px;display:flex;gap:16px;align-items:flex-start;cursor:pointer;transition:border-color .15s,box-shadow .15s;box-shadow:var(--shadow-xs)}
-.tip:hover{border-color:var(--accent-border);box-shadow:0 3px 12px rgba(96,125,150,.12)}
+.tip:hover{border-color:var(--accent-border);box-shadow:0 3px 12px rgba(111,124,135,.12)}
 .tip-num{width:26px;height:26px;border-radius:7px;font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
-.tip-num.c1{background:var(--accent-light);color:#2f5a6a}
-.tip-num.c2{background:#d8ead2;color:#3d6b4f}
-.tip-num.c3{background:#fdf0dc;color:#7a5c20}
-.tip-num.c4{background:var(--accent-light);color:#4d6a82}
-.tip-num.c5{background:#faeaea;color:#8a3f3f}
+.tip-num.c1{background:var(--accent-light);color:#454d54}
+.tip-num.c2{background:#ead2d5;color:#72363e}
+.tip-num.c3{background:#f2e7e8;color:#693139}
+.tip-num.c4{background:var(--accent-light);color:#5d6872}
+.tip-num.c5{background:#f6eeef;color:#89404a}
 .tip-title{font-size:14px;font-weight:700;color:var(--tx);margin-bottom:5px;line-height:1.3}
 .tip-desc{font-size:13px;color:var(--sub);line-height:1.6}
 .new-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
 .new-card{background:var(--s);border:1px solid var(--bd);border-radius:var(--radius);padding:16px 18px;cursor:pointer;transition:all .15s;box-shadow:var(--shadow-xs)}
-.new-card:hover{border-color:var(--accent-border);box-shadow:0 3px 12px rgba(96,125,150,.12);transform:translateY(-1px)}
+.new-card:hover{border-color:var(--accent-border);box-shadow:0 3px 12px rgba(111,124,135,.12);transform:translateY(-1px)}
 .new-card-title{font-size:14px;font-weight:700;color:var(--tx);margin-bottom:6px;line-height:1.35}
 .new-card-desc{font-size:12px;color:var(--sub);line-height:1.55}
 .creative-section{margin-bottom:32px}
@@ -92,19 +92,19 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
 .phase-cpl-l{font-size:10px;color:var(--sub2);margin-top:3px;font-weight:600}
 .insight-box{background:var(--s);border:1px solid var(--bd);border-radius:var(--radius);padding:20px 24px;box-shadow:var(--shadow-xs)}
 .insight-title{font-size:14px;font-weight:700;color:var(--tx);margin-bottom:14px}
-.insight-highlight{background:var(--accent-light);border-left:3px solid var(--accent);padding:12px 16px;border-radius:0 8px 8px 0;margin-bottom:16px;font-size:13px;color:#1e4f5c;font-weight:600;line-height:1.65}
+.insight-highlight{background:var(--accent-light);border-left:3px solid var(--accent);padding:12px 16px;border-radius:0 8px 8px 0;margin-bottom:16px;font-size:13px;color:#373d43;font-weight:600;line-height:1.65}
 .insight-sub{font-size:13px;font-weight:700;color:var(--tx);margin-bottom:10px;margin-top:14px}
 .insight-list{list-style:none;display:flex;flex-direction:column;gap:7px}
-.insight-list li{font-size:13px;color:#4a5568;padding-left:18px;position:relative;line-height:1.6}
+.insight-list li{font-size:13px;color:#505a62;padding-left:18px;position:relative;line-height:1.6}
 .insight-list li::before{content:'→';position:absolute;left:0;color:var(--accent-border);font-size:12px;top:1px}
 .principle-list{list-style:none;display:flex;flex-direction:column;gap:8px;margin-top:6px;counter-reset:item}
-.principle-list li{font-size:13px;color:#4a5568;padding-left:20px;position:relative;line-height:1.55}
+.principle-list li{font-size:13px;color:#505a62;padding-left:20px;position:relative;line-height:1.55}
 .principle-list li::before{content:counter(item);counter-increment:item;position:absolute;left:0;width:16px;height:16px;background:var(--accent-light);border-radius:4px;color:var(--accent);font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center;top:1px}
 .rk-row{background:var(--s);border:1px solid var(--bd);border-radius:var(--radius);padding:14px 18px;margin-bottom:8px;display:flex;gap:14px;align-items:center;box-shadow:var(--shadow-xs);transition:box-shadow .15s}
 .rk-row:hover{border-left-color:var(--accent);box-shadow:0 2px 12px rgba(0,0,0,.06);transform:translateX(2px)}
-.rk-row.gold{border-left-color:#e6a820;background:linear-gradient(90deg,#fffef0 0%,#fff 70%)}
-.rk-row.silver{border-left-color:#9aa5b4;background:linear-gradient(90deg,#f5f7fa 0%,#fff 70%)}
-.rk-row.bronze{border-left-color:#c47f3a;background:linear-gradient(90deg,#fdf7f0 0%,#fff 70%)}
+.rk-row.gold{border-left-color:#b05662;background:linear-gradient(90deg,#faf5f6 0%,#ffffff 70%)}
+.rk-row.silver{border-left-color:#aba6a3;background:linear-gradient(90deg,#f7f8f8 0%,#ffffff 70%)}
+.rk-row.bronze{border-left-color:#ad515d;background:linear-gradient(90deg,#f9f4f5 0%,#ffffff 70%)}
 .rk-medal{width:26px;height:26px;display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0}
 .rk-rank{width:26px;height:26px;border-radius:6px;background:var(--bg);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:900;color:var(--sub);border:1px solid var(--bd);flex-shrink:0}
 .rk-body{flex:1;min-width:0}
@@ -112,21 +112,21 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
 .rk-loc{font-size:11px;color:var(--sub2);line-height:1.4;margin-bottom:7px}
 .rk-tags{display:flex;flex-wrap:wrap;gap:4px}
 .rk-tag{font-size:10px;font-weight:600;padding:2px 8px;border-radius:8px;line-height:1.5}
-.t-biz{background:#fff3e0;color:#bf5600;border:1px solid #ffd0a0}
-.t-fin{background:#e8f0fe;color:#1a56b0;border:1px solid #93b4e8}
-.t-prop{background:#e6f4ea;color:#1e6e3f;border:1px solid #8ecba3}
-.t-lux{background:#f0e8f8;color:#6620a0;border:1px solid #c8a0e0}
-.t-beh{background:#fffde7;color:#c57a00;border:1px solid #ffe082}
-.t-edu{background:#e0f7f4;color:#00695c;border:1px solid #7cd6cc}
-.t-ind{background:#eceff1;color:#37474f;border:1px solid #b0bec5}
-.t-sim{background:#fce4ec;color:#880e4f;border:1px solid #f48fb1}
+.t-biz{background:#f4ebec;color:#823d46;border:1px solid #e1bec3}
+.t-fin{background:#f2f3f4;color:#5b666f;border:1px solid #b7bec4}
+.t-prop{background:#f2e8e9;color:#5f2d34;border:1px solid #ca8f97}
+.t-lux{background:#f4ebed;color:#833d47;border:1px solid #d7a9af}
+.t-beh{background:#f7eff0;color:#863f48;border:1px solid #d7aab0}
+.t-edu{background:#f1e6e7;color:#472227;border:1px solid #c88a92}
+.t-ind{background:#edeff0;color:#3c434a;border:1px solid #b4bbc1}
+.t-sim{background:#f4ebed;color:#663037;border:1px solid #d8abb1}
 .rk-stats{display:flex;gap:24px;flex-shrink:0;align-items:center}
 .rk-stat-block{text-align:right}
 .rk-result{font-size:28px;font-weight:900;color:var(--tx);line-height:1;letter-spacing:-1px;font-variant-numeric:tabular-nums}
 .rk-result-l{font-size:10px;color:var(--sub2);font-weight:600;text-transform:uppercase;letter-spacing:.2px;margin-top:2px}
 .rk-cpl{font-size:18px;font-weight:800;color:var(--warn);line-height:1;font-variant-numeric:tabular-nums}
 .rk-cpl-l{font-size:10px;color:var(--sub2);font-weight:600;text-transform:uppercase;letter-spacing:.2px;margin-top:2px}
-.rk-spend{font-size:13px;font-weight:700;color:#6d6560;line-height:1;font-variant-numeric:tabular-nums}
+.rk-spend{font-size:13px;font-weight:700;color:#6c6561;line-height:1;font-variant-numeric:tabular-nums}
 .rk-spend-l{font-size:10px;color:var(--sub2);font-weight:600;text-transform:uppercase;letter-spacing:.2px;margin-top:2px}
 .rk-grid{display:flex;flex-direction:column;gap:7px}
 .rank-op-grid{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;gap:20px;align-items:stretch}
@@ -137,20 +137,20 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
 .rank-op-grid>.section:nth-child(1) .rk-row,.rank-op-grid>.section:nth-child(3) .tip{flex:1;min-height:0}
 @media(max-width:900px){.rank-op-grid{display:block}}
 .pack-group{background:var(--s);border:1px solid var(--bd);border-radius:var(--radius);margin-bottom:14px;overflow:hidden;box-shadow:var(--shadow-xs)}
-.pack-hdr{display:flex;align-items:center;gap:10px;padding:11px 16px;background:#f2f8fa;border-bottom:1px solid var(--bd)}
-.pack-num{width:22px;height:22px;border-radius:6px;background:var(--accent);color:#fff;font-size:10px;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.pack-hdr{display:flex;align-items:center;gap:10px;padding:11px 16px;background:#f5f6f7;border-bottom:1px solid var(--bd)}
+.pack-num{width:22px;height:22px;border-radius:6px;background:var(--accent);color:#ffffff;font-size:10px;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0}
 .pack-ttl{font-size:13px;font-weight:700;color:var(--tx)}
 .pack-meta{padding:9px 16px 0;font-size:11.5px;color:var(--sub);line-height:1.55}
 .pack-meta b{color:var(--accent);font-weight:700}
 .pack-loc{padding:4px 16px 8px;font-size:11px;color:var(--sub2)}
 .pack-tbl{width:100%;border-collapse:collapse}
-.pack-tbl th{font-size:10px;font-weight:700;color:var(--sub2);text-transform:uppercase;padding:5px 10px;background:#f2f8fa;border-top:1px solid var(--bd);border-bottom:1px solid var(--bd);text-align:left}
-.pack-tbl td{font-size:11.5px;padding:4px 10px;border-bottom:1px solid #f0edea}
+.pack-tbl th{font-size:10px;font-weight:700;color:var(--sub2);text-transform:uppercase;padding:5px 10px;background:#f5f6f7;border-top:1px solid var(--bd);border-bottom:1px solid var(--bd);text-align:left}
+.pack-tbl td{font-size:11.5px;padding:4px 10px;border-bottom:1px solid #f2e8e9}
 .pack-tbl tr:last-child td{border-bottom:none}
-.pack-tbl td:first-child{color:#c0bdb8;width:26px;text-align:center;font-size:10px}
+.pack-tbl td:first-child{color:#bfbbb9;width:26px;text-align:center;font-size:10px}
 .pack-tbl td:nth-child(2){color:var(--accent);font-style:italic}
 .pack-tbl td:nth-child(3){color:var(--tx)}
-.pack-tbl tr:nth-child(even) td{background:#f8fcfd}
+.pack-tbl tr:nth-child(even) td{background:#fafbfb}
 .pack-tbl tr.data-row{cursor:pointer;transition:background .12s}
 .pack-tbl tr.data-row:hover td{background:var(--accent-light) !important;color:var(--accent-dark)}
 .sub-label{font-size:12px;font-weight:700;color:var(--accent);letter-spacing:.4px;margin-bottom:12px;margin-top:4px;display:flex;align-items:center;gap:8px;text-transform:uppercase}
@@ -161,8 +161,8 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
 @media(max-width:760px){.aud-grid-2{grid-template-columns:1fr}}
 .aud-card{background:var(--s);border:1px solid var(--bd);border-radius:var(--radius);box-shadow:var(--shadow-xs);overflow:hidden}
 .aud-header{display:flex;align-items:center;gap:12px;padding:14px 16px;cursor:pointer;user-select:none;transition:background .15s}
-.aud-header:hover{background:#f5f0fa}
-.aud-num{width:28px;height:28px;border-radius:50%;background:#607d96;color:#fff;font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.aud-header:hover{background:#f8f2f3}
+.aud-num{width:28px;height:28px;border-radius:50%;background:#6f7c87;color:#ffffff;font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0}
 .aud-info{flex:1;min-width:0}
 .aud-name{font-size:13px;font-weight:700;color:var(--tx);line-height:1.35}
 .aud-sub{font-size:11px;color:var(--sub);margin-top:2px;line-height:1.4}
@@ -171,46 +171,94 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
 .aud-body{display:none;padding:0 16px 16px;border-top:1px solid var(--bd)}
 .aud-card.open .aud-body{display:block}
 .aud-sl{font-size:10px;font-weight:700;color:var(--sub2);letter-spacing:.5px;text-transform:uppercase;margin:12px 0 6px}
-.aud-logic{font-size:12px;color:var(--sub);line-height:1.7;background:#f8f6fc;border-left:3px solid #607d96;padding:10px 12px;border-radius:0 6px 6px 0}
+.aud-logic{font-size:12px;color:var(--sub);line-height:1.7;background:#fbf7f8;border-left:3px solid #6f7c87;padding:10px 12px;border-radius:0 6px 6px 0}
 .aud-lm{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:4px}
-.aud-lm-tag{font-size:11px;font-weight:600;color:#3a5a70;background:#e8f0f7;padding:3px 10px;border-radius:10px;border:1px solid #c8dae8}
+.aud-lm-tag{font-size:11px;font-weight:600;color:#4c565e;background:#eef0f1;padding:3px 10px;border-radius:10px;border:1px solid #d4d8dc}
 .tag-tbl{width:100%;border-collapse:collapse;font-size:12px;margin-top:4px}
-.tag-tbl thead tr{background:#f0f4f8}
+.tag-tbl thead tr{background:#f3f4f5}
 .tag-tbl th{padding:5px 8px;text-align:left;font-size:10px;font-weight:700;color:var(--sub2);border-bottom:1px solid var(--bd)}
-.tag-tbl tbody tr{cursor:pointer;transition:background .12s;border-bottom:1px solid #f0f0f0}
-.tag-tbl tbody tr:hover{background:#eef4f8}
-.tag-tbl tbody tr.flash{background:#c8e8f8}
+.tag-tbl tbody tr{cursor:pointer;transition:background .12s;border-bottom:1px solid #f1f0ef}
+.tag-tbl tbody tr:hover{background:#f2f3f4}
+.tag-tbl tbody tr.flash{background:#dde0e3}
 .tag-tbl td{padding:5px 8px;color:var(--tx)}
 .tag-tbl td:first-child{color:var(--sub2);font-size:10px;width:24px}
 .copy-all-row{display:flex;justify-content:flex-end;margin-top:8px}
-.copy-all-btn{font-size:11px;font-weight:600;color:#3a5a70;background:#e8f0f7;border:1px solid #c8dae8;border-radius:8px;padding:5px 14px;cursor:pointer;transition:all .15s}
-.copy-all-btn:hover{background:#d0e4f0}
-.copy-all-btn.done{background:#d0ecd8;color:#2a6a3a;border-color:#a8d8b8}
-#copy-toast{position:fixed;bottom:72px;left:50%;transform:translateX(-50%) translateY(8px);background:#162030;color:#90c8d8;font-size:11px;font-weight:600;padding:7px 16px;border-radius:18px;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s;z-index:300;white-space:nowrap}
+.copy-all-btn{font-size:11px;font-weight:600;color:#4c565e;background:#eef0f1;border:1px solid #d4d8dc;border-radius:8px;padding:5px 14px;cursor:pointer;transition:all .15s}
+.copy-all-btn:hover{background:#dde0e3}
+.copy-all-btn.done{background:#ead2d5;color:#652f36;border-color:#d7a9af}
+#copy-toast{position:fixed;bottom:72px;left:50%;transform:translateX(-50%) translateY(8px);background:#202327;color:#acb4bb;font-size:11px;font-weight:600;padding:7px 16px;border-radius:18px;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s;z-index:300;white-space:nowrap}
 #copy-toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 /* ── Tab navigation ── */
 .tab-bar{display:flex;gap:6px;margin-bottom:22px;background:var(--s);border:1px solid var(--bd);border-radius:10px;padding:5px;box-shadow:var(--shadow-xs)}
 .tab-btn{flex:1;padding:8px 14px;border-radius:7px;border:none;background:transparent;font-size:13px;font-weight:600;color:var(--sub);cursor:pointer;transition:all .15s;text-align:center}
-.tab-btn.active{background:#7a5a8a;color:#fff;box-shadow:0 2px 6px rgba(122,90,138,.3)}
-.tab-bar .tab-btn:nth-child(2).active{background:#607d96;color:#fff;box-shadow:0 2px 6px rgba(96,125,150,.3)}
-.tab-bar .tab-btn:nth-child(3).active{background:#4a6a5a;color:#fff;box-shadow:0 2px 6px rgba(74,106,90,.3)}
-.tab-btn:hover:not(.active){background:#f0edf5;color:#5a3a6a}
+.tab-btn.active{background:#9b4954;color:#ffffff;box-shadow:0 2px 6px rgba(155,73,84,.3)}
+.tab-bar .tab-btn:nth-child(2).active{background:#6f7c87;color:#ffffff;box-shadow:0 2px 6px rgba(111,124,135,.3)}
+.tab-bar .tab-btn:nth-child(3).active{background:#7a3a42;color:#ffffff;box-shadow:0 2px 6px rgba(122,58,66,.3)}
+.tab-btn:hover:not(.active){background:#f5edee;color:#70343c}
 .tab-pane{display:none}
 .tab-pane.show{display:block}
 .page-banner{border-radius:var(--radius);padding:18px 24px;margin-bottom:22px;display:flex;align-items:center;gap:20px;box-shadow:var(--shadow-card)}
-.page-banner.main{background:linear-gradient(135deg,#5a3a6a,#7a5a8a);color:#fff}
-.page-banner.alt{background:linear-gradient(135deg,#4d6a82,#607d96);color:#fff}
+.page-banner.main{background:linear-gradient(135deg,#70343c,#9b4954);color:#ffffff}
+.page-banner.alt{background:linear-gradient(135deg,#5d6872,#6f7c87);color:#ffffff}
 .banner-icon{width:40px;height:40px;background:rgba(255,255,255,.1);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900;flex-shrink:0}
 .banner-title{font-size:16px;font-weight:800;letter-spacing:-.2px}
 .banner-sub{font-size:12px;opacity:.8;margin-top:2px}
 .banner-stats{margin-left:auto;display:flex;gap:28px;flex-shrink:0}
 .bs{text-align:right}
-.bs-n{font-size:22px;font-weight:800;color:#fff;line-height:1;letter-spacing:-.5px;font-variant-numeric:tabular-nums}
+.bs-n{font-size:22px;font-weight:800;color:#ffffff;line-height:1;letter-spacing:-.5px;font-variant-numeric:tabular-nums}
 .bs-l{font-size:10px;color:rgba(255,255,255,.7);margin-top:3px;font-weight:600;letter-spacing:.3px;text-transform:uppercase}
 
-/* 帳號配色統一（主粉專=紫 #7a5a8a／1510=藍 #607d96，比照富宇玥和） */
-.page-banner.main,.page-banner.main-banner{background:linear-gradient(135deg,#5a3a6a,#7a5a8a)!important;color:#fff}.page-banner.alt,.page-banner.alt-banner{background:linear-gradient(135deg,#4d6a82,#607d96)!important;color:#fff}.tab-btn.active{background:#7a5a8a!important;color:#fff!important;box-shadow:0 2px 6px rgba(122,90,138,.3)!important}.tab-bar .tab-btn:nth-child(2).active{background:#607d96!important;box-shadow:0 2px 6px rgba(96,125,150,.3)!important}.tab-btn:hover:not(.active){background:#f0edf5;color:#5a3a6a}
+/* 帳號配色統一（主粉專=紫 #9b4954／1510=藍 #6f7c87，比照富宇玥和） */
+.page-banner.main,.page-banner.main-banner{background:linear-gradient(135deg,#70343c,#9b4954)!important;color:#ffffff}.page-banner.alt,.page-banner.alt-banner{background:linear-gradient(135deg,#5d6872,#6f7c87)!important;color:#ffffff}.tab-btn.active{background:#9b4954!important;color:#ffffff!important;box-shadow:0 2px 6px rgba(155,73,84,.3)!important}.tab-bar .tab-btn:nth-child(2).active{background:#6f7c87!important;box-shadow:0 2px 6px rgba(111,124,135,.3)!important}.tab-btn:hover:not(.active){background:#f5edee;color:#70343c}
 </style>
+<style>/* AW-THEME 灰白酒紅 */
+:root{--bg:#f4f3f2;--s:#fcfcfb;--s2:#f0efed;--s3:#e7e5e2;--bd:#e2e0dd;--bd2:#cdc9c5;--tx:#33302f;--sub:#86817e;--sub2:#a19c98;
+--accent:#7b3a44;--accent-dark:#5e2a33;--accent-light:#f4ebec;--accent-border:#dcc3c7;--a:#7b3a44;--al:#f4ebec;--ab:#dcc3c7;
+--good:#7b3a44;--goodl:#f4ebec;--warn:#86817e;--shadow-xs:none;--shadow-sm:0 2px 10px rgba(80,70,50,.05);--shadow-card:none}
+body{font-family:'Noto Sans TC',-apple-system,'PingFang TC','Microsoft JhengHei',sans-serif!important;background:var(--bg)!important;color:var(--tx);-webkit-font-smoothing:antialiased;letter-spacing:.02em}
+.page-header{background:var(--s)!important;border-bottom:1px solid var(--bd)!important;box-shadow:none!important}
+.ph-logo{background:var(--accent)!important;box-shadow:none!important;border-radius:8px!important;font-weight:500!important}
+.ph-title{color:var(--tx)!important;font-weight:500!important;letter-spacing:.06em!important}
+.ph-sub{color:var(--sub2)!important}
+.ph-nav a{color:var(--tx)!important;background:var(--s)!important;border:1px solid var(--bd2)!important;border-radius:10px!important}
+.ph-nav a:hover{background:var(--s2)!important}
+#btt{background:var(--s)!important;color:var(--tx)!important;border:1px solid var(--bd2)!important;border-radius:10px!important;backdrop-filter:none!important}
+#copy-toast{background:var(--accent-dark)!important;color:#fcfcfb!important}
+.case-logo{background:var(--accent)!important;box-shadow:none!important;font-weight:500!important}
+.stat-n,.bs-n,.rk-result,.phase-cpl{font-weight:500!important;letter-spacing:0!important}
+.case-info h2,.banner-title,.profile-name,.rk-name,.tip-title,.insight-title{font-weight:500!important}
+.sec-title{color:var(--tx)!important;font-weight:500!important;font-size:13px!important;letter-spacing:.08em!important;text-transform:none!important}
+.sec-title::before{width:14px!important;height:3px!important;background:var(--accent)!important}
+.tab-btn{font-weight:500!important}
+.tab-btn.active,.tab-bar .tab-btn.active{background:var(--accent)!important;color:#fcfcfb!important;box-shadow:none!important}
+.tab-bar .tab-btn:nth-child(2).active{background:#6b7781!important}
+.tab-bar .tab-btn:nth-child(3).active{background:#5e5956!important}
+.tab-btn:hover:not(.active){background:var(--s2)!important;color:var(--tx)!important}
+.page-banner,.page-banner.main,.page-banner.alt,.page-banner.main-banner{background:var(--s3)!important;color:var(--tx)!important;border:1px solid var(--bd)!important;box-shadow:none!important}
+.page-banner .banner-sub,.page-banner .bs-l{color:var(--sub)!important;opacity:1!important}
+.page-banner .bs-n,.page-banner .banner-title{color:var(--tx)!important}
+.banner-icon{background:var(--accent)!important;color:#fcfcfb!important}
+.page-banner.alt .banner-icon{background:#6b7781!important}
+.rk-row,.rk-row.gold,.rk-row.silver,.rk-row.bronze{background:var(--s)!important;border-left:1px solid var(--bd)!important;box-shadow:none!important}
+.rk-row:hover{border-color:var(--accent-border)!important}
+.rk-medal{width:26px!important;height:26px!important;border-radius:7px!important;background:var(--accent-dark)!important;color:#fcfcfb!important;font-size:12px!important;font-weight:500!important}
+.rk-rank{border-radius:7px!important;background:var(--s2)!important;color:var(--sub)!important;font-weight:500!important}
+.rk-tag,.t-biz,.t-fin,.t-prop,.t-edu,.t-ind,.t-sim,.t-fam,.t-lux{background:var(--s2)!important;color:var(--sub)!important;border:1px solid var(--bd)!important;border-radius:6px!important;font-weight:400!important}
+.rk-tag:first-child{background:var(--accent-light)!important;color:var(--accent-dark)!important;border-color:var(--accent-border)!important}
+.rk-cpl{color:var(--sub)!important;font-weight:500!important}
+.rk-cpl.good-cpl{color:var(--accent)!important}
+.rk-spend{color:var(--sub)!important;font-weight:400!important}
+.tip-num,.c1,.c2,.c3,.c4,.c5{background:var(--accent)!important;border-radius:7px!important;font-weight:500!important}
+.aud-num{background:var(--accent)!important;border-radius:6px!important;font-weight:500!important}
+.profile-icon,.profile-icon.blue,.profile-icon.teal,.profile-icon.amber{background:var(--s2)!important}
+.profile-badge,.badge-blue,.badge-teal,.badge-amber,.creative-badge,.cb-top,.cb-active,.cb-new{background:var(--accent-light)!important;color:var(--accent-dark)!important;border:1px solid var(--accent-border)!important;border-radius:6px!important}
+.cb-retired{background:var(--s2)!important;color:var(--sub2)!important;border:1px solid var(--bd)!important}
+.creative-card.best{background:var(--accent-light)!important;border-color:var(--accent-border)!important}
+.insight-highlight{color:var(--accent-dark)!important}
+.profile-tags,.insight-list li{color:var(--tx)!important}
+.tag-tbl tbody tr.flash,.copy-all-btn.done{background:var(--accent-light)!important;color:var(--accent-dark)!important}
+.emo{filter:grayscale(1);opacity:.75}
+</style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
 
@@ -253,7 +301,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
   <div class="sec-title">三大核心受眾輪廓</div>
   <div class="profiles">
     <div class="profile-card">
-      <div class="profile-icon teal">⚖️</div>
+      <div class="profile-icon teal"><span class="emo">⚖️</span></div>
       <div class="profile-name">自雇專業人士型</div>
       <div class="profile-meta">年齡 30–55｜東區北區中區</div>
       <div class="profile-tags">興趣：法律執業、記帳士、顧問、商辦空間、投資理財</div>
@@ -261,7 +309,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
       <span class="profile-badge badge-teal">代表組：東區北區/法律執業者+運動 CPL NT$562</span>
     </div>
     <div class="profile-card">
-      <div class="profile-icon green">🏠</div>
+      <div class="profile-icon green"><span class="emo">🏠</span></div>
       <div class="profile-name">在地換屋首購型</div>
       <div class="profile-meta">年齡 30–50｜東區北屯大里</div>
       <div class="profile-tags">興趣：室內設計、傢俱、居家裝修、社區議題、高階主管</div>
@@ -269,7 +317,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
       <span class="profile-badge badge-green">代表組：北屯在地換屋首購菁英 CPL NT$423</span>
     </div>
     <div class="profile-card">
-      <div class="profile-icon amber">📈</div>
+      <div class="profile-icon amber"><span class="emo">📈</span></div>
       <div class="profile-name">投資增值型</div>
       <div class="profile-meta">年齡 35–65｜逢甲水湳北屯</div>
       <div class="profile-tags">興趣：房地產投資、591、ISO認證、財稅管理、金融業</div>
@@ -311,7 +359,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
   <div class="sec-title">成果前 5 名受眾（2026/02–2026/06/01）</div>
   <div class="rk-grid">
   <div class="rk-row gold">
-    <div class="rk-medal">🥇</div>
+    <div class="rk-medal">1</div>
     <div class="rk-body">
       <div class="rk-name">35-55 / 東區北區中區 / 法律相關執業者+運動</div>
       <div class="rk-loc">東區 +4km · 北區 +4km · 中區 +4km</div>
@@ -324,7 +372,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
     </div>
   </div>
   <div class="rk-row silver">
-    <div class="rk-medal">🥈</div>
+    <div class="rk-medal">2</div>
     <div class="rk-body">
       <div class="rk-name">35-65 / 台中市區 / 電商網拍</div>
       <div class="rk-loc">台中市中心 +5km</div>
@@ -337,7 +385,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
     </div>
   </div>
   <div class="rk-row bronze">
-    <div class="rk-medal">🥉</div>
+    <div class="rk-medal">3</div>
     <div class="rk-body">
       <div class="rk-name">30-55 / 東區太平 / 百貨年輕興趣</div>
       <div class="rk-loc">東區 +4km · 太平 +4km</div>
@@ -379,13 +427,13 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
 </div>
 
 <div class="section">
-  <div style="background:#e5f3f7;border:1px solid #87b5be;border-radius:10px;padding:12px 16px;margin-bottom:16px;font-size:12px;color:#1e4f5c">
-    <b>⚡ 新進亮點（2026/05/29 起測）：</b> 35-55/東區水湳/辦公室自用+SOHO 3 潛客・CPL <b style="color:#c05c00">NT$341</b>・花費 NT$1,022 ── 全案最低 CPL，商辦受眾潛力組，建議加碼觀察。
+  <div style="background:#eceef0;border:1px solid #c4818a;border-radius:10px;padding:12px 16px;margin-bottom:16px;font-size:12px;color:#373d43">
+    <b><span class="emo">⚡</span> 新進亮點（2026/05/29 起測）：</b> 35-55/東區水湳/辦公室自用+SOHO 3 潛客・CPL <b style="color:#833d47">NT$341</b>・花費 NT$1,022 ── 全案最低 CPL，商辦受眾潛力組，建議加碼觀察。
   </div>
   <div class="sec-title">素材迭代分析</div>
   <div class="creative-timeline">
-    <div class="phase-row" style="border-color:var(--accent-border);background:#f0f8fa">
-      <div class="phase-label" style="background:var(--accent);color:#fff">🏆 主力</div>
+    <div class="phase-row" style="border-color:var(--accent-border);background:#f4f5f6">
+      <div class="phase-label" style="background:var(--accent);color:#ffffff"><span class="emo">🏆</span> 主力</div>
       <div class="phase-body">
         <div class="phase-title">0223_高人氣高含氧（全案主力素材）</div>
         <div class="phase-desc">全案投放最廣，多版本累計 56 潛客。強調湖濱公園「高含氧」生活環境，與 LALAPORT 鄰近生活圈高度契合。</div>
@@ -395,7 +443,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
     <div class="phase-row">
       <div class="phase-label">0422</div>
       <div class="phase-body">
-        <div class="phase-title">0422_短影片 ✅ 進行中</div>
+        <div class="phase-title">0422_短影片 <span class="emo">✅</span> 進行中</div>
         <div class="phase-desc">短版影片格式，CPL NT$731–738，CTR 達 1.52%。目前仍在投放，是效率最佳的進行中素材。</div>
       </div>
       <div class="phase-stat"><div class="phase-cpl">24 潛客</div><div class="phase-cpl-l">CPL NT$738</div></div>
@@ -411,7 +459,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
     <div class="phase-row">
       <div class="phase-label">0401</div>
       <div class="phase-body">
-        <div class="phase-title">0401_立可交屋 ✅ 進行中</div>
+        <div class="phase-title">0401_立可交屋 <span class="emo">✅</span> 進行中</div>
         <div class="phase-desc">主打「隨時入住不等交屋」稀缺感訴求，對「現在就要住」需求族群有直接轉換力。</div>
       </div>
       <div class="phase-stat"><div class="phase-cpl">10 潛客</div><div class="phase-cpl-l">CPL NT$819</div></div>
@@ -419,18 +467,18 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
     <div class="phase-row">
       <div class="phase-label">0415</div>
       <div class="phase-body">
-        <div class="phase-title">0415_驚豔散步 ✅ 進行中</div>
+        <div class="phase-title">0415_驚豔散步 <span class="emo">✅</span> 進行中</div>
         <div class="phase-desc">以「步行圈生活便利」為訴求，9 潛客 CPL NT$928，CTR 3.43% 全案最高。</div>
       </div>
       <div class="phase-stat"><div class="phase-cpl">9 潛客</div><div class="phase-cpl-l">CPL NT$928</div></div>
     </div>
-    <div class="phase-row" style="border-color:#d4b06a;background:#fdfaf2">
-      <div class="phase-label" style="background:#fdf0dc;color:#7a5c20">⚡ 最低</div>
+    <div class="phase-row" style="border-color:#c27c86;background:#faf5f6">
+      <div class="phase-label" style="background:#f2e7e8;color:#693139"><span class="emo">⚡</span> 最低</div>
       <div class="phase-body">
-        <div class="phase-title">0311_接台中站微辦公（⚡ 全案最低 CPL NT$207）</div>
+        <div class="phase-title">0311_接台中站微辦公（<span class="emo">⚡</span> 全案最低 CPL NT$207）</div>
         <div class="phase-desc">僅花費 NT$1,241 得 6 潛客，CPL NT$207 全案最低！主打辦公室產品（19~21坪），預算過低未放大，建議立即加碼至 NT$500/日。</div>
       </div>
-      <div class="phase-stat"><div class="phase-cpl" style="color:#7a5c20">6 潛客</div><div class="phase-cpl-l">⚡ CPL NT$207</div></div>
+      <div class="phase-stat"><div class="phase-cpl" style="color:#693139">6 潛客</div><div class="phase-cpl-l"><span class="emo">⚡</span> CPL NT$207</div></div>
     </div>
   </div>
 </div><!-- /素材迭代 section -->
@@ -513,13 +561,13 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
   </div>
 </div>
 
-<div class="note-bar">📌 2026-07-22：1510是本案新開帳號，10組全數07/09-07/17才剛上線，累計6潛客、花費NT$8,940。目前唯一穩定出單組是「35-60/南區大里彰化/精算師興趣」4潛客・CPA575，核心邏輯是AI/大數據/金融市場/房地產經濟學等財經分析興趣交叉，不鎖定單一高階職稱——這點很關鍵，因為主帳號過去測試「醫生/高管/銀行精算師」這類窄職稱組合是0轉換（單價60-65萬/坪吸引不到西屯北屯豪宅客群偏好），可見1510要走「財經分析興趣」而非「高階職稱」才有效。其餘9組（公務員退休圍棋、包租公退休科技、傳產企業主、置產高收、資訊科技投資、電動車投資業務、會計法律業、年輕人興趣、投資置產客）上線不到2週且多數0潛客，數據量還太少無法判斷好壞，先繼續觀察。本輪20組新受眾延伸「精算師興趣」的財經分析交叉邏輯，並加入多元生活風格/傳產職業角度分散測試風險，不重複主帳號已測過的44個主題。</div>
+<div class="note-bar"><span class="emo">📌</span> 2026-07-22：1510是本案新開帳號，10組全數07/09-07/17才剛上線，累計6潛客、花費NT$8,940。目前唯一穩定出單組是「35-60/南區大里彰化/精算師興趣」4潛客・CPA575，核心邏輯是AI/大數據/金融市場/房地產經濟學等財經分析興趣交叉，不鎖定單一高階職稱——這點很關鍵，因為主帳號過去測試「醫生/高管/銀行精算師」這類窄職稱組合是0轉換（單價60-65萬/坪吸引不到西屯北屯豪宅客群偏好），可見1510要走「財經分析興趣」而非「高階職稱」才有效。其餘9組（公務員退休圍棋、包租公退休科技、傳產企業主、置產高收、資訊科技投資、電動車投資業務、會計法律業、年輕人興趣、投資置產客）上線不到2週且多數0潛客，數據量還太少無法判斷好壞，先繼續觀察。本輪20組新受眾延伸「精算師興趣」的財經分析交叉邏輯，並加入多元生活風格/傳產職業角度分散測試風險，不重複主帳號已測過的44個主題。</div>
 
 <div class="section">
   <div class="sec-title">1510 已測受眾（2026-07-09 至 2026-07-22）</div>
   <div class="rk-grid">
     <div class="rk-row gold">
-      <div class="rk-medal">🥇</div>
+      <div class="rk-medal">1</div>
       <div class="rk-body">
         <div class="rk-name">35-60 / 南區大里彰化 / 精算師興趣</div>
         <div class="rk-loc">點擊 181｜CTR 3.68%｜頻率 2.41</div>
@@ -531,7 +579,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
       </div>
     </div>
     <div class="rk-row">
-      <div class="rk-medal">🥈</div>
+      <div class="rk-medal">2</div>
       <div class="rk-body">
         <div class="rk-name">40-64 / 太平太原潭子 / 公務員退休圍棋興趣</div>
         <div class="rk-loc">點擊 84｜CTR 4.06%｜頻率 1.80</div>
@@ -543,7 +591,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
       </div>
     </div>
     <div class="rk-row">
-      <div class="rk-medal">🥉</div>
+      <div class="rk-medal">3</div>
       <div class="rk-body">
         <div class="rk-name">35-60 / 逢甲 / 包租公退休科技興趣</div>
         <div class="rk-loc">點擊 76｜CTR 2.69%｜頻率 2.02</div>
@@ -565,7 +613,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft Jheng
 <div class="page-footer">資料期間：2026-02-23 至 2026-07-22 · 浩瀚湖濱城 台中東區 · 最後更新 2026-07-22</div>
 </div>
 
-<div id="toast" style="position:fixed;bottom:28px;left:50%;transform:translateX(-50%) translateY(20px);background:#2e2c29;color:#fff;font-size:12.5px;padding:10px 20px;border-radius:24px;opacity:0;transition:all .25s;pointer-events:none;z-index:999;white-space:nowrap">📋 詢問建議已複製 → 貼至 Claude 對話</div>
+<div id="toast" style="position:fixed;bottom:28px;left:50%;transform:translateX(-50%) translateY(20px);background:#2e2b29;color:#ffffff;font-size:12.5px;padding:10px 20px;border-radius:24px;opacity:0;transition:all .25s;pointer-events:none;z-index:999;white-space:nowrap"><span class="emo">📋</span> 詢問建議已複製 → 貼至 Claude 對話</div>
 
 <script>
 const PROJECT = '浩瀚湖濱城（台中東區・LALAPORT對面・進德路×樂業二路口・181潛客・均CPL NT$856）';
