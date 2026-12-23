@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>META操作包｜META 廣告受眾工具</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#f4f3f2;--s:#fcfcfb;--s2:#f0efed;--s3:#e7e5e2;
+  --bd:#e2e0dd;--bd2:#cdc9c5;--tx:#33302f;--sub:#86817e;--sub2:#a19c98;
+  --a:#7b3a44;--al:#f4ebec;--ab:#dcc3c7;--a-dark:#5e2a33;
+  --mono:'JetBrains Mono',ui-monospace,Consolas,monospace;
+}
+body{font-family:'Noto Sans TC',-apple-system,'PingFang TC','Microsoft JhengHei',sans-serif;background:var(--bg);color:var(--tx);font-size:14px;line-height:1.8;-webkit-font-smoothing:antialiased;letter-spacing:.02em}
+header.mast{max-width:1360px;margin:24px auto 0;padding:34px 36px 30px;background:var(--s3);border:1px solid var(--bd);border-radius:18px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:10.5px;letter-spacing:.18em;color:var(--sub);background:var(--s);border:1px solid var(--bd);padding:5px 12px;border-radius:999px;text-transform:uppercase}
+.eyebrow::before{content:'';width:6px;height:6px;border-radius:2px;background:var(--a)}
+.mast-row{display:flex;align-items:flex-end;gap:28px;flex-wrap:wrap;margin-top:16px}
+.mast h1{font-size:34px;font-weight:500;letter-spacing:.12em;line-height:1.2}
+.mast p.lede{font-size:14px;color:var(--sub);margin-top:10px;max-width:760px;line-height:1.75}
+.mast-tools{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+.mbtn{font-size:12.5px;font-weight:500;color:var(--tx);background:var(--s);border:1px solid var(--bd2);padding:8px 14px;border-radius:10px;text-decoration:none;white-space:nowrap}
+.mbtn:hover{background:var(--s2)}
+.mbtn.on{background:var(--a);border-color:var(--a);color:#fcfcfb}
+
+.wrap{max-width:1360px;margin:22px auto 40px;display:grid;grid-template-columns:250px 1fr;gap:22px;align-items:start}
+nav.toc{position:sticky;top:18px;background:var(--s);border:1px solid var(--bd);border-radius:16px;padding:18px 16px}
+.toc-lbl{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;color:var(--sub);margin-bottom:10px}
+.toc a{display:flex;gap:8px;font-size:13px;color:var(--tx);text-decoration:none;padding:6px 8px;border-radius:8px;line-height:1.5}
+.toc a span{font-family:var(--mono);font-size:11px;color:var(--sub2);min-width:20px;padding-top:1px}
+.toc a:hover{background:var(--s2)}
+.toc a.on{background:var(--al);color:var(--a-dark)}
+.search{width:100%;margin-bottom:12px;padding:8px 11px;border:1px solid var(--bd2);border-radius:10px;background:var(--bg);font:inherit;font-size:13px;color:var(--tx)}
+.search:focus{outline:none;border-color:var(--a)}
+
+main{display:flex;flex-direction:column;gap:18px;min-width:0}
+section.ch{background:var(--s);border:1px solid var(--bd);border-radius:18px;padding:28px 32px}
+.ch-no{font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--a)}
+.ch h2{font-size:21px;font-weight:500;letter-spacing:.08em;margin:4px 0 6px}
+.ch .intro{color:var(--sub);font-size:13.5px;margin-bottom:16px}
+.ch h3{font-size:15px;font-weight:600;margin:20px 0 8px;padding-left:10px;border-left:3px solid var(--a);line-height:1.4}
+.ch ul{padding-left:20px;margin:6px 0}
+.ch li{margin:4px 0}
+.ch li::marker{color:var(--sub2)}
+.ch p{margin:6px 0}
+.box{border-radius:12px;padding:12px 16px;margin:12px 0;font-size:13.5px}
+.box b{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;font-weight:600;margin-bottom:4px}
+.key{background:var(--al);border:1px solid var(--ab)}
+.key b{color:var(--a)}
+.err{background:var(--s2);border:1px dashed var(--bd2)}
+.err b{color:var(--sub)}
+.case{background:var(--bg);border:1px solid var(--bd)}
+.case b{color:var(--tx)}
+table{width:100%;border-collapse:collapse;margin:10px 0;font-size:13px}
+th,td{border-bottom:1px solid var(--bd);padding:8px 10px;text-align:left;vertical-align:top}
+th{font-weight:500;color:var(--sub);background:var(--s2);font-size:12px}
+code{font-family:var(--mono);font-size:12px;background:var(--s2);border:1px solid var(--bd);border-radius:5px;padding:1px 6px}
+.chk{list-style:none;padding-left:0}
+.chk li{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-bottom:1px solid var(--bd)}
+.chk input{margin-top:6px;accent-color:var(--a)}
+.chk label{cursor:pointer}
+.chk input:checked+label{color:var(--sub2);text-decoration:line-through}
+.hide{display:none}
+mark{background:#ecd9b8;color:inherit;border-radius:3px;padding:0 1px}
+.foot{max-width:1360px;margin:0 auto 32px;font-size:12px;color:var(--sub2);letter-spacing:.06em}
+@media(max-width:1420px){header.mast,.wrap,.foot{margin-left:16px;margin-right:16px}}
+@media(max-width:900px){.wrap{grid-template-columns:1fr}nav.toc{position:static}.mast h1{font-size:28px}.mast-tools{margin-left:0}section.ch{padding:22px 20px}}
+</style>
+</head>
+<body>
+
+<header class="mast">
+  <span class="eyebrow">Meta Playbook・META操作包</span>
+  <div class="mast-row">
+    <div>
+      <h1>META操作包</h1>
+      <p class="lede">房地產 Meta 廣告從開案、抓受眾、設地標、開組測試、看成效到回報的注意事項。內容整理自各建案實測經驗，寫成一份課堂筆記，每章最後都有重點和常見錯誤。</p>
+    </div>
+    <div class="mast-tools">
+      <a class="mbtn" href="index.html">標籤庫</a>
+      <a class="mbtn" href="hub.html">報告集</a>
+      <a class="mbtn on" href="meta_playbook.html">META操作包</a>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+<nav class="toc">
+  <input class="search" id="q" placeholder="搜尋筆記內容..." oninput="filt()">
+  <div class="toc-lbl">CHAPTERS</div>
+  <div id="tocList"></div>
+</nav>
+
+<main id="main">
+
+<section class="ch" id="c1" data-t="開案前準備">
+  <div class="ch-no">CHAPTER 01</div>
+  <h2>開案前準備</h2>
+  <p class="intro">受眾抓得準不準，一半取決於開案前有沒有把產品和買家搞清楚。</p>
+  <h3>先查真實總價</h3>
+  <ul>
+    <li>先查 591 建案頁，看房型、坪數、廣告價、完工時間、銷售階段（預售、新成屋、成屋）。</li>
+    <li>再查實價登錄，確認實際成交單價和總價區間。</li>
+    <li>不要拿區域均價自己推總價。總價差一級，買家就是完全不同的人：800 萬的首購小資和 3,500 萬的在地老闆，興趣、年齡、地標都不一樣。</li>
+    <li>591 顯示「價格待定」時，以業主提供的廣告戶價格為準，並記下來源。</li>
+  </ul>
+  <h3>確認帳號與表單</h3>
+  <ul>
+    <li>確認這個案子跑哪些帳號：主粉專、1510，或兩個都跑。兩個帳號的受眾策略不同，見第 05 章。</li>
+    <li>名單型表單的欄位要能幫助判斷名單品質，例如房型、理想總價、目前居住區域、方便聯絡時段。</li>
+    <li>每個表單名稱要能看出是哪個案子、哪一波，之後整理名單才對得起來。</li>
+  </ul>
+  <h3>整理產品賣點對應的人</h3>
+  <ul>
+    <li>總價和房型決定「誰買得起」，例如二房首購、三房換屋、四房以上或透天的高總價。</li>
+    <li>位置決定「誰會住這裡」，例如通勤圈、學區、在地產業。</li>
+    <li>公設、建商品牌、景觀決定「誰會被吸引」。</li>
+  </ul>
+  <div class="box key"><b>重點</b>抓受眾之前，一定要能用一句話講出：這個案子總價多少、賣給誰、他們現在住哪裡。</div>
+  <div class="box err"><b>常見錯誤</b>把預售當成屋寫，或用區域均價估總價，結果整批受眾預算帶錯。</div>
+</section>
+
+<section class="ch" id="c2" data-t="受眾結構與 Meta 後台邏輯">
+  <div class="ch-no">CHAPTER 02</div>
+  <h2>受眾結構與 Meta 後台邏輯</h2>
+  <p class="intro">標籤放錯欄位、搞錯「或」和「且」，是最常見也最難察覺的錯誤。</p>
+  <h3>三種條件不要混在一起</h3>
+  <table>
+    <tr><th>類型</th><th>例子</th><th>注意</th></tr>
+    <tr><td>興趣</td><td>室內設計、股票、露營、保時捷</td><td>受眾的主體，一組 25～30 個。</td></tr>
+    <tr><td>人口統計</td><td>行業類別、學校、父母（新手父母、幼兒父母）、感情狀態</td><td>行業類別要設在「行業類別」欄位，不是用興趣搜尋。</td></tr>
+    <tr><td>行為</td><td>小型企業主、經常旅行的用戶、國際飛行常客</td><td>量通常比興趣小，適合當縮小條件。</td></tr>
+  </table>
+  <h3>「或」和「縮小受眾範圍」</h3>
+  <ul>
+    <li>同一個「納入」框裡的標籤是「或」：命中任何一個就算。所以標籤越多，受眾越大。</li>
+    <li>Meta 摘要裡出現的「或」，意思是同一層的「或」，不是另一層條件。</li>
+    <li>要「且」的效果，必須用「縮小受眾範圍」另開一層。例如第一層放生活興趣，第二層放財經、金融、保險，結果是「有生活興趣而且有財經興趣」的人。</li>
+    <li>縮小層放太窄會讓受眾量掉很多，一組最多用一層。</li>
+  </ul>
+  <h3>基礎標籤</h3>
+  <ul>
+    <li>不動產、置產投資、換屋升格、房貸、已婚、家庭、有孩子的父母，這組基礎標籤不寫在受眾包裡，投放時由投手自己疊加。</li>
+    <li>這樣受眾包才能比較「人設」本身的差異，不會每組都被同一批基礎標籤拉平。</li>
+  </ul>
+  <h3>標籤一定要搜得到</h3>
+  <ul>
+    <li>人名、劇名、作品名、冷門品牌、自己發明的分類，Meta 多半搜不到。</li>
+    <li>受眾包的英文和中文都要附上，後台建議用中文搜尋確認。英文欄只寫標籤名，不加括號分類。</li>
+    <li>地標不能放在興趣裡，只能放在地點設定。</li>
+  </ul>
+  <div class="box key"><b>重點</b>興趣框內是「或」，縮小層才是「且」。行業類別放行業欄位，地標放地點欄位，基礎標籤投放時再加。</div>
+  <div class="box err"><b>常見錯誤</b>把「台中」「中興大學」這類地名當興趣標籤，或把行業類別當興趣搜尋，結果搜到同名的粉專興趣，受眾完全不對。</div>
+</section>
+
+<section class="ch" id="c3" data-t="地標與地區設定">
+  <div class="ch-no">CHAPTER 03</div>
+  <h2>地標與地區設定</h2>
+  <p class="intro">多個案子的實測都看到：地標對成效的影響常常比興趣標籤還大。</p>
+  <h3>基本原則</h3>
+  <ul>
+    <li>一組地標控制在 2 個以內。地標太多，觸及會散掉，也很難判斷是哪個地標有效。</li>
+    <li>半徑：市區小宅 +3 公里，換屋或高總價 +4～5 公里。</li>
+    <li>地標可以用建案基地、主力客群現在住的生活圈，或在地產業聚落，例如科學園區、工業區、商圈。</li>
+    <li>同一批組別如果都用同一組地標，受眾會重疊、互相競價。要分批開，或換不同的地標組合。</li>
+  </ul>
+  <h3>已驗證的地區規則</h3>
+  <table>
+    <tr><th>建案</th><th>規則</th></tr>
+    <tr><td>景立方系列</td><td>同一套金融投資標籤，放在南興公園 +6 有效，放在十期無效。這區要先選對地標，再談標籤。</td></tr>
+    <tr><td>富宇玥和</td><td>西屯市政圈的 CPL 明顯比中興文心、大里南屯高，不列主要地標。</td></tr>
+    <tr><td>富宇大琚</td><td>只能用海線：大甲、清水、梧棲、沙鹿、龍井、伸港。中科、大雅、西屯、東海等已證實零成效。</td></tr>
+    <tr><td>御墅微風</td><td>以海線為主，中科只有投資科技這條有效；其他方向搬到中科都變差。</td></tr>
+    <tr><td>新竹案</td><td>窄的竹科工程師職稱一直沒有潛客，改用業主、家庭、廣泛專業的人設才有效。</td></tr>
+  </table>
+  <div class="box key"><b>重點</b>新案先測地標，再測人設。同一組興趣換一個地標，成效可能差好幾倍。</div>
+  <div class="box err"><b>常見錯誤</b>為了擴量一次放 4、5 個車站或商圈，結果每個地方都只吃到一點預算，也看不出哪裡有效。</div>
+</section>
+
+<section class="ch" id="c4" data-t="年齡與受眾量體">
+  <div class="ch-no">CHAPTER 04</div>
+  <h2>年齡與受眾量體</h2>
+  <ul>
+    <li>有效組的年齡帶多半比較寬，例如 28-55、30-60。收太窄（例如 28-45）往往沒有量。</li>
+    <li>高總價案往上拉，例如 35-65、40-65；首購小宅可以從 25、27 起。</li>
+    <li>單一窄職業、單一品牌、冷門嗜好，受眾量都太小，Meta 很難學習。</li>
+    <li>要擴量時，換成 Meta 的大分類組成綜合人設，例如美食、旅遊、3C、汽機車、居家，不要一直往更冷門的嗜好找。</li>
+  </ul>
+  <div class="box key"><b>重點</b>受眾太小，演算法沒有空間找人；寧可年齡帶寬一點、人設清楚一點。</div>
+</section>
+
+<section class="ch" id="c5" data-t="人設設計原則">
+  <div class="ch-no">CHAPTER 05</div>
+  <h2>人設設計原則</h2>
+  <p class="intro">一組好的受眾，是一個講得出來的人，而不是一堆標籤。</p>
+  <h3>職業 × 生活興趣</h3>
+  <ul>
+    <li>最穩定的結構是「職業或身分」加上「生活興趣」，例如業務 × 寵物 × 美食、工程師 × 汽車、設計師 × 家居、公務員 × 文青。</li>
+    <li>一組裡的標籤要指向同一種人。標籤之間互相矛盾，例如同時放精品和團購折扣，會讓受眾變模糊。</li>
+    <li>每組 25～30 個標籤。不夠時用這個人的消費、理財、社交習慣補，不要硬塞基礎標籤或地標。</li>
+  </ul>
+  <h3>從有效組延伸，不要亂槍打鳥</h3>
+  <ul>
+    <li>新方向要能說出「延伸自哪一組有效的人設」。為了追求全新而硬湊冷門嗜好，實測幾乎都沒效。</li>
+    <li>延伸時保留有效組的結構（年齡、地標、人設類型），換掉組內的興趣角度。</li>
+    <li>不要把有效組最顯眼的標籤複製到每一組。例如 1510 的財會組有效，下一批 20 組不能都是會計財務。</li>
+    <li>被要求「完全不同面向」時，要換 Meta 的大分類，不是換更冷門的小嗜好。</li>
+    <li>被要求「重新給」時，要排除已經測過、建議過的主題，不能把舊方向換個名字再包裝一次。</li>
+  </ul>
+  <h3>主粉專和 1510 的差別</h3>
+  <ul>
+    <li>1510 潛銷期還沒有成效資料時，用寬受眾和大眾類別。</li>
+    <li>已經有實測有效標籤的案子，1510 就沿著有效的職業、興趣人設往深處延伸。</li>
+    <li>1510 的有效組常偏女性、上班族和生活品味，例如美容、皮拉提斯、廉航、韓流、訂房比價。</li>
+  </ul>
+  <div class="box case"><b>案例</b>富宇玥和 11/20～12/17 共 32 筆名單：東區北區／寵物／美食／業務 10 筆最強，其次是成家企劃籃球 8 筆、設計師族群 5 筆、工程師汽車 4 筆。都是 28-55 歲、兩區地標、職業加生活興趣的結構。</div>
+  <div class="box err"><b>常見錯誤</b>為了「沒人試過」，放鐵道、圍棋、賞鳥、F1 這類冷門嗜好。受眾量太小，而且多半跟買房沒有關係。</div>
+</section>
+
+<section class="ch" id="c6" data-t="開組與測試節奏">
+  <div class="ch-no">CHAPTER 06</div>
+  <h2>開組與測試節奏</h2>
+  <h3>命名規則</h3>
+  <ul>
+    <li>廣告組合名稱用「年齡 / 地區或地標 / 人設」，例如 <code>28-55/東區北區/寵物/美食/業務</code>。</li>
+    <li>名單匯出的 CSV 會帶 adset_name，名稱寫清楚，之後才能直接算出哪一組收到幾筆。</li>
+    <li>每一批新受眾都標上日期，在資料集網頁獨立一個區塊，不要跟舊批次混在一起。</li>
+  </ul>
+  <h3>開組節奏</h3>
+  <ul>
+    <li>一批 20 組不要一次全開。先開 3～5 組，看一週的名單量和品質，再加碼或換組。</li>
+    <li>地標相同的組別錯開上線，避免互相搶曝光。</li>
+    <li>沒有成效佐證的方向，例如移植到另一個帳號、或樣本很小的組，先小額測試。</li>
+  </ul>
+  <div class="box key"><b>重點</b>名稱寫清楚、一次開少一點、每批獨立記錄，下一輪才有資料可以判斷。</div>
+</section>
+
+<section class="ch" id="c7" data-t="成效判讀">
+  <div class="ch-no">CHAPTER 07</div>
+  <h2>成效判讀</h2>
+  <h3>先過濾雜訊</h3>
+  <ul>
+    <li>潛客是 0，但曝光量很低（例如不到 5,000），代表那組其實沒真的跑起來，不能判定無效。</li>
+    <li>先設曝光門檻，再比較 CPL 和筆數。</li>
+    <li>只有筆數、沒有成本時，就看筆數和時間分布；有成本時再看 CPL。</li>
+  </ul>
+  <h3>從名單反推有效組</h3>
+  <ul>
+    <li>用名單 CSV 的 adset_name 統計每組筆數，同時看日期。最近還有沒有進單，比累計總數更重要。</li>
+    <li>一組在兩個活動裡都有名單，代表它不是偶然有效。</li>
+  </ul>
+  <h3>疲乏與飽和</h3>
+  <ul>
+    <li>有效組跑久了會疲乏，名單突然斷掉。這時候方向本身不一定錯，保留年齡、地標、人設結構，換掉組內的興趣角度。</li>
+    <li>同一份有效清單連續延伸三批以上，角度就會用盡。這時要先拿新的成效資料，確認哪些新組有效，再決定方向。</li>
+  </ul>
+  <h3>記錄有效和無效</h3>
+  <ul>
+    <li>每次回報後，把有效和無效的人設寫進建案的成效紀錄，下次抓受眾先對照。</li>
+    <li>無效方向要寫清楚是「以它為主軸無效」還是「完全不能放」。例如閱讀出版當主軸無效，但當搭配標籤可以。</li>
+  </ul>
+  <div class="box err"><b>常見錯誤</b>把曝光才幾百的組也算進「無效」，或只看累計筆數，沒發現最強的組其實上週就斷了。</div>
+</section>
+
+<section class="ch" id="c8" data-t="名單整理">
+  <div class="ch-no">CHAPTER 08</div>
+  <h2>名單整理</h2>
+  <ul>
+    <li>Meta 匯出的 CSV 是 UTF-16、Tab 分隔，用 Excel 直接開常會亂碼，要用正確的編碼讀。</li>
+    <li>電話前面的 <code>p:</code> 要拿掉；整理完要和既有名單比對有沒有重複的電話。</li>
+    <li>留單時間存成文字格式，避免 Excel 自動轉成數字或改格式。</li>
+    <li>序號接續原本的最大號，新舊順序依檔案原本的排序方式（新的在上或舊的在上）。</li>
+    <li>少一碼、格式怪的電話保留原樣並標註，提醒業務聯絡時注意。</li>
+    <li>名單有客人姓名和電話，只在工作檔案裡處理，不要貼到外部服務。</li>
+  </ul>
+</section>
+
+<section class="ch" id="c9" data-t="回報與溝通">
+  <div class="ch-no">CHAPTER 09</div>
+  <h2>回報與溝通</h2>
+  <h3>對主管回報</h3>
+  <ul>
+    <li>上了幾篇、哪幾篇，要明確寫出數字，不要讓主管自己去後台對。</li>
+    <li>截圖要附素材縮圖，讓人一眼看出是哪一則。</li>
+    <li>有異常（沒過審、少上一篇、預算沒花完）要主動先講，不要等被問。</li>
+  </ul>
+  <h3>給業務看的摘要</h3>
+  <ul>
+    <li>寫日期和受眾主題，不寫 CPL、花費這類成本數字。</li>
+    <li>受眾異動用口語段落寫，列主題就好，不必列出完整組合名。</li>
+  </ul>
+  <h3>用語</h3>
+  <ul>
+    <li>一律用台灣用語：品質（不是質量）、影片（不是視頻）、資訊（不是信息）、網路（不是網絡）、軟體（不是軟件）。</li>
+  </ul>
+  <div class="box key"><b>重點</b>回報是讓對方不用再問就看懂：做了什麼、做了幾個、結果如何、下一步是什麼。</div>
+</section>
+
+<section class="ch" id="c10" data-t="上線前檢查清單">
+  <div class="ch-no">CHAPTER 10</div>
+  <h2>上線前檢查清單</h2>
+  <p class="intro">勾選只存在這個瀏覽器，重新整理頁面會保留。</p>
+  <ul class="chk" id="chk">
+    <li><input type="checkbox" id="k1"><label for="k1">已查 591 和實價登錄，確認真實總價和銷售階段</label></li>
+    <li><input type="checkbox" id="k2"><label for="k2">年齡帶夠寬（大約 28-55、30-60），高總價案往上調</label></li>
+    <li><input type="checkbox" id="k3"><label for="k3">地標 2 個以內，半徑合理，沒有用已證實無效的區域</label></li>
+    <li><input type="checkbox" id="k4"><label for="k4">興趣標籤 25～30 個，都在後台搜得到，沒有地名</label></li>
+    <li><input type="checkbox" id="k5"><label for="k5">行業類別放在行業欄位，行為放在行為欄位</label></li>
+    <li><input type="checkbox" id="k6"><label for="k6">縮小受眾範圍最多一層，沒有把受眾縮到太小</label></li>
+    <li><input type="checkbox" id="k7"><label for="k7">基礎標籤（不動產、已婚、家庭等）已依需要自行疊加</label></li>
+    <li><input type="checkbox" id="k8"><label for="k8">每組都講得出延伸自哪個有效人設，沒有已證實無效的方向</label></li>
+    <li><input type="checkbox" id="k9"><label for="k9">廣告組合命名為「年齡 / 地區 / 人設」，批次有日期</label></li>
+    <li><input type="checkbox" id="k10"><label for="k10">先開 3～5 組，地標相同的組別錯開上線</label></li>
+    <li><input type="checkbox" id="k11"><label for="k11">表單欄位能判斷名單品質，表單名稱看得出案名</label></li>
+    <li><input type="checkbox" id="k12"><label for="k12">回報時寫清楚上了幾篇，並附素材縮圖</label></li>
+  </ul>
+  <p style="margin-top:12px"><a class="mbtn" href="javascript:void(0)" onclick="resetChk()">清除勾選</a></p>
+</section>
+
+</main>
+</div>
+<div class="foot">META操作包・整理自各建案實測經驗・更新 2026-12-23</div>
+
+<script>
+const secs=[...document.querySelectorAll('section.ch')];
+const toc=document.getElementById('tocList');
+toc.innerHTML=secs.map((s,i)=>'<a href="#'+s.id+'" data-id="'+s.id+'"><span>'+String(i+1).padStart(2,'0')+'</span>'+s.dataset.t+'</a>').join('');
+const links=[...toc.querySelectorAll('a')];
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.dataset.id===e.target.id));}})},{rootMargin:'-20% 0px -70% 0px'});
+secs.forEach(s=>io.observe(s));
+secs.forEach(s=>s.dataset.raw=s.innerHTML);
+function filt(){
+  const q=document.getElementById('q').value.trim();
+  secs.forEach((s,i)=>{
+    s.innerHTML=s.dataset.raw;
+    if(!q){s.classList.remove('hide');links[i].classList.remove('hide');return;}
+    const hit=s.textContent.includes(q);
+    s.classList.toggle('hide',!hit);links[i].classList.toggle('hide',!hit);
+    if(hit){
+      const w=document.createTreeWalker(s,NodeFilter.SHOW_TEXT);const ns=[];while(w.nextNode())ns.push(w.currentNode);
+      ns.forEach(n=>{if(!n.nodeValue.includes(q))return;const f=document.createDocumentFragment();n.nodeValue.split(q).forEach((p,j,arr)=>{f.appendChild(document.createTextNode(p));if(j<arr.length-1){const m=document.createElement('mark');m.textContent=q;f.appendChild(m);}});n.parentNode.replaceChild(f,n);});
+    }
+  });
+  bindChk();
+}
+function bindChk(){
+  const st=JSON.parse(localStorage.getItem('metaPlaybookChk')||'{}');
+  document.querySelectorAll('#chk input').forEach(el=>{el.checked=!!st[el.id];el.onchange=()=>{const s=JSON.parse(localStorage.getItem('metaPlaybookChk')||'{}');s[el.id]=el.checked;localStorage.setItem('metaPlaybookChk',JSON.stringify(s));};});
+}
+function resetChk(){localStorage.removeItem('metaPlaybookChk');bindChk();}
+bindChk();
+</script>
+</body>
+</html>
